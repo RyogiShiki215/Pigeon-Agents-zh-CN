@@ -1,0 +1,3178 @@
+﻿ID	英文原文	中文译文	记录类型	来源或关联 ID	适用场景	修改前	修改后	说明
+M01			修改记录	build.py	快捷栏第 7 格	1 2 3 4 5 6 〔空〕 8	1 2 3 4 5 6 7 8	补齐普通与高亮状态共用的数字标签，保留原有按键绑定。
+M02			修改记录	2689、2389	鼠标右键与结算	draw 曾显示为“平局”	draw → 拔枪，Draw / DRAW → 平局	按大小写区分拔枪动作和比赛结果。
+M03			修改记录	2689、2389 · build.py	装扮菜单的 Draw 分类	平局	拔枪	仅此处引用动作词条，其他结算界面仍沿用原译。
+M04			修改记录	2690、1516	地雷与物品归属	mine 与 Mine 容易混用	mine / MINE → 地雷，Mine → 我的	区分道具和归属。
+M05			修改记录	0129、1013、2393 · layout.py	Tab 计分板的延迟列	等宽字体缺少中文字形	host → 房主，bot → 机器人	改用界面字体，保留延迟数字、短横线、颜色和右对齐。
+M06			修改记录	2789、2791、2792 · layout.py	对局网络状态	等宽字体缺少中文字形	使用支持中文的界面字体	继续显示实时延迟、丢包和房主信息。
+M07			修改记录	layout.py	击倒回放	回放标识与网络信息可能重叠	回放时网络信息下移两个行高	平时位置不变。
+M08			修改记录	2714、1842、2571、2575、1421、1422、2730 · layout.py	大厅底部按钮	字号 15，横向留白 22，间距 8	字号 13.5，横向留白 12，间距 6	高度仍为 34。按当前译文估算，最宽一组占 420 / 436 逻辑像素。
+M09			修改记录	build.py	界面字体	Tahoma、Tahoma Bold、Consolas	微软雅黑常规和粗体	读取 Windows 系统的 msyh.ttc 与 msyhbd.ttc。
+M10			修改记录	1416 · lockglyph.py	密码提示	原图标字体缺少锁形符号	补齐 🔒 字形	保留原有图标。
+M11			修改记录	localize.c	文字显示	英文界面文案	按词条及模板替换显示文字	分段保留原样式、首尾空白和未匹配的内容。跳过可编辑输入框。
+M12			修改记录	source_rows.py、localize.c	动态文字	带数字、按键或名字的英文提示	按原顺序代入 {}	仅指定字段继续匹配界面词条，保留一般玩家名，单独处理带编号的 Bot。
+M13			修改记录	2412、0712–0714 · source_rows.py	地图和模式标题	地图名、玩法和房间权限分段组合	复用原表中的名称及标题模板	预设地图采用对应译名，自定义地图名按原文传入。具体组合见 D 开头的记录。
+M14			修改记录	build.py、link.ld	单文件发布	原版 1.015（3354）	pigeon.exe	词条与显示代码内置在 EXE 中。运行时无需读取译表，仍使用原游戏配套文件。
+M15			修改记录	layout.py、build.py	主页汉化声明	左上角版本标签	Ha. 汉化 · 免费禁售 / RyogiShiki215/Pigeon-Agents-zh-CN	沿用版本标签的单行字号与底色。切换页面或打开选项、退出确认时隐藏。
+0001	map maker soft squish	地图制作软挤压	译文	初始汉化表				
+0002	saving settings	正在保存设置	译文	初始汉化表				
+0003	telling match peers we are leaving	正在通知对局玩家我们要离开	译文	初始汉化表				
+0004	stopping the match thread and closing its connections	正在停止对局线程并关闭其连接	译文	初始汉化表				
+0005	leaving the room and stopping the Steam thread	正在离开房间并停止 Steam 线程	译文	初始汉化表				
+0006	saving recordings and finishing exit	正在保存录像并完成退出	译文	初始汉化表				
+0007	in my pigeon	在我的鸽子视角中	译文	初始汉化表				
+0008	, menu open	，菜单已打开	译文	初始汉化表				
+0009	 with Ctrl	 按住 Ctrl	译文	初始汉化表				
+0010	 (menu open)	 （菜单已打开）	译文	初始汉化表				
+0011	 (cursor locked in the pigeon)	 （光标已锁定在鸽子内）	译文	初始汉化表				
+0012	 on a panel	 在面板上	译文	初始汉化表				
+0013	visible againhidden behind 	重新可见被遮挡于 	译文	初始汉化表				
+0014	hidden behind other windows	被其他窗口遮挡	译文	初始汉化表				
+0015	, head	，头部	译文	初始汉化表				
+0016	, headshot	，爆头	译文	初始汉化表				
+0017	, died	，已死亡	译文	初始汉化表				
+0018	bumped into	撞到了	译文	初始汉化表				
+0019	, and a heavy one stopped my roll	，而且一个重物阻止了我的翻滚	译文	初始汉化表				
+0020	 (an agent)	 （一名特工）	译文	初始汉化表				
+0021	 (from the sky)	 （从天而降）	译文	初始汉化表				
+0022	, lying flat	，平躺	译文	初始汉化表				
+0023	, leaned against a wall	，靠在墙上	译文	初始汉化表				
+0024	it flies off loose	它松脱飞走了	译文	初始汉化表				
+0025	 (controller)	 （手柄）	译文	初始汉化表				
+0026	aim\n	瞄准\n	译文	初始汉化表				表中的 \n 表示换行。
+0027	event loop	事件循环	译文	初始汉化表				
+0028	event loop returned without teardown	事件循环在未清理的情况下返回	译文	初始汉化表				
+0029	window destroyed	窗口已销毁	译文	初始汉化表				
+0030	game window destroyed unexpectedly	游戏窗口意外销毁	译文	初始汉化表				
+0031	Angle	角度	译文	初始汉化表				
+0032	Idle	待机	译文	初始汉化表				
+0033	Surface	表面	译文	初始汉化表				
+0034	Pigeon	鸽子	译文	初始汉化表				
+0035	Wound	伤口	译文	初始汉化表				
+0036	Body	身体	译文	初始汉化表				
+0037	Gun	枪械	译文	初始汉化表				
+0038	Over	结束	译文	初始汉化表				
+0039	Coo	咕咕叫	译文	初始汉化表				
+0040	Turn	转身	译文	初始汉化表				
+0041	Puff	鼓胸	译文	初始汉化表				
+0042	Preen	理羽	译文	初始汉化表				
+0043	Aim	瞄准	译文	初始汉化表				
+0044	Shake	抖羽	译文	初始汉化表				
+0045	Scratch	挠痒	译文	初始汉化表				
+0046	weapon	武器	译文	初始汉化表				
+0047	weaponS	武器	译文	初始汉化表				
+0048	Snatch	夺取	译文	初始汉化表				
+0049	Glide	滑翔	译文	初始汉化表				
+0050	Jab	啄刺	译文	初始汉化表				
+0051	Vest	防弹衣	译文	初始汉化表				
+0052	open	打开	译文	初始汉化表				
+0053	Drift	漂移	译文	初始汉化表				
+0054	Startle	惊飞	译文	初始汉化表				
+0055	Eat	进食	译文	初始汉化表				
+0056	Crash	撞击	译文	初始汉化表				
+0057	crumbs	面包屑	译文	初始汉化表				
+0058	Blown	击飞	译文	初始汉化表				
+0059	Practice	练习	译文	初始汉化表				
+0060	Backdrop	背景	译文	初始汉化表				
+0061	Code	代码	译文	初始汉化表				
+0062	Unidentified	未识别	译文	初始汉化表				
+0063	Error	错误	译文	初始汉化表				
+0064	Some	部分	译文	初始汉化表				
+0065	Train	火车	译文	初始汉化表				
+0066	Car	汽车	译文	初始汉化表				
+0067	Flag	旗帜	译文	初始汉化表				
+0068	FxVec3	FxVec3	保留原文	初始汉化表				
+0069	lampCableL	lampCableL	保留原文	初始汉化表				
+0070	Swept	扫掠	译文	初始汉化表				
+0071	Perch	栖息	译文	初始汉化表				
+0072	String	字符串	译文	初始汉化表				
+0073	Collapse	坍塌	译文	初始汉化表				
+0074	Ricochet	跳弹	译文	初始汉化表				
+0075	Thud	闷响	译文	初始汉化表				
+0076	Rivalry	宿怨	译文	初始汉化表				
+0077	Crow	乌鸦	译文	初始汉化表				
+0078	out\n	出界\n	译文	初始汉化表				表中的 \n 表示换行。
+0079	NEEDS UPDATE	需要更新	译文	初始汉化表				
+0080	NEWER VERSION	版本较新	译文	初始汉化表				
+0081	OTHER VERSION	其他版本	译文	初始汉化表				
+0082	checking password	正在校验密码	译文	初始汉化表				
+0083	the game, to me only	本局游戏，仅我可见	译文	初始汉化表				
+0084	watching instead of playing	观战而非游玩	译文	初始汉化表				
+0085	made map	自制地图	译文	初始汉化表				
+0086	 (eat a crumb)	 （吃一块面包屑）	译文	初始汉化表				
+0087	only the room's owner can kick	只有房主可以踢人	译文	初始汉化表				
+0088	out of breath words shown	已显示气喘文字	译文	初始汉化表				
+0089	 (record scratched)	 （唱片刮擦）	译文	初始汉化表				
+0090	 (the ball fell)	 （球掉落了）	译文	初始汉化表				
+0091	Kevlar vest	凯夫拉防弹衣	译文	初始汉化表				
+0092	@vest	@vest	保留原文	初始汉化表				
+0093	Sunglasses	太阳镜	译文	初始汉化表				
+0094	@glasses	@glasses	保留原文	初始汉化表				
+0095	Moustache	八字胡	译文	初始汉化表				
+0096	@moustache	@moustache	保留原文	初始汉化表				
+0097	 (knockout)	 （击倒）	译文	初始汉化表				
+0098	co-op Try it match	合作试玩对局	译文	初始汉化表				
+0099	options	选项	译文	初始汉化表				
+0100	the create page's map	创建页面的地图	译文	初始汉化表				
+0101	None	无	译文	初始汉化表				
+0102	Creating	正在创建	译文	初始汉化表				
+0103	Joining	正在加入	译文	初始汉化表				
+0104	Failed	失败	译文	初始汉化表				
+0105	frame numbers and pictures	帧数与画面	译文	初始汉化表				
+0106	on the phone	正在使用手机	译文	初始汉化表				
+0107	gi cans	GI 罐	译文	初始汉化表				
+0108	gi redraw around	GI 周围重绘	译文	初始汉化表				
+0109	Off	关闭	译文	初始汉化表				区分大小写。
+0110	Radiosity	辐射度	译文	初始汉化表				
+0111	(unnamed)	（未命名）	译文	初始汉化表				
+0112	window stuck	窗口卡顿	译文	初始汉化表				
+0113	boot loading pigeon thread	启动加载鸽子线程	译文	初始汉化表				
+0114	model load	模型加载	译文	初始汉化表				
+0115	match build	对局构建	译文	初始汉化表				
+0116	wing load	翅膀加载	译文	初始汉化表				
+0117	boot scene thread	启动场景线程	译文	初始汉化表				
+0118	the kill cam's clip (its worker)	击杀回放片段（其工作线程）	译文	初始汉化表				
+0119	Pigeon Engine 1.015, steam build	Pigeon Engine 1.015，Steam 构建	译文	初始汉化表				
+0120	graphics initialization	图形初始化	译文	初始汉化表				
+0121	Physical	物理	译文	初始汉化表				
+0122	Logical	逻辑	译文	初始汉化表				
+0123	Err	错误	译文	初始汉化表				
+0124	maps	地图	译文	初始汉化表				
+0125	Untitled map	未命名地图	译文	初始汉化表				
+0126	community	社区	译文	初始汉化表				
+0127	play	游玩	译文	初始汉化表				区分大小写。
+0128	map-publish	地图发布	译文	初始汉化表				
+0129	host	房主	译文	初始汉化表	Tab 计分板与房主标识			
+0130	Cursor	光标	译文	初始汉化表				
+0131	dev panel uiegui	开发面板 uiegui	译文	初始汉化表				
+0132	egui finish	egui 完成	译文	初始汉化表				
+0133	either event handler is re-entrant (likely), or no event handler is registered (very unlikely)	要么事件处理器存在重入（较可能），要么未注册事件处理器（极不可能）	译文	初始汉化表				
+0134	boot scene	启动场景	译文	初始汉化表				
+0135	first-person	第一人称	译文	初始汉化表				
+0136	Invite	邀请	译文	初始汉化表				
+0137	name	名称	译文	初始汉化表				
+0138	Resume	继续	译文	初始汉化表				
+0139	Play	游玩	译文	初始汉化表				区分大小写。
+0140	Rejoin	重新加入	译文	初始汉化表				
+0141	Right	右	译文	初始汉化表				
+0142	Middle	中	译文	初始汉化表				
+0143	Back	返回	译文	初始汉化表				
+0144	Forward	前进	译文	初始汉化表				
+0145	Other	其他	译文	初始汉化表				
+0146	Empty	空	译文	初始汉化表				
+0147	Disconnected	已断开连接	译文	初始汉化表				
+0148	Close	关闭	译文	初始汉化表				
+0149	Slower	更慢	译文	初始汉化表				
+0150	Faster	更快	译文	初始汉化表				
+0151	Restart	重新开始	译文	初始汉化表				
+0152	Hotbar	快捷栏	译文	初始汉化表				
+0153	Bag	背包	译文	初始汉化表				
+0154	HIT FRAME 	命中帧 	译文	初始汉化表				
+0155	failed to spawn thread	创建线程失败	译文	初始汉化表				
+0156	post-sync inputs	同步后输入	译文	初始汉化表				
+0157	a match handover	一次对局交接	译文	初始汉化表				
+0158	, its window copy built beside it	，其窗口副本已在旁构建	译文	初始汉化表				
+0159	, window copy ready	，窗口副本已就绪	译文	初始汉化表				
+0160	the frame's copy	该帧的副本	译文	初始汉化表				
+0161	me marker	自我标记	译文	初始汉化表				
+0162	teammate marks	队友标记	译文	初始汉化表				
+0163	map-sync	地图同步	译文	初始汉化表				
+0164	GPU slot accessed while torn down for rebuild	重建拆毁期间访问了 GPU 槽位	译文	初始汉化表				
+0165	Rescue	救援	译文	初始汉化表				
+0166	report declined	举报已拒绝	译文	初始汉化表				
+0167	Reports offTry 	举报已关闭尝试 	译文	初始汉化表				
+0168	Try again later	请稍后再试	译文	初始汉化表				
+0169	boot drawing retry thread	启动绘图重试线程	译文	初始汉化表				
+0170	closing the loading screen and sound	正在关闭加载界面与声音	译文	初始汉化表				
+0171	no cold compile expecteda cold compile the	未预期冷编译着色器缓存预见的冷编译	译文	初始汉化表				
+0172	a cold compile the shader store saw coming	着色器缓存预见到的冷编译	译文	初始汉化表				
+0173	Steam failed during startup	Steam 在启动期间失败	译文	初始汉化表				
+0174	gpu lost	GPU 丢失	译文	初始汉化表				
+0175	repeated surface timeouts on the visible loading screen	可见加载界面上重复出现表面超时	译文	初始汉化表				
+0176	Steam did not respond during startup	Steam 在启动期间未响应	译文	初始汉化表				
+0177	boot steam	启动 Steam	译文	初始汉化表				
+0178	boot graphics	启动图形	译文	初始汉化表				
+0179	boot check head on	启动正面检查	译文	初始汉化表				
+0180	boot take over window	启动接管窗口	译文	初始汉化表				
+0181	boot assemble running	启动组装运行	译文	初始汉化表				
+0182	none	无	译文	初始汉化表				
+0183	boot drawing thread	启动绘图线程	译文	初始汉化表				
+0184	renderer startup	渲染器启动	译文	初始汉化表				
+0185	boot frontend thread	启动前端线程	译文	初始汉化表				
+0186	Success	成功	译文	初始汉化表				
+0187	Suboptimal	次优	译文	初始汉化表				
+0188	Timeout	超时	译文	初始汉化表				
+0189	Occluded	被遮挡	译文	初始汉化表				
+0190	Lost	已丢失	译文	初始汉化表				
+0191	Validation	验证	译文	初始汉化表				
+0192	R8Unorm	R8Unorm	保留原文	初始汉化表				
+0193	R8Snorm	R8Snorm	保留原文	初始汉化表				
+0194	R8Uint	R8Uint	保留原文	初始汉化表				
+0195	R8Sint	R8Sint	保留原文	初始汉化表				
+0196	R16Uint	R16Uint	保留原文	初始汉化表				
+0197	R16Sint	R16Sint	保留原文	初始汉化表				
+0198	R16Unorm	R16Unorm	保留原文	初始汉化表				
+0199	R16Snorm	R16Snorm	保留原文	初始汉化表				
+0200	R16Float	R16Float	保留原文	初始汉化表				
+0201	Rg8Unorm	Rg8Unorm	保留原文	初始汉化表				
+0202	Rg8Snorm	Rg8Snorm	保留原文	初始汉化表				
+0203	Rg8Uint	Rg8Uint	保留原文	初始汉化表				
+0204	Rg8Sint	Rg8Sint	保留原文	初始汉化表				
+0205	R32Uint	R32Uint	保留原文	初始汉化表				
+0206	R32Sint	R32Sint	保留原文	初始汉化表				
+0207	R32Float	R32Float	保留原文	初始汉化表				
+0208	Rg16Uint	Rg16Uint	保留原文	初始汉化表				
+0209	Rg16Sint	Rg16Sint	保留原文	初始汉化表				
+0210	Rg16Unorm	Rg16Unorm	保留原文	初始汉化表				
+0211	Rg16Snorm	Rg16Snorm	保留原文	初始汉化表				
+0212	Rg16Float	Rg16Float	保留原文	初始汉化表				
+0213	Rgba8Unorm	Rgba8Unorm	保留原文	初始汉化表				
+0214	Rgba8UnormSrgb	Rgba8UnormSrgb	保留原文	初始汉化表				
+0215	Rgba8Snorm	Rgba8Snorm	保留原文	初始汉化表				
+0216	Rgba8Uint	Rgba8Uint	保留原文	初始汉化表				
+0217	Rgba8Sint	Rgba8Sint	保留原文	初始汉化表				
+0218	Bgra8Unorm	Bgra8Unorm	保留原文	初始汉化表				
+0219	Bgra8UnormSrgb	Bgra8UnormSrgb	保留原文	初始汉化表				
+0220	Rgb9e5Ufloat	Rgb9e5Ufloat	保留原文	初始汉化表				
+0221	Rgb10a2Uint	Rgb10a2Uint	保留原文	初始汉化表				
+0222	Rgb10a2Unorm	Rgb10a2Unorm	保留原文	初始汉化表				
+0223	R64Uint	R64Uint	保留原文	初始汉化表				
+0224	Rg32Uint	Rg32Uint	保留原文	初始汉化表				
+0225	Rg32Sint	Rg32Sint	保留原文	初始汉化表				
+0226	Rg32Float	Rg32Float	保留原文	初始汉化表				
+0227	Rgba16Uint	Rgba16Uint	保留原文	初始汉化表				
+0228	Rgba16Sint	Rgba16Sint	保留原文	初始汉化表				
+0229	Rgba16Unorm	Rgba16Unorm	保留原文	初始汉化表				
+0230	Rgba16Snorm	Rgba16Snorm	保留原文	初始汉化表				
+0231	Rgba16Float	Rgba16Float	保留原文	初始汉化表				
+0232	Rgba32Uint	Rgba32Uint	保留原文	初始汉化表				
+0233	Rgba32Sint	Rgba32Sint	保留原文	初始汉化表				
+0234	Rgba32Float	Rgba32Float	保留原文	初始汉化表				
+0235	Stencil8	Stencil8	保留原文	初始汉化表				
+0236	Depth16Unorm	Depth16Unorm	保留原文	初始汉化表				
+0237	Depth24Plus	Depth24Plus	保留原文	初始汉化表				
+0238	Depth24PlusStencil8	Depth24PlusStencil8	保留原文	初始汉化表				
+0239	Depth32Float	Depth32Float	保留原文	初始汉化表				
+0240	Depth32FloatStencil8	Depth32FloatStencil8	保留原文	初始汉化表				
+0241	Bc1RgbaUnorm	Bc1RgbaUnorm	保留原文	初始汉化表				
+0242	Bc1RgbaUnormSrgb	Bc1RgbaUnormSrgb	保留原文	初始汉化表				
+0243	Bc2RgbaUnorm	Bc2RgbaUnorm	保留原文	初始汉化表				
+0244	Bc2RgbaUnormSrgb	Bc2RgbaUnormSrgb	保留原文	初始汉化表				
+0245	Bc3RgbaUnorm	Bc3RgbaUnorm	保留原文	初始汉化表				
+0246	Bc3RgbaUnormSrgb	Bc3RgbaUnormSrgb	保留原文	初始汉化表				
+0247	Bc4RUnorm	Bc4RUnorm	保留原文	初始汉化表				
+0248	Bc4RSnorm	Bc4RSnorm	保留原文	初始汉化表				
+0249	Bc5RgUnorm	Bc5RgUnorm	保留原文	初始汉化表				
+0250	Bc5RgSnorm	Bc5RgSnorm	保留原文	初始汉化表				
+0251	Bc6hRgbUfloat	Bc6hRgbUfloat	保留原文	初始汉化表				
+0252	Bc6hRgbFloat	Bc6hRgbFloat	保留原文	初始汉化表				
+0253	Bc7RgbaUnorm	Bc7RgbaUnorm	保留原文	初始汉化表				
+0254	Bc7RgbaUnormSrgb	Bc7RgbaUnormSrgb	保留原文	初始汉化表				
+0255	Etc2Rgb8Unorm	Etc2Rgb8Unorm	保留原文	初始汉化表				
+0256	Etc2Rgb8UnormSrgb	Etc2Rgb8UnormSrgb	保留原文	初始汉化表				
+0257	Etc2Rgb8A1Unorm	Etc2Rgb8A1Unorm	保留原文	初始汉化表				
+0258	Etc2Rgb8A1UnormSrgb	Etc2Rgb8A1UnormSrgb	保留原文	初始汉化表				
+0259	Etc2Rgba8Unorm	Etc2Rgba8Unorm	保留原文	初始汉化表				
+0260	Etc2Rgba8UnormSrgb	Etc2Rgba8UnormSrgb	保留原文	初始汉化表				
+0261	EacR11Unorm	EacR11Unorm	保留原文	初始汉化表				
+0262	EacR11Snorm	EacR11Snorm	保留原文	初始汉化表				
+0263	EacRg11Unorm	EacRg11Unorm	保留原文	初始汉化表				
+0264	EacRg11Snorm	EacRg11Snorm	保留原文	初始汉化表				
+0265	boot match thread	启动对局线程	译文	初始汉化表				
+0266	boot prep thread	启动准备线程	译文	初始汉化表				
+0267	boot steam thread	启动 Steam 线程	译文	初始汉化表				
+0268	map-maker	地图制作	译文	初始汉化表				
+0269	boot scene released its meshes	启动场景已释放其网格	译文	初始汉化表				
+0270	Vulkan	Vulkan	保留原文	初始汉化表				
+0271	Backends	后端	译文	初始汉化表				
+0272	The rest could not load.	其余内容无法加载。	译文	初始汉化表				
+0273	This video can't play here.	此视频无法在此处播放。	译文	初始汉化表				
+0274	closed-this-visit	本次访问已关闭	译文	初始汉化表				
+0275	boot recovery prep	启动恢复准备	译文	初始汉化表				
+0276	boot gpu recovery thread	启动 GPU 恢复线程	译文	初始汉化表				
+0277	Grain	面包屑	译文	初始汉化表				
+0278	Weapon	武器	译文	初始汉化表				
+0279	Nothing	无	译文	初始汉化表				
+0280	Core	核心	译文	初始汉化表				
+0281	Mutex	互斥锁	译文	初始汉化表				
+0282	Exclusive	独占	译文	初始汉化表				
+0283	Borderless	无边框	译文	初始汉化表				
+0284	Icon	图标	译文	初始汉化表				
+0285	Custom	自定义	译文	初始汉化表				
+0286	threads should not terminate unexpectedly	线程不应意外终止	译文	初始汉化表				
+0287	Orbital	Orbital	保留原文	初始汉化表				
+0288	Xlib	Xlib	保留原文	初始汉化表				
+0289	Xcb	Xcb	保留原文	初始汉化表				
+0290	Wayland	Wayland	保留原文	初始汉化表				
+0291	Drm	Drm	保留原文	初始汉化表				
+0292	Gbm	Gbm	保留原文	初始汉化表				
+0293	Web	Web	保留原文	初始汉化表				
+0294	Haiku	Haiku	保留原文	初始汉化表				
+0295	Color	颜色	译文	初始汉化表				
+0296	PХB	PХB	保留原文	初始汉化表				
+0297	IOError	IO错误	译文	初始汉化表				
+0298	parent joint node	父关节节点	译文	初始汉化表				
+0299	node index	节点索引	译文	初始汉化表				
+0300	photobake pool	光照烘焙池	译文	初始汉化表				
+0301	synth flap x2	合成拍翅 x2	译文	初始汉化表				
+0302	synth roll	合成翻滚	译文	初始汉化表				
+0303	synth coo stand-in	合成咕咕叫替身	译文	初始汉化表				
+0304	synth closerevolver	合成收起左轮	译文	初始汉化表				
+0305	synth tailsynth	合成尾音	译文	初始汉化表				
+0306	synth shot	合成射击	译文	初始汉化表				
+0307	synth insert	合成装填	译文	初始汉化表				
+0308	grenade	手榴弹	译文	初始汉化表				区分大小写。
+0309	synth far explosion	合成远处爆炸	译文	初始汉化表				
+0310	not implemented	未实现	译文	初始汉化表				
+0311	synth surface impact	合成表面撞击	译文	初始汉化表				
+0312	Expected ogg packet but found end of 	预期为 ogg 数据包但遇到末尾 	译文	初始汉化表				
+0313	opening (silent)	正在打开（静音）	译文	初始汉化表				
+0314	cpal: could not create output stream event	cpal：无法创建输出流事件	译文	初始汉化表				
+0315	QueryPerformanceFrequency failed	QueryPerformanceFrequency 失败	译文	初始汉化表				
+0316	unavailable (silent)	不可用（静音）	译文	初始汉化表				
+0317	reconnecting (silent)	正在重新连接（静音）	译文	初始汉化表				
+0318	default audio output device changed	默认音频输出设备已更改	译文	初始汉化表				
+0319	output stream stalled	输出流已卡顿	译文	初始汉化表				
+0320	output lost	输出已丢失	译文	初始汉化表				
+0321	pool result	线程池结果	译文	初始汉化表				
+0322	pool job ran	线程池任务已运行	译文	初始汉化表				
+0323	synth ball winch upsynth disco button clunksynth record	合成吊球升起合成迪斯科按钮咔哒声合成唱片	译文	初始汉化表				
+0324	synth impact	合成撞击	译文	初始汉化表				
+0325	synth crumbs	合成面包屑	译文	初始汉化表				
+0326	no WAVE tag foundno RIFF tag found	未找到 WAVE 标签未找到 RIFF 标签	译文	初始汉化表				
+0327	no RIFF tag found	未找到 RIFF 标签	译文	初始汉化表				
+0328	host supplied incorrect sample type	主机提供了错误的采样类型	译文	初始汉化表				
+0329	bits per sample is 0	每采样位数为 0	译文	初始汉化表				
+0330	bits per sample is not a multiple of 8	每采样位数不是 8 的倍数	译文	初始汉化表				
+0331	inconsistent fmt 	不一致的 fmt 	译文	初始汉化表				
+0332	bits per sample is not 8 or 16	每采样位数不是 8 或 16	译文	初始汉化表				
+0333	bits per sample is not 32	每采样位数不是 32	译文	初始汉化表				
+0334	sniper	狙击枪	译文	初始汉化表				区分大小写。
+0335	synth sniper shot	合成狙击枪射击	译文	初始汉化表				
+0336	Failed to read enough bytes.	未能读取足够字节。	译文	初始汉化表				
+0337	synth mg drysynth mg drawsynth mg tailsynth mg shot	合成机枪空枪合成机枪拔枪合成机枪尾音合成机枪射击	译文	初始汉化表				
+0338	synth mg shot	合成机枪射击	译文	初始汉化表				
+0339	fades in	淡入	译文	初始汉化表				
+0340	synth car crash	合成汽车撞击	译文	初始汉化表				
+0341	Wasapi	Wasapi	保留原文	初始汉化表				
+0342	synth blowpipe spit	合成吹箭喷射	译文	初始汉化表				
+0343	synth phone switch	合成手机切换	译文	初始汉化表				
+0344	the proof's scene is on its map	验证场景在其地图上	译文	初始汉化表				
+0345	a box of the level	关卡的一个盒体	译文	初始汉化表				
+0346	a job is out	一个任务已派发	译文	初始汉化表				
+0347	layout checked above	布局已在上方检查	译文	初始汉化表				
+0348	just added	刚刚添加	译文	初始汉化表				
+0349	every item built	所有项目已构建	译文	初始汉化表				
+0350	RoomsCopy plan must be installed in LateCellCache before view	RoomsCopy 计划必须在查看前安装到 LateCellCache 中	译文	初始汉化表				
+0351	carves replace	雕刻替换	译文	初始汉化表				
+0352	carves detach	雕刻分离	译文	初始汉化表				
+0353	starts with the bottom	从底部开始	译文	初始汉化表				
+0354	spare held alone	备用项单独持有	译文	初始汉化表				
+0355	lazy table held alone	惰性表单独持有	译文	初始汉化表				
+0356	kקB	kקB	保留原文	初始汉化表				
+0357	thread starter	线程启动器	译文	初始汉化表				
+0358	APPDATA	APPDATA	保留原文	初始汉化表				
+0359	LOCALAPPDATA	LOCALAPPDATA	保留原文	初始汉化表				
+0360	Pigeon Agents	Pigeon Agents	保留原文	初始汉化表				
+0361	divider line	分隔线	译文	初始汉化表				
+0362	fade-out	淡出	译文	初始汉化表				
+0363	Layout	布局	译文	初始汉化表				
+0364	screen only	仅屏幕	译文	初始汉化表				
+0365	popped fold	弹出的折叠栏	译文	初始汉化表				
+0366	toggle row	切换行	译文	初始汉化表				
+0367	toggle dropdown	切换下拉菜单	译文	初始汉化表				
+0368	noto-serif	noto-serif	保留原文	初始汉化表				
+0369	WINDIR	WINDIR	保留原文	初始汉化表				
+0370	Fonts	Fonts	保留原文	初始汉化表				
+0371	HOME	HOME	保留原文	初始汉化表				区分大小写。
+0372	.fonts	.fonts	保留原文	初始汉化表				
+0373	fold pick list activity	折叠选择列表活动	译文	初始汉化表				
+0374	middle button kept	中键保持	译文	初始汉化表				
+0375	tree line	树状线	译文	初始汉化表				
+0376	fold bar	折叠栏	译文	初始汉化表				
+0377	loaf weightforage weighttravel weightpreen weightcourt weightcourting males (per mille)shortest 	揣手权重觅食权重移动权重理羽权重求偶权重求偶雄鸽（千分比）最短 	译文	初始汉化表				
+0378	mouse sensitivity (rad per px)	鼠标灵敏度（弧度/像素）	译文	初始汉化表				
+0379	crowd behaviour (host only)	鸽群行为（仅限房主）	译文	初始汉化表				
+0380	custom auto cover	自定义自动遮挡	译文	初始汉化表				
+0381	your bird sees this far to each side of where you look (deg; 180 = all round, looking around then changes nothing)	你的鸽子能看到视线两侧多远（度；180 = 全周视野，此时环顾四周无变化）	译文	初始汉化表				
+0382	only cover this close to your head makes fog (m; far walls and small things never do)	只有距离头部这么近的遮挡物才会产生迷雾（米；远墙和小物体不会）	译文	初始汉化表				
+0383	how lit the hidden area stays (1 = as lit, 0 = black)	隐藏区域保持多亮（1 = 同等亮度，0 = 全黑）	译文	初始汉化表				
+0384	colour drained from the hidden area (0-1)	隐藏区域的去色程度（0-1）	译文	初始汉化表				
+0385	grey layer over the hidden area (0 = none, 1 = flat grey)	覆盖在隐藏区域上的灰色图层（0 = 无，1 = 纯灰）	译文	初始汉化表				
+0386	grey layer brightness	灰色图层亮度	译文	初始汉化表				
+0387	keeping it fair	保持公平	译文	初始汉化表				
+0388	custom dressing room groups	自定义更衣室组	译文	初始汉化表				
+0389	custom kill cam replay groups	自定义击杀回放组	译文	初始汉化表				
+0390	custom reload moves guns	自定义换弹移动枪械	译文	初始汉化表				
+0391	rubble bodies	碎石刚体	译文	初始汉化表				
+0392	: it gives way	：它会让开	译文	初始汉化表				
+0393	floor refine ahead	前方地面细化	译文	初始汉化表				
+0394	floor refine	地面细化	译文	初始汉化表				
+0395	dig take out	挖掘掏出	译文	初始汉化表				
+0396	dig loose	挖松	译文	初始汉化表				
+0397	dig wall pick	挖掘选墙	译文	初始汉化表				
+0398	dig wall ahead	前方挖墙	译文	初始汉化表				
+0399	mech pose	机械姿态	译文	初始汉化表				
+0400	a crafted pickup fits in the checked loadout	制作出的拾取物适合已检查的配装	译文	初始汉化表				
+0401	mech buttons	机械按钮	译文	初始汉化表				
+0402	mech motors	机械马达	译文	初始汉化表				
+0403	, going back	，正在返回	译文	初始汉化表				
+0404	awayto the	远离朝向	译文	初始汉化表				
+0405	to the eye	到眼部	译文	初始汉化表				
+0406	in the beak's reach	在喙的触及范围内	译文	初始汉化表				
+0407	walking toward its first endwalking toward its last endleaning	走向其首端走向其末端倾斜	译文	初始汉化表				
+0408	walking toward its last endleaning to its left sideleaning to 	走向其末端向其左侧倾斜倾斜向 	译文	初始汉化表				
+0409	stepped off	迈下	译文	初始汉化表				
+0410	weapon cuboid hull	武器长方体外壳	译文	初始汉化表				
+0411	face gear cuboid hull is always valid	面部装备长方体外壳始终有效	译文	初始汉化表				
+0412	face gear cuboid spec is always valid	面部装备长方体规格始终有效	译文	初始汉化表				
+0413	part pickupspart	部件拾取物部件	译文	初始汉化表				
+0414	part flagpart	部件旗帜部件	译文	初始汉化表				
+0415	part crowspart	部件乌鸦部件	译文	初始汉化表				
+0416	part zombie	部件丧尸	译文	初始汉化表				
+0417	flag base hull is valid	旗帜底座外壳有效	译文	初始汉化表				
+0418	flag shaft hull is valid	旗杆外壳有效	译文	初始汉化表				
+0419	flag compound rigid body is valid	旗帜复合刚体有效	译文	初始汉化表				
+0420	 with the disco ball down, so it stops dancing	 迪斯科球已落下，因此停止跳舞	译文	初始汉化表				
+0421	 and joins the dance	 并加入舞蹈	译文	初始汉化表				
+0422	is watching	正在观看	译文	初始汉化表				
+0423	: replay hold lifted	：回放暂停已解除	译文	初始汉化表				
+0424	host observe	房主观察	译文	初始汉化表				
+0425	host intents	房主意图	译文	初始汉化表				
+0426	host button and lag traces	房主按键与延迟追踪	译文	初始汉化表				
+0427	host scene	房主场景	译文	初始汉化表				
+0428	in a jump	跳跃中	译文	初始汉化表				
+0429	OFF SCREEN	屏幕外	译文	初始汉化表				
+0430	on screen,	屏幕内，	译文	初始汉化表				
+0431	, BEHIND A	，在一个之后	译文	初始汉化表				
+0432	brain gaze follow	大脑凝视跟随	译文	初始汉化表				
+0433	brain steer in air	大脑空中转向	译文	初始汉化表				
+0434	brain idle snatch glance	大脑待机啄夺一瞥	译文	初始汉化表				
+0435	brain choose	大脑选择	译文	初始汉化表				
+0436	brain beat	大脑节拍	译文	初始汉化表				
+0437	hop target surface push footing	跳跃目标表面推力落脚	译文	初始汉化表				
+0438	hop path leaves roofs	跳跃路径离开屋顶	译文	初始汉化表				
+0439	brain flight clear	大脑飞行畅通	译文	初始汉化表				
+0440	bot observe	机器人观察	译文	初始汉化表				
+0441	bot sight ray	机器人视线射线	译文	初始汉化表				
+0442	pӫB	pӫB	保留原文	初始汉化表				
+0443	match worldmatch	对局世界对局	译文	初始汉化表				
+0444	match state	对局状态	译文	初始汉化表				
+0445	match rubble	对局碎石	译文	初始汉化表				
+0446	rubble crates	碎石木箱	译文	初始汉化表				
+0447	rubble rooms	碎石房间	译文	初始汉化表				
+0448	rubble loads	碎石负载	译文	初始汉化表				
+0449	rubble avalanche	碎石雪崩	译文	初始汉化表				
+0450	gear previews and icons	装备预览与图标	译文	初始汉化表				
+0451	old lady	老太太	译文	初始汉化表				
+0452	mid 	中 	译文	初始汉化表				
+0453	spread shape: fan angle (deg)	散射形状：扇形角（度）	译文	初始汉化表				
+0454	structure: roundness (sides)	结构：圆度（边数）	译文	初始汉化表				
+0455	colours: accent / bead / stud	配色：点缀 / 珠粒 / 铆钉	译文	初始汉化表				
+0456	plank: slanted broken end (x width)	木板：倾斜断口（×宽度）	译文	初始汉化表				
+0457	spikes: length (	尖刺：长度（	译文	初始汉化表				
+0458	spikes: fan spread (degrees from upright)	尖刺：扇形展开（偏离竖直度数）	译文	初始汉化表				
+0459	tube: roundness (sides)	管体：圆度（边数）	译文	初始汉化表				
+0460	blast cone and muzzle ring: cone flare (x radius)	爆风锥与炮口环：锥口张开（×半径）	译文	初始汉化表				
+0461	blast cone and muzzle ring: muzzle ring (x radius)	爆风锥与炮口环：炮口环（×半径）	译文	初始汉化表				
+0462	grips and shoulder rest: front grip along the tube (share)	握把与肩托：前握把沿管位置（比例）	译文	初始汉化表				
+0463	grips and shoulder rest: shoulder rest along the tube (share)	握把与肩托：肩托沿管位置（比例）	译文	初始汉化表				
+0464	sight and trigger box: sight along the tube (share)	瞄具与扳机盒：瞄具沿管位置（比例）	译文	初始汉化表				
+0465	loaf: pointed ends (lower = sharper)	面包：两端尖度（越低越尖）	译文	初始汉化表				
+0466	scores: angle to the loaf (degrees)	划痕：相对面包的角度（度）	译文	初始汉化表				
+0467	colours: floured underside	配色：底部面粉	译文	初始汉化表				
+0468	mine craft weapon factory	地雷制作武器工厂	译文	初始汉化表				
+0469	mine drum: roundness (sides)	地雷鼓体：圆度（边数）	译文	初始汉化表				
+0470	springs:	弹簧：	译文	初始汉化表				
+0471	diagonal stack: tilt per layer (deg)	斜向堆叠：每层倾角（度）	译文	初始汉化表				
+0472	colours: bait crumbs	配色：诱饵面包屑	译文	初始汉化表				
+0473	where it is held at the eyes	眼部持握位置	译文	初始汉化表				
+0474	the gun on the bird (every state)	鸽子身上的枪械（所有状态）	译文	初始汉化表				
+0475	skin (painted sheets, as LATS gun skins): paint the skin sheets (off = plain colour)	皮肤（手绘贴图，同 LATS 枪械皮肤）：绘制皮肤贴图（关 = 纯色）	译文	初始汉化表				
+0476	skin (painted sheets, as LATS gun skins): sheet resolution (x factory)	皮肤（手绘贴图，同 LATS 枪械皮肤）：贴图分辨率（×出厂）	译文	初始汉化表				
+0477	shaft: sides (6 = hex bar)	杆身：边数（6 = 六角杆）	译文	初始汉化表				
+0478	hook and claw: hook curl (half turns)	钩与爪：弯钩卷曲（半圈数）	译文	初始汉化表				
+0479	hook and claw: hook smoothness (segments)	钩与爪：弯钩平滑度（分段数）	译文	初始汉化表				
+0480	hook and claw: hook taper (x bar)	钩与爪：弯钩锥度（×杆身）	译文	初始汉化表				
+0481	flat tip: flatness (x bar)	扁平头：扁平度（×杆身）	译文	初始汉化表				
+0482	body: roundness (sides)	本体：圆度（边数）	译文	初始汉化表				
+0483	body: rows of shrapnel blocks (rings)	本体：破片块排数（圈数）	译文	初始汉化表				
+0484	body: notch between rows (1 = none)	本体：排间凹槽（1 = 无）	译文	初始汉化表				
+0485	body: egg shape (lower = rounder ends)	本体：蛋形（越低两端越圆）	译文	初始汉化表				
+0486	spoon lever: length (x body height)	握柄杠杆：长度（×本体高度）	译文	初始汉化表				
+0487	lean nose up / down (deg)	头部俯仰（度）	译文	初始汉化表				
+0488	turn left / right (deg)	左右转向（度）	译文	初始汉化表				
+0489	roll (deg)	滚转（度）	译文	初始汉化表				
+0490	tilt nose up / down (deg)	头部上下倾斜（度）	译文	初始汉化表				
+0491	barrel: roundness (sides)	枪管：圆度（边数）	译文	初始汉化表				
+0492	scope: tube starts at (m from the receiver back)	瞄准镜：镜筒起点（距机匣后部米数）	译文	初始汉化表				
+0493	scope: tube ends at (m from the receiver back)	瞄准镜：镜筒终点（距机匣后部米数）	译文	初始汉化表				
+0494	stock: width (x receiver)	枪托：宽度（×机匣）	译文	初始汉化表				
+0495	colours: ebony tip and buttpad	配色：乌木前端与托底垫	译文	初始汉化表				
+0496	fit: bottom edge (along the body, 0 = legs, 1 = neck)	贴合：下边缘（沿身体，0 = 腿，1 = 颈）	译文	初始汉化表				
+0497	fit: top edge (along the body)	贴合：上边缘（沿身体）	译文	初始汉化表				
+0498	cloth: weave (higher = finer)	布料：织纹（越高越细）	译文	初始汉化表				
+0499	wrap round the beak (deg)	围绕喙部的包角（度）	译文	初始汉化表				
+0500	thickness (fatter or thinner hair)	粗细（毛发更粗或更细）	译文	初始汉化表				
+0501	curl: how far round it goes (1 = a full loop)	卷曲：环绕程度（1 = 完整一圈）	译文	初始汉化表				
+0502	curl: tips bend toward the face (below 0 = away from it, deg)	卷曲：梢部朝脸弯曲（小于 0 = 背离脸部，度）	译文	初始汉化表				
+0503	bar: bends up into the curl (deg)	横梁：向上弯入卷曲（度）	译文	初始汉化表				
+0504	shape: back against the beak is this round (0 flat)	形状：贴喙背面的圆度（0 为平）	译文	初始汉化表				
+0505	mesh: steps 	网格：步数 	译文	初始汉化表				
+0506	mesh: steps round a full curl	网格：整圈卷曲步数	译文	初始汉化表				
+0507	custom	自定义	译文	初始汉化表				
+0508	barrels: roundness (sides)	镜筒：圆度（边数）	译文	初始汉化表				
+0509	barrels: grip waist (1 = straight)	镜筒：握持收腰（1 = 笔直）	译文	初始汉化表				
+0510	barrels: objective hood flare (x objective)	镜筒：物镜遮光罩张开（×物镜）	译文	初始汉化表				
+0511	bridge and hinge: bridge length (x barrel)	镜桥与铰链：镜桥长度（×镜筒）	译文	初始汉化表				
+0512	lenses: objective lens (x hood)	镜片：物镜大小（×遮光罩）	译文	初始汉化表				
+0513	scope: roundness (sides)	瞄准镜：圆度（边数）	译文	初始汉化表				
+0514	colours: strap / hardware accent	配色：背带 / 五金点缀	译文	初始汉化表				
+0515	long machine gun: barrel scale (x base)	长机枪：枪管缩放（×基础）	译文	初始汉化表				
+0516	long machine gun: handguard scale (x base)	长机枪：护木缩放（×基础）	译文	初始汉化表				
+0517	long shotgun: barrel and tube scale (x base)	长霰弹枪：枪管与弹仓管缩放（×基础）	译文	初始汉化表				
+0518	spear grenade: length (m raw)	矛式手雷：长度（原始米数）	译文	初始汉化表				
+0519	spear grenade: grip along shaft (share)	矛式手雷：握柄沿杆位置（比例）	译文	初始汉化表				
+0520	spear grenade: fin span (x warhead radius)	矛式手雷：尾翼翼展（×弹头半径）	译文	初始汉化表				
+0521	long crowbar: shaft length scale (x base)	长撬棍：杆长缩放（×基础）	译文	初始汉化表				
+0522	long bazooka: tube length scale (x base)	长火箭筒：筒长缩放（×基础）	译文	初始汉化表				
+0523	long sniper: barrel scale (x base)	长狙击枪：枪管缩放（×基础）	译文	初始汉化表				
+0524	long sniper: brake scale (x base)	长狙击枪：制退器缩放（×基础）	译文	初始汉化表				
+0525	ready	就绪	译文	初始汉化表				区分大小写。
+0526	shake ticksscratch ticksmin ticks	抖动刻数抓挠刻数最小刻数	译文	初始汉化表				
+0527	flight max drop (m	飞行最大落差（米	译文	初始汉化表				
+0528	flight base ticksflight ticks per metreflight apex (m	飞行基础刻数每米飞行刻数飞行最高点（米	译文	初始汉化表				
+0529	flight ticks per metreflight apex (	每米飞行刻数飞行最高点（	译文	初始汉化表				
+0530	neck reaches ahead (per mille of a bob)	颈部前伸（每次点头千分比）	译文	初始汉化表				
+0531	pause before the	停顿于之前	译文	初始汉化表				
+0532	take-off wind-up on the spot (ticks)	原地起飞蓄力（刻数）	译文	初始汉化表				
+0533	take-off push-off speed (per mille of cruise)	起飞蹬离速度（巡航速度千分比）	译文	初始汉化表				
+0534	landing speed after the flare (per mille of cruise)	拉平后着陆速度（巡航速度千分比）	译文	初始汉化表				
+0535	mid-air bump distance between pigeons (m, 0 = off)	鸽子间空中碰撞距离（米，0 = 关）	译文	初始汉化表				
+0536	mid-air bump knocks out (per mille)	空中碰撞击倒率（千分比）	译文	初始汉化表				
+0537	fleeing crowd pigeon may fly off the edge (per mille)	逃跑的鸽群鸽子可能飞出边缘（千分比）	译文	初始汉化表				
+0538	hit flinch force (per	受击畏缩力度（每	译文	初始汉化表				
+0539	body shot ragdoll force (per mille)head shot 	击中身体布娃娃力度（千分比）爆头 	译文	初始汉化表				
+0540	hit while down ragdoll force (per mille)	倒地受击布娃娃力度（千分比）	译文	初始汉化表				
+0541	detail: roundness (sides)	细节：圆度（边数）	译文	初始汉化表				
+0542	colours: indicator / trim	配色：指示器 / 滚边	译文	初始汉化表				
+0543	canopy: widest point (share from the tip)	伞面：最宽处（距伞尖比例）	译文	初始汉化表				
+0544	canopy: gores (folded panels)	伞面：伞幅（折叠面数）	译文	初始汉化表				
+0545	canopy: fold	伞面：折叠	译文	初始汉化表				
+0546	canopy: furl twist (turns)	伞面：收卷扭转（圈数）	译文	初始汉化表				
+0547	canopy: rib tips at the hemstrap	伞面：伞边骨尖绑带	译文	初始汉化表				
+0548	strap: position (share from the tip)	绑带：位置（距伞尖比例）	译文	初始汉化表				
+0549	crook handle: curl (half turns)	弯柄：卷曲（半圈数）	译文	初始汉化表				
+0550	crook handle: smoothness (segments)	弯柄：平滑度（分段数）	译文	初始汉化表				
+0551	colours: ferrule and collar metal	配色：套箍与项圈金属	译文	初始汉化表				
+0552	tilt up / down (deg)	上下倾斜（度）	译文	初始汉化表				
+0553	sun glowscreen 	太阳光晕屏幕 	译文	初始汉化表				
+0554	crosshair: lock time (s)	准星：锁定时间（秒）	译文	初始汉化表				
+0555	crosshair: raise from lowered (s)	准星：从放低抬起（秒）	译文	初始汉化表				
+0556	crosshair: machine gun open 	准星：机枪扩开 	译文	初始汉化表				
+0557	crosshair: feathers on a hit	准星：命中时飞羽	译文	初始汉化表				
+0558	crosshair: feathers only when an agent 	准星：仅当特工时飞羽 	译文	初始汉化表				
+0559	crosshair: red X time (s)	准星：红叉持续时间（秒）	译文	初始汉化表				
+0560	crosshair: crafted revolver dots size (blocks)	准星：自制左轮点大小（方块）	译文	初始汉化表				
+0561	gun lowered: muzzle down (deg)	枪械放低：枪口下压（度）	译文	初始汉化表				
+0562	gun lowered: time to lower (s)	枪械放低：放低耗时（秒）	译文	初始汉化表				
+0563	pickup names grow: lettered height (cm)	拾取物名称放大：字高（厘米）	译文	初始汉化表				
+0564	textures pixelated like the old games (off: smooth like half-life 1, the default)	像老游戏一样的像素化贴图（关：像 Half-Life 1 一样平滑，默认）	译文	初始汉化表				
+0565	loading screen over a pale overcast sky (off: the old orange studio)	在苍白阴天背景上的加载画面（关：旧版橙色工作室）	译文	初始汉化表				
+0566	a fall into a hole plays its own scene (off: the plain knockout camera)	掉入洞穴时播放专属镜头（关：普通击倒镜头）	译文	初始汉化表				
+0567	the old way: blast holes pure black inside (off: the real rooms show)	旧版方式：爆破孔内部纯黑（关：显示真实房间）	译文	初始汉化表				
+0568	the old way: aiming under the open umbrella clears its cloth round the crosshair (off: it stays solid)	旧版方式：在撑开的伞下瞄准时清除准星周围伞布（关：保持实心）	译文	初始汉化表				
+0569	hand, move, turn and stretch pointers (off: the plain arrow)	手形、移动、旋转与拉伸指针（关：普通箭头）	译文	初始汉化表				
+0570	the mirror ball hangs in the map maker where it will come down (off: only its stand)	镜面球在地图制作中悬于落下位置（关：仅显示支架）	译文	初始汉化表				
+0571	placed weapons show in the map maker as their real models (off: a picture on a pin)	放置的武器在地图制作中显示真实模型（关：图钉上的图片）	译文	初始汉化表				
+0572	painted grain shows in the map maker as the crumbs a round lays (off: a painted field)	绘制的面包屑在地图制作中显示为回合生成的样子（关：绘制区域）	译文	初始汉化表				
+0573	middle mouse slides the map maker's view (off: it turns the view)	鼠标中键平移地图制作视角（关：旋转视角）	译文	初始汉化表				
+0574	my maps stand apart in the map lists with a star (off: the old lists)	我的地图在地图列表中带星标单独显示（关：旧版列表）	译文	初始汉化表				
+0575	map maker panels flush against the screen edges (off: floating with margins)	地图制作面板紧贴屏幕边缘（关：带边距浮动）	译文	初始汉化表				
+0576	map maker as four corners with hierarchy and inspector (off: files, tools and the list along the bottom)	地图制作采用四角布局并带层级与属性检查器（关：文件、工具与列表在底部）	译文	初始汉化表				
+0577	w a s d fly the map maker's view freely (off: w s zoom, a d turn it round its pivot)	W A S D 自由飞行移动地图制作视角（关：W S 缩放，A D 绕支点旋转）	译文	初始汉化表				
+0578	the map maker's fly keys move the view only while the right button is held, s snaps (off: they always fly, g snaps)	地图制作飞行键仅在按住右键时移动视角，S 吸附（关：始终飞行，G 吸附）	译文	初始汉化表				
+0579	a double click sets the map maker's pivot (off: two clicks)	双击设置地图制作支点（关：点击两次）	译文	初始汉化表				
+0580	a right click takes a placed thing off in the map maker (off: it turns it)	右键在地图制作中移除已放置物体（关：旋转物体）	译文	初始汉化表				
+0581	picking another base starts that base's own map after a warning (off: the ground is swapped under what is there)	选择另一个底图会在警告后开启该底图专属地图（关：在现有内容下方替换地面）	译文	初始汉化表				
+0582	a new roof map is rolled, a different roof every time (off: the default roof)	新建屋顶地图时随机生成，每次屋顶不同（关：默认屋顶）	译文	初始汉化表				
+0583	a prop reshaped in the map maker is rebuilt by itself every frame (off: the whole map a few times a second)	在地图制作中调整形状的道具每帧自动重建（关：每秒重建几次整张地图）	译文	初始汉化表				
+0584	the map maker's hierarchy is a tree (off: the grouped list)	地图制作层级为树状结构（关：分组列表）	译文	初始汉化表				
+0585	middle mouse glides the map maker's view like chrome's autoscroll (off: a middle drag grabs the map)	中键像 Chrome 自动滚动一样滑动地图制作视角（关：中键拖动抓取地图）	译文	初始汉化表				
+0586	the wheel turns the map maker's lens, ctrl with the wheel zooms (off, the default since 2026-11-19: the wheel zooms to the pointer)	滚轮旋转地图制作镜头，Ctrl+滚轮缩放（关，自 2026-11-19 起默认：滚轮朝指针缩放）	译文	初始汉化表				
+0587	the map maker's pivot is a small dot while the view moves (off: the big ring, always shown)	视角移动时地图制作支点显示为小圆点（关：始终显示大圆环）	译文	初始汉化表				
+0588	photo sharpness (texels per m, max)	照片清晰度（每米纹素，最大）	译文	初始汉化表				
+0589	studio light strength (0 dark, 0.85 as shot, 2 much brighter)	工作室光照强度（0 全黑，0.85 如拍摄，2 更亮）	译文	初始汉化表				
+0590	key light height (5 from the side, 89 straight above)	主光高度（5 侧面，89 正上方）	译文	初始汉化表				
+0591	edge rounding (mm)	边缘倒圆（毫米）	译文	初始汉化表				
+0592	end faces show depth (mm)	端面显示深度（毫米）	译文	初始汉化表				
+0593	close slits up to (mm)	闭合缝隙上限（毫米）	译文	初始汉化表				
+0594	tilt boxes to fit (angled grip)	倾斜方块以贴合（斜握把）	译文	初始汉化表				
+0595	Half-Life finish (emboss, grit, pixels, palette)	Half-Life 质感（浮雕、粗砺、像素、调色板）	译文	初始汉化表				
+0596	grit (roughness noise)	粗砺度（粗糙度噪点）	译文	初始汉化表				
+0597	pixel size (texels per block)	像素大小（每块纹素数）	译文	初始汉化表				
+0598	palette colours (Half-Life used 256)	调色板颜色数（Half-Life 使用 256）	译文	初始汉化表				
+0599	studio: softbox size (deg, bigger = softer shadows)	工作室：柔光箱尺寸（度，越大阴影越柔）	译文	初始汉化表				
+0600	fake filters (0 = only real light): fake emboss rim (2D filter)	伪滤镜（0 = 仅真实光照）：伪浮雕边缘（2D 滤镜）	译文	初始汉化表				
+0601	fake filters (0 = only real light): fake emboss step (mm)	伪滤镜（0 = 仅真实光照）：伪浮雕步长（毫米）	译文	初始汉化表				
+0602	fake filters (0 = only real light): fake crevice dark (depth trick)	伪滤镜（0 = 仅真实光照）：伪缝隙暗化（深度技巧）	译文	初始汉化表				
+0603	fake filters (0 = only real light): fake crevice depth (mm)	伪滤镜（0 = 仅真实光照）：伪缝隙深度（毫米）	译文	初始汉化表				
+0604	Half-Life model (the dials below act once this is ticked): real low-poly geometry wearing the photo, instead of photo boxes	Half-Life 模型（勾选后下方参数生效）：使用带照片的真实低模几何体而非照片方块	译文	初始汉化表				
+0605	Half-Life model (the dials below act once this is ticked): triangle budget	Half-Life 模型（勾选后下方参数生效）：三角形预算	译文	初始汉化表				
+0606	Half-Life model (the dials below act once this is ticked): never bend the shape more than (mm)	Half-Life 模型（勾选后下方参数生效）：形状最大偏移（毫米）	译文	初始汉化表				
+0607	Half-Life model (the dials below act once this is ticked): smooth shading below (deg, above stays a sharp edge)	Half-Life 模型（勾选后下方参数生效）：平滑着色角度阈值（度，高于此值保持锐边）	译文	初始汉化表				
+0608	Half-Life model (the dials below act once this is ticked): one texture patch spans up to (deg)	Half-Life 模型（勾选后下方参数生效）：单张贴图块最大跨度（度）	译文	初始汉化表				
+0609	LATS outline bake (the dials below act once this is ticked): trace the outline like LATS instead of photo boxes	LATS 轮廓烘焙（勾选后下方参数生效）：像 LATS 一样追踪轮廓而非照片方块	译文	初始汉化表				
+0610	LATS outline bake (the dials below act once this is ticked): pieces: 1 one shape, 2 moving parts apart, 3 every part	LATS 轮廓烘焙（勾选后下方参数生效）：部件数：1 整体，2 活动部件分离，3 全部部件	译文	初始汉化表				
+0611	LAT	LAT	保留原文	初始汉化表				
+0612	LATS outline bake (the dials below act once this is ticked): own piece when thinner than (x body)	LATS 轮廓烘焙（勾选后下方参数生效）：薄于此值时独立成件（×主体）	译文	初始汉化表				
+0613	LATS outline bake (the dials below act once this is ticked): flatten bumps and notches thinner than (mm)	LATS 轮廓烘焙（勾选后下方参数生效）：抹平薄于此值的凹凸（毫米）	译文	初始汉化表				
+0614	LATS outline bake (the dials below act once this is ticked): ...and smaller than (mm², bigger stays geometry)	LATS 轮廓烘焙（勾选后下方参数生效）：……且小于（平方毫米，更大保留为几何体）	译文	初始汉化表				
+0615	LATS outline bake (the dials below act once this is ticked): chamfer (mm)	LATS 轮廓烘焙（勾选后下方参数生效）：倒角（毫米）	译文	初始汉化表				
+0616	LATS outline bake (the dials below act once this is ticked): outline corners (mm of slack, higher = fewer polygons)	LATS 轮廓烘焙（勾选后下方参数生效）：轮廓转角（毫米容差，越高多边形越少）	译文	初始汉化表				
+0617	LATS outline bake (the dials below act once this is ticked): drop specks and holes under (texels)	LATS 轮廓烘焙（勾选后下方参数生效）：丢弃小于此值的斑点与孔洞（纹素）	译文	初始汉化表				
+0618	walk chance (per mille)	行走概率（千分比）	译文	初始汉化表				
+0619	flutter chance (per mille)	扑翅概率（千分比）	译文	初始汉化表				
+0620	follow a pigeon (per mille)	跟随鸽子概率（千分比）	译文	初始汉化表				
+0621	heading jitter (deg)	朝向抖动（度）	译文	初始汉化表				
+0622	lens width outward from the bridge (x the 2023 lens, temples stay)	镜片自鼻梁向外宽度（×2023款镜片，镜腿不变）	译文	初始汉化表				
+0623	lens outline: the 2023 pigeon's (share, 0 = the drawn one)	镜片轮廓：2023款鸽子（比例，0 = 绘制款）	译文	初始汉化表				
+0624	lens roundness (0 = as drawn, + oval, - flat top)	镜片圆度（0 = 按绘制，+ 椭圆，- 平顶）	译文	初始汉化表				
+0625	wrap (deg)	包角（度）	译文	初始汉化表				
+0626	frame: top bar reaches over the lenses (share)	镜框：顶梁覆盖镜片范围（比例）	译文	初始汉化表				
+0627	temples: end piece thickness (x the rim)	镜腿：桩头粗细（×镜框边）	译文	初始汉化表				
+0628	temples: thickness (x the rim)	镜腿：粗细（×镜框边）	译文	初始汉化表				
+0629	temples: tip thickness (x the rim)	镜腿：脚套粗细（×镜框边）	译文	初始汉化表				
+0630	temples: the hook bends late (1 = evenly along the tip)	镜腿：弯钩靠后弯曲（1 = 沿脚套均匀）	译文	初始汉化表				
+0631	nose pads: size (x)	鼻托：大小（×）	译文	初始汉化表				
+0632	grip angle (deg)	握把倾角（度）	译文	初始汉化表				
+0633	barrel: swells where it meets the frame (x)	枪管：与套筒连接处膨大（×）	译文	初始汉化表				
+0634	barrel: muzzle end narrows (x)	枪管：枪口端收窄（×）	译文	初始汉化表				
+0635	barrel: top rib height (m, 0 = no rib)	枪管：顶筋高度（米，0 = 无筋）	译文	初始汉化表				
+0636	barrel: ejector rod reaches along the barrel (share)	枪管：退壳杆沿枪管长度（比例）	译文	初始汉化表				
+0637	cylinder: chambers sit this far out (share)	弹巢：弹室偏外位置（比例）	译文	初始汉化表				
+0638	grip: thickness front to back (x)	握把：前后厚度（×）	译文	初始汉化表				
+0639	grip: belly swell (x)	握把：鼓肚程度（×）	译文	初始汉化表				
+0640	grip: butt cap thickness (m, 0 = no cap)	握把：底盖厚度（米，0 = 无盖）	译文	初始汉化表				
+0641	trigger and guard: guard size (x)	扳机与护圈：护圈大小（×）	译文	初始汉化表				
+0642	trigger and guard: guard bar thickness (x)	扳机与护圈：护圈杆粗细（×）	译文	初始汉化表				
+0643	hammer: size (x)	击锤：大小（×）	译文	初始汉化表				
+0644	magazine curve (deg)	弹匣弯度（度）	译文	初始汉化表				
+0645	crowd brain (host only)	鸽群大脑（仅房主）	译文	初始汉化表				
+0646	hop rules (shared sim)	跳跃规则（共享模拟）	译文	初始汉化表				
+0647	shape and size (whole mesh, as in LATS): length (along the barrel)	形状与尺寸（整体网格，同 LATS）：长度（沿枪管）	译文	初始汉化表				
+0648	shape and size (whole mesh, as in LATS): height (taller / shorter)	形状与尺寸（整体网格，同 LATS）：高度（更高 / 更矮）	译文	初始汉化表				
+0649	shape and size (whole mesh, as in LATS): width (thickness)	形状与尺寸（整体网格，同 LATS）：宽度（厚度）	译文	初始汉化表				
+0650	shape and size (whole mesh, as in LATS): front half longer (muzzle / top end)	形状与尺寸（整体网格，同 LATS）：前半加长（枪口 / 顶端）	译文	初始汉化表				
+0651	shape and size (whole mesh, as in LATS): back half longer (stock / grip end)	形状与尺寸（整体网格，同 LATS）：后半加长（枪托 / 握把端）	译文	初始汉化表				
+0652	string: lean, every other one the other way (deg)	串绳：倾斜，隔一个反向（度）	译文	初始汉化表				
+0653	crackers: roundness (sides)	鞭炮：圆度（边数）	译文	初始汉化表				
+0654	end bands: end	端箍：末端	译文	初始汉化表				
+0655	end bands: stands out (x radius)	端箍：凸出程度（×半径）	译文	初始汉化表				
+0656	end bands: crimp at the very end (x radius)	端箍：最末端卷边（×半径）	译文	初始汉化表				
+0657	fuse: roundness (sides)	引信：圆度（边数）	译文	初始汉化表				
+0658	colours: fuse tip	配色：引信头	译文	初始汉化表				
+0659	blade: edge sweeps up to the tip (share)	刀刃：刃口向刀尖上扬（比例）	译文	初始汉化表				
+0660	handle: swell in the middle (share)	刀柄：中部膨大（比例）	译文	初始汉化表				
+0661	handle: roundness (0 boxy, 1 oval)	刀柄：圆度（0 方正，1 椭圆）	译文	初始汉化表				
+0662	butter: position (share from the tip)	黄油：位置（距刀尖比例）	译文	初始汉化表				
+0663	stick: roundness (sides)	棒体：圆度（边数）	译文	初始汉化表				
+0664	end caps: crimped end capsend caps: cap 	端盖：压接端盖端盖：盖 	译文	初始汉化表				
+0665	end caps: cap swell (x radius)	端盖：盖体膨大（×半径）	译文	初始汉化表				
+0666	end caps: crimp at the very end (x radius)	端盖：最末端卷边（×半径）	译文	初始汉化表				
+0667	label band: stands out (x radius)	标签带：凸出程度（×半径）	译文	初始汉化表				
+0668	handle: smoothness (segments)	手柄：平滑度（分段数）	译文	初始汉化表				
+0669	motor shiver	马达抖动	译文	初始汉化表				
+0670	muzzle flip	枪口上跳	译文	初始汉化表				
+0671	motor housing: roundness (sides)	马达外壳：圆度（边数）	译文	初始汉化表				
+0672	battery pack: width (x housing)	电池包：宽度（×外壳）	译文	初始汉化表				
+0673	blow tube: taper (nozzle end x housing end)	吹风管：锥度（喷嘴端×外壳端）	译文	初始汉化表				
+0674	blow tube: roundness (sides)	吹风管：圆度（边数）	译文	初始汉化表				
+0675	nozzle: flare (x tube end)	喷嘴：张开（×管端）	译文	初始汉化表				
+0676	nozzle: mouth (x nozzle)	喷嘴：口部（×喷嘴）	译文	初始汉化表				
+0677	shape: roundness (sides)	形状：圆度（边数）	译文	初始汉化表				
+0678	barrels: how far apart (x radius)	枪管：间距（×半径）	译文	初始汉化表				
+0679	barrels: muzzle flare (below 1 choke, above 1 bell)	枪管：枪口张开（小于 1 收束，大于 1 喇叭口）	译文	初始汉化表				
+0680	barrels: bore holes (x radius)	枪管：内膛孔（×半径）	译文	初始汉化表				
+0681	hammers and lever: hammer size (x factory)	击锤与杠杆：击锤大小（×出厂）	译文	初始汉化表				
+0682	trigger guard and triggers: guard position (m from the receiver back)	扳机护圈与扳机：护圈位置（距机匣后部米数）	译文	初始汉化表				
+0683	trigger guard and triggers: guard size (x factory)	扳机护圈与扳机：护圈大小（×出厂）	译文	初始汉化表				
+0684	colours: bores	配色：内膛	译文	初始汉化表				
+0685	Cosmetic	装饰	译文	初始汉化表				
+0686	long sniper	长狙击枪	译文	初始汉化表				
+0687	weapon crafts	自制武器	译文	初始汉化表				
+0688	open canopy: cloth sag between ribs (share)	撑开伞面：伞骨间布料下垂（比例）	译文	初始汉化表				
+0689	runner: below the top (times the rise)	滑套：低于顶部（×升起高度）	译文	初始汉化表				
+0690	receiver: corner cut (x factory)	机匣：切角（×出厂）	译文	初始汉化表				
+0691	barrel: breech swell (x radius)	枪管：膛尾膨大（×半径）	译文	初始汉化表				
+0692	barrel: muzzle flare (below 1 choke, above 1 bell)	枪管：枪口张开（小于 1 收束，大于 1 喇叭口）	译文	初始汉化表				
+0693	barrel: bore hole (x radius)	枪管：内膛孔（×半径）	译文	初始汉化表				
+0694	magazine tube: roundness (sides)	弹仓管：圆度（边数）	译文	初始汉化表				
+0695	pump: starts past the receiver (	泵动护木：起始于机匣之后（	译文	初始汉化表				
+0696	pump: thickness (x tube radius)	泵动护木：厚度（×管半径）	译文	初始汉化表				
+0697	pump: groove depth (1 = smooth)	泵动护木：凹槽深度（1 = 平滑）	译文	初始汉化表				
+0698	pump: end round-off (1 = square)	泵动护木：端面倒圆（1 = 方角）	译文	初始汉化表				
+0699	pump: roundness (sides)	泵动护木：圆度（边数）	译文	初始汉化表				
+0700	stock and pad: stock width (x receiver)	枪托与托垫：枪托宽度（×机匣）	译文	初始汉化表				
+0701	trigger guard and trigger: guard position (m from the receiver back)	扳机护圈与扳机：护圈位置（距机匣后部米数）	译文	初始汉化表				
+0702	trigger guard and trigger: guard size (x factory)	扳机护圈与扳机：护圈大小（×出厂）	译文	初始汉化表				
+0703	front bead: size (x factory)	前准星珠：大小（×出厂）	译文	初始汉化表				
+0704	outer roll: spiral twist (turns over the	外卷：螺旋扭转（圈数覆盖	译文	初始汉化表				
+0705	outer roll: loose striking end (x radius)	外卷：松散击打端（×半径）	译文	初始汉化表				
+0706	outer roll: squashed grip (share)	外卷：压扁握柄（比例）	译文	初始汉化表				
+0707	rubber band: position (share from the striking end)	橡皮筋：位置（距击打端比例）	译文	初始汉化表				
+0708	colours: hollow core	配色：空心内芯	译文	初始汉化表				
+0709	City street below	下方城市街道	译文	初始汉化表				
+0710	Endless drop below	下方无尽深渊	译文	初始汉化表				
+0711	The city round the map	地图周围的城市	译文	初始汉化表				
+0712	Classic	经典模式	译文	初始汉化表	玩法名称			
+0713	Team Deathmatch	团队死斗	译文	初始汉化表	玩法名称			
+0714	Deathmatch	死斗模式	译文	初始汉化表	玩法名称			
+0715	Group	编组	译文	初始汉化表				
+0716	wWidthd	w宽度d	译文	初始汉化表				
+0717	length mmseat	长度毫米座面	译文	初始汉化表				
+0718	seat depth mm	座深（毫米）	译文	初始汉化表				
+0719	back height mm	靠背高（毫米）	译文	初始汉化表				
+0720	crown half mm	帽冠半宽（毫米）	译文	初始汉化表				
+0721	rim height mm	帽檐高（毫米）	译文	初始汉化表				
+0722	Out of bounds access	越界访问	译文	初始汉化表				
+0723	Default	默认	译文	初始汉化表				
+0724	off	关	译文	初始汉化表				区分大小写。
+0725	map	地图	译文	初始汉化表				
+0726	Any	任意	译文	初始汉化表				
+0727	description() is deprecated; use Display	description() 已弃用；请使用 Display	译文	初始汉化表				
+0728	Roof	屋顶	译文	初始汉化表				
+0729	Train station	火车站	译文	初始汉化表				
+0730	Park	公园	译文	初始汉化表				
+0731	Tree branches	树枝	译文	初始汉化表				
+0732	Random roof	随机屋顶	译文	初始汉化表	地图名称			
+0733	the fields marked inside the parts follow	部件内标记的字段如下所示	译文	初始汉化表				
+0734	not a Pigeon black box recording (wrong magic)	不是鸽子黑匣子录像（魔数错误）	译文	初始汉化表				
+0735	match host moved to you	对局房主已转移给你	译文	初始汉化表				
+0736	 (warm-up)	 （热身）	译文	初始汉化表				
+0737	home network	家庭网络	译文	初始汉化表				
+0738	THE MAP DID NOT ARRIVE	地图未能抵达	译文	初始汉化表				
+0739	Medium	中等	译文	初始汉化表				
+0740	latest is home before a read	读取前 latest 已就绪	译文	初始汉化表				
+0741	spare is home before a read	读取前 spare 已就绪	译文	初始汉化表				
+0742	Same	相同	译文	初始汉化表				
+0743	Unreadable	无法读取	译文	初始汉化表				
+0744	Checking	检查中	译文	初始汉化表				
+0745	REMOVED FROM MATCH	已被移出对局	译文	初始汉化表				
+0746	UPDATE REQUIRED	需要更新	译文	初始汉化表				
+0747	HOST ON OLDER VERSION	房主版本较旧	译文	初始汉化表				
+0748	NOT THE SAME BUILD	构建版本不同	译文	初始汉化表				
+0749	NO ANSWER	无响应	译文	初始汉化表				
+0750	host closed or refused	房主已关闭或拒绝	译文	初始汉化表				
+0751	read job sent	读取任务已发送	译文	初始汉化表				
+0752	Missing	缺失	译文	初始汉化表				
+0753	Wrong	错误	译文	初始汉化表				
+0754	group body index fits in u16	组刚体索引适合 u16	译文	初始汉化表				
+0755	a big group	一个大组	译文	初始汉化表				
+0756	XκB	XκB	保留原文	初始汉化表				
+0757	rows of sixteen	每行十六个	译文	初始汉化表				
+0758	unplaced body	未放置的刚体	译文	初始汉化表				
+0759	Too small Extended XMP segment	扩展 XMP 段过小	译文	初始汉化表				
+0760	Too small app1 length	app1 长度过小	译文	初始汉化表				
+0761	Too small app2 segment	app2 段过小	译文	初始汉化表				
+0762	Too small APP13 length	APP13 长度过小	译文	初始汉化表				
+0763	Too short of a length for App14 segment	App14 段长度过短	译文	初始汉化表				
+0764	Too small APP14 length	APP14 长度过小	译文	初始汉化表				
+0765	Invalid Huffman length in image	图像中的 Huffman 长度无效	译文	初始汉化表				
+0766	Bogus Huffman table definition	无效的 Huffman 表定义	译文	初始汉化表				
+0767	Encountered Huffman table with excessive length in DHT	在 DHT 中遇到长度过长的 Huffman 表	译文	初始汉化表				
+0768	Invalid DQT length. Length should be greater than 2	无效的 DQT 长度，长度应大于 2	译文	初始汉化表				
+0769	Error decoding SOF Marker, Number of components cannot be zero.	解码 SOF 标记出错，分量数不能为零。	译文	初始汉化表				
+0770	Too many bytes skipped	跳过字节过多	译文	初始汉化表				
+0771	explicit panic	显式 panic	译文	初始汉化表				
+0772	Desktop	桌面	译文	初始汉化表				
+0773	Recordings	录像	译文	初始汉化表				
+0774	USERPROFILE	USERPROFILE	保留原文	初始汉化表				
+0775	mic\n	麦克风\n	译文	初始汉化表				表中的 \n 表示换行。
+0776	Windows	Windows	保留原文	初始汉化表				
+0777	 Pigeon Agents recording	 Pigeon Agents 录像	译文	初始汉化表				
+0778	copy	复制	译文	初始汉化表				
+0779	+faststart	+faststart	保留原文	初始汉化表				
+0780	Pigeon Agents - Free on Steam	Pigeon Agents - Steam 免费游玩	译文	初始汉化表				
+0781	an array of length 3	长度为 3 的数组	译文	初始汉化表				
+0782	Premature End of image	图像提前结束	译文	初始汉化表				
+0783	[strict-mode]: Extra bytes between headers	[严格模式]：标头之间有多余字节	译文	初始汉化表				
+0784	Negative seek	负向寻址	译文	初始汉化表				
+0785	DNL	DNL	保留原文	初始汉化表				
+0786	DRIAPPC	DRIAPPC	保留原文	初始汉化表				
+0787	APP	APP	保留原文	初始汉化表				区分大小写。
+0788	UNKNOWN	未知	译文	初始汉化表				
+0789	UɻB	UɻB	保留原文	初始汉化表				
+0790	NVENC (graphics card)	NVENC（显卡）	译文	初始汉化表				
+0791	level paint vb	关卡绘制顶点缓冲	译文	初始汉化表				
+0792	level moved	关卡已移动	译文	初始汉化表				
+0793	level ao bind	关卡环境光遮蔽绑定	译文	初始汉化表				
+0794	level ao field	关卡环境光遮蔽场	译文	初始汉化表				
+0795	frame bind	帧绑定	译文	初始汉化表				
+0796	bird sun	鸟类日照	译文	初始汉化表				
+0797	post and timers	后处理与计时器	译文	初始汉化表				
+0798	capture readback	捕获回读	译文	初始汉化表				
+0799	surface present	表面呈现	译文	初始汉化表				
+0800	pigeon vbpigeon ibpigeon drawpose bind-Z	鸽子顶点缓冲鸽子索引缓冲鸽子绘制姿态 绑定-Z	译文	初始汉化表				
+0801	prop vb live	实时道具顶点缓冲	译文	初始汉化表				
+0802	water vb	水面顶点缓冲	译文	初始汉化表				
+0803	hanging lines vb	悬线顶点缓冲	译文	初始汉化表				
+0804	chips vb	碎屑顶点缓冲	译文	初始汉化表				
+0805	head sight face	头部视线面	译文	初始汉化表				
+0806	strings vb	细线顶点缓冲	译文	初始汉化表				
+0807	fuel vb	燃料顶点缓冲	译文	初始汉化表				
+0808	lifted rig	抬升骨架	译文	初始汉化表				
+0809	lifted rig corners	抬升骨架边角	译文	初始汉化表				
+0810	loose spans	松散跨段	译文	初始汉化表				
+0811	cables vb	电缆顶点缓冲	译文	初始汉化表				
+0812	spot shadow	聚光灯阴影	译文	初始汉化表				
+0813	photo layer upload	照片层上传	译文	初始汉化表				
+0814	frame only	仅帧	译文	初始汉化表				
+0815	level over its depth, roofs	关卡深度覆盖，屋顶	译文	初始汉化表				
+0816	level over its depth, the roofs outside the slabs	关卡深度覆盖，楼板外的屋顶	译文	初始汉化表				
+0817	level over its depth, render walls and concrete	关卡深度覆盖，渲染墙体与混凝土	译文	初始汉化表				
+0818	level over its depth, the rest	关卡深度覆盖，其余部分	译文	初始汉化表				
+0819	level over its depth, the rest's second pass	关卡深度覆盖，其余部分第二遍	译文	初始汉化表				
+0820	level over its depth, the rest's third pass	关卡深度覆盖，其余部分第三遍	译文	初始汉化表				
+0821	level over its depth, the park's figures	关卡深度覆盖，公园人物	译文	初始汉化表				
+0822	level moved over its depth, render walls and concrete	移动关卡深度覆盖，渲染墙体与混凝土	译文	初始汉化表				
+0823	level moved over its depth, the rest	移动关卡深度覆盖，其余部分	译文	初始汉化表				
+0824	level moved over its depth, the rest's second pass	移动关卡深度覆盖，其余部分第二遍	译文	初始汉化表				
+0825	level moved over its depth, the rest's third pass	移动关卡深度覆盖，其余部分第三遍	译文	初始汉化表				
+0826	prop photos	道具照片	译文	初始汉化表				
+0827	prop bind	道具绑定	译文	初始汉化表				
+0828	gi split depth pass2	全局光照分离深度第二遍	译文	初始汉化表				
+0829	hiz pass1 depth	层级Z缓冲第一遍深度	译文	初始汉化表				
+0830	level bake	关卡烘焙	译文	初始汉化表				
+0831	label = 'level plain over its depth'	label = '纯色关卡深度覆盖'	译文	初始汉化表				
+0832	label = 'level moved plain over its depth'	label = '纯色移动关卡深度覆盖'	译文	初始汉化表				
+0833	out of memory	内存不足	译文	初始汉化表				
+0834	gpu timer resolve	GPU 计时器解析	译文	初始汉化表				
+0835	gi timer resolve	全局光照计时器解析	译文	初始汉化表				
+0836	device is lost	设备已丢失	译文	初始汉化表				
+0837	descriptor retry:	描述符重试：	译文	初始汉化表				
+0838	Ohos	Ohos	保留原文	初始汉化表				
+0839	Android	Android	保留原文	初始汉化表				
+0840	park tile mip	公园地砖多级纹理	译文	初始汉化表				
+0841	sky clouds	天空云层	译文	初始汉化表				
+0842	sky clouds mips	天空云层多级纹理	译文	初始汉化表				
+0843	loose slot meta	松散槽位元数据	译文	初始汉化表				
+0844	feather vanes	羽片	译文	初始汉化表				
+0845	wing ib	翅膀索引缓冲	译文	初始汉化表				
+0846	calm start	平稳启动	译文	初始汉化表				
+0847	gi area lights	全局光照面光源	译文	初始汉化表				
+0848	pipeline thread	管线线程	译文	初始汉化表				
+0849	a scoped	作用域	译文	初始汉化表				
+0850	boot extras thread	启动附加内容线程	译文	初始汉化表				
+0851	boot disco thread	启动迪斯科线程	译文	初始汉化表				
+0852	wgsl level bake thread	WGSL 关卡烘焙线程	译文	初始汉化表				
+0853	wgsl misc thread	WGSL 杂项线程	译文	初始汉化表				
+0854	wgsl extras thread	WGSL 附加内容线程	译文	初始汉化表				
+0855	wgsl level b thread	WGSL 关卡 B 线程	译文	初始汉化表				
+0856	level props 0	关卡道具 0	译文	初始汉化表				
+0857	level props 1	关卡道具 1	译文	初始汉化表				
+0858	level props 2	关卡道具 2	译文	初始汉化表				
+0859	level props 3	关卡道具 3	译文	初始汉化表				
+0860	level props 4	关卡道具 4	译文	初始汉化表				
+0861	volfog volumes	体积雾体积	译文	初始汉化表				
+0862	inject bind	注入绑定	译文	初始汉化表				
+0863	composite bind	合成绑定	译文	初始汉化表				
+0864	volfog scatter 0	体积雾散射 0	译文	初始汉化表				
+0865	volfog scatter 1	体积雾散射 1	译文	初始汉化表				
+0866	gi radiosity	全局光照辐射度	译文	初始汉化表				
+0867	gi rad g2	全局光照辐射度 g2	译文	初始汉化表				
+0868	gi rad vol6 g3	全局光照辐射度 vol6 g3	译文	初始汉化表				
+0869	gi rad prep g3	全局光照辐射度预处理 g3	译文	初始汉化表				
+0870	gi area ratio g2	全局光照区域比率 g2	译文	初始汉化表				
+0871	gi area eaw g2	全局光照区域 eaw g2	译文	初始汉化表				
+0872	gi area eaw g3	全局光照区域 eaw g3	译文	初始汉化表				
+0873	geforce rtx 5070 ti	geforce rtx 5070 ti	保留原文	初始汉化表				
+0874	the driver refuses Vulkan	驱动拒绝 Vulkan	译文	初始汉化表				
+0875	mali-	mali-	保留原文	初始汉化表				
+0876	level turned depth ib	关卡转向深度索引缓冲	译文	初始汉化表				
+0877	level over its depth, metal	关卡深度覆盖，金属	译文	初始汉化表				
+0878	level moved over its depth, hedges and curbs	移动关卡深度覆盖，树篱与路缘	译文	初始汉化表				
+0879	level moved over its depth, the park's figures	移动关卡深度覆盖，公园人物	译文	初始汉化表				
+0880	level moved over its depth, baked cut rubble	移动关卡深度覆盖，烘焙切割碎石	译文	初始汉化表				
+0881	arc(	arc(	保留原文	初始汉化表				
+0882	arc 	arc 	保留原文	初始汉化表				
+0883	arc™	arc™	保留原文	初始汉化表				
+0884	custom gpu 0405	custom gpu 0405	保留原文	初始汉化表				
+0885	custom gpu 0932	custom gpu 0932	保留原文	初始汉化表				
+0886	van gogh	van gogh	保留原文	初始汉化表				
+0887	intel hd 	intel hd 	保留原文	初始汉化表				
+0888	geforce mx	geforce mx	保留原文	初始汉化表				
+0889	 mx1	 mx1	保留原文	初始汉化表				
+0890	 mx2	 mx2	保留原文	初始汉化表				
+0891	 mx3	 mx3	保留原文	初始汉化表				
+0892	 mx4	 mx4	保留原文	初始汉化表				
+0893	 mx5	 mx5	保留原文	初始汉化表				
+0894	refusing software fallback	拒绝软件回退	译文	初始汉化表				
+0895	legacy Intel Gen7.5-Gen11 Vulkan driver	旧版 Intel Gen7.5-Gen11 Vulkan 驱动	译文	初始汉化表				
+0896	Intel Tiger Lake Windows Vulkan device creation and render hangs	Intel Tiger Lake Windows Vulkan 设备创建与渲染卡死	译文	初始汉化表				
+0897	GeForce MX Windows Vulkan startup interruption	GeForce MX Windows Vulkan 启动中断	译文	初始汉化表				
+0898	RTX 4090 Laptop 621.47 Windows Vulkan pipeline crash	RTX 4090 Laptop 621.47 Windows Vulkan 管线崩溃	译文	初始汉化表				
+0899	RTX	RTX	保留原文	初始汉化表				
+0900	legacy NVIDIA Kepler Vulkan driver	旧版 NVIDIA Kepler Vulkan 驱动	译文	初始汉化表				
+0901	AMD 15d8 Windows Vulkan renderer startup out of memory	AMD 15d8 Windows Vulkan 渲染器启动内存不足	译文	初始汉化表				
+0902	AMD 15e7 Windows Vulkan early surface acquire interruption	AMD 15e7 Windows Vulkan 早期表面获取中断	译文	初始汉化表				
+0903	AMD Radeon RX 7000 series Windows Vulkan driver instability	AMD Radeon RX 7000 系列 Windows Vulkan 驱动不稳定	译文	初始汉化表				
+0904	RX 580 2048SP Vulkan startup crash	RX 580 2048SP Vulkan 启动崩溃	译文	初始汉化表				
+0905	lifted paint vb	抬升绘制顶点缓冲	译文	初始汉化表				
+0906	loose pose	松散姿态	译文	初始汉化表				
+0907	level spatial sight ib	关卡空间视线索引缓冲	译文	初始汉化表				
+0908	a buffer	缓冲区	译文	初始汉化表				
+0909	chip bins ib	碎屑分箱索引缓冲	译文	初始汉化表				
+0910	no budget needed	无需预算	译文	初始汉化表				
+0911	mesh lines	网格线条	译文	初始汉化表				
+0912	device idle wait timed out before surface reconfigure	重新配置表面前等待设备空闲超时	译文	初始汉化表				
+0913	loading 	加载中 	译文	初始汉化表				
+0914	SurfaceFrame texture accessed after present	呈现后访问了 SurfaceFrame 纹理	译文	初始汉化表				
+0915	gi volume6 b	全局光照 volume6 b	译文	初始汉化表				
+0916	head sight	头部视线	译文	初始汉化表				
+0917	gi screen out	全局光照屏幕输出	译文	初始汉化表				
+0918	device poll failed: device is lost	设备轮询失败：设备已丢失	译文	初始汉化表				
+0919	gi compute frame bind	全局光照计算帧绑定	译文	初始汉化表				
+0920	DX12 unsupported on the returned card: 	返回的显卡不支持 DX12： 	译文	初始汉化表				
+0921	sticky DX12 FXC crash guard	黏性 DX12 FXC 崩溃防护	译文	初始汉化表				
+0922	egui-	egui-	保留原文	初始汉化表				
+0923	msaa color	MSAA 颜色	译文	初始汉化表				
+0924	made above	在上方生成	译文	初始汉化表				
+0925	dynamic resolution stretch	动态分辨率拉伸	译文	初始汉化表				
+0926	hiz cull	层级Z缓冲剔除	译文	初始汉化表				
+0927	hiz mip0 msaa 2	层级Z缓冲 mip0 MSAA 2	译文	初始汉化表				
+0928	hiz mip0 1x 2	层级Z缓冲 mip0 1x 2	译文	初始汉化表				
+0929	hiz down 2	层级Z缓冲降采样 2	译文	初始汉化表				
+0930	oob fog pl	越界雾管线	译文	初始汉化表				
+0931	oob fog bind	越界雾绑定	译文	初始汉化表				
+0932	water look	水面外观	译文	初始汉化表				
+0933	hiz full	完整层级Z缓冲	译文	初始汉化表				
+0934	hiz mip0 bg	层级Z缓冲 mip0 背景	译文	初始汉化表				
+0935	hiz mip0 2 bg	层级Z缓冲 mip0 2 背景	译文	初始汉化表				
+0936	hiz down bg	层级Z缓冲降采样背景	译文	初始汉化表				
+0937	hiz down 2 bg	层级Z缓冲降采样 2 背景	译文	初始汉化表				
+0938	g2 bind	g2 绑定	译文	初始汉化表				
+0939	graphics-hook	graphics-hook	保留原文	初始汉化表				
+0940	Intel Iris Xe 101.4314 DX12 DXC shader rejection	Intel Iris Xe 101.4314 DX12 DXC 着色器拒绝	译文	初始汉化表				
+0941	Intel Iris Xe 101.7095 DX12 DXC shader rejection	Intel Iris Xe 101.7095 DX12 DXC 着色器拒绝	译文	初始汉化表				
+0942	OBS	OBS	保留原文	初始汉化表				
+0943	Overwolf	Overwolf	保留原文	初始汉化表				
+0944	Bandicam	Bandicam	保留原文	初始汉化表				
+0945	plain screen	纯色屏幕	译文	初始汉化表				
+0946	sky clouds finer mip	天空云层精细多级纹理	译文	初始汉化表				
+0947	prop picture glass	道具图像玻璃	译文	初始汉化表				
+0948	prime window	预热窗口	译文	初始汉化表				
+0949	gi rad vol6 bind	全局光照辐射度 vol6 绑定	译文	初始汉化表				
+0950	gi area ratio g2 bind	全局光照区域比率 g2 绑定	译文	初始汉化表				
+0951	integrated-fast	核显快速模式	译文	初始汉化表				
+0952	loading picture	加载画面	译文	初始汉化表				
+0953	sky clouds bake	天空云层烘焙	译文	初始汉化表				
+0954	leaf card bake	叶片卡片烘焙	译文	初始汉化表				
+0955	gi area hist 0	全局光照区域历史 0	译文	初始汉化表				
+0956	gi area hist 1	全局光照区域历史 1	译文	初始汉化表				
+0957	gi area cfg ratiogi area cfg eaw0gi area cfg eaw	全局光照区域配置比率全局光照区域配置 eaw0全局光照区域配置 eaw	译文	初始汉化表				
+0958	gi area cfg eaw0gi area cfg eaw1gi area cfg eaw2	全局光照区域配置 eaw0全局光照区域配置 eaw1全局光照区域配置 eaw2	译文	初始汉化表				
+0959	gi area cfg eaw1	全局光照区域配置 eaw1	译文	初始汉化表				
+0960	gi area cfg eaw2	全局光照区域配置 eaw2	译文	初始汉化表				
+0961	half smoke down	半分辨率烟雾降采样	译文	初始汉化表				
+0962	prop picture	道具图像	译文	初始汉化表				
+0963	prop picture sun shadow	道具图像日照阴影	译文	初始汉化表				
+0964	shadow cascades	级联阴影	译文	初始汉化表				
+0965	pigeon device	鸽子设备	译文	初始汉化表				
+0966	window priming hit a surface error while rebuilding	窗口预热在重建时遇到表面错误	译文	初始汉化表				
+0967	loading screen to game	加载画面切换至游戏	译文	初始汉化表				
+0968	device idle wait timed out before surface drop	释放表面前等待设备空闲超时	译文	初始汉化表				
+0969	vsync switch	垂直同步切换	译文	初始汉化表				
+0970	loading frame	加载帧	译文	初始汉化表				
+0971	loading no shadow	无阴影加载	译文	初始汉化表				
+0972	loading skin	加载皮肤	译文	初始汉化表				
+0973	prop picture ao infoprop picture	道具图像环境光遮蔽信息道具图像	译文	初始汉化表				
+0974	gi rad vol6	全局光照辐射度 vol6	译文	初始汉化表				
+0975	gi area eaw 1	全局光照区域 eaw 1	译文	初始汉化表				
+0976	gi area eaw 2	全局光照区域 eaw 2	译文	初始汉化表				
+0977	gi area eaw 3	全局光照区域 eaw 3	译文	初始汉化表				
+0978	shadow dirty	阴影脏标记	译文	初始汉化表				
+0979	roof bake bind	屋顶烘焙绑定	译文	初始汉化表				
+0980	park bark bake	公园树皮烘焙	译文	初始汉化表				
+0981	gi depth down msaa4	全局光照深度降采样 MSAA4	译文	初始汉化表				
+0982	roof atlas bake	屋顶图集烘焙	译文	初始汉化表				
+0983	roof bake empty	屋顶烘焙为空	译文	初始汉化表				
+0984	ground ring bake	地面圆环烘焙	译文	初始汉化表				
+0985	ground bake empty	地面烘焙为空	译文	初始汉化表				
+0986	gi normal edge 1x	全局光照法线边缘 1x	译文	初始汉化表				
+0987	gi depth down msaa4 bind	全局光照深度降采样 MSAA4 绑定	译文	初始汉化表				
+0988	ground bake vb	地面烘焙顶点缓冲	译文	初始汉化表				
+0989	pigeon base color	鸽子基础颜色	译文	初始汉化表				
+0990	spot lights	聚光灯	译文	初始汉化表				
+0991	gi lights, reset and radiosity	全局光照光源、重置与辐射度	译文	初始汉化表				
+0992	gi voxel l0	全局光照体素 l0	译文	初始汉化表				
+0993	gi voxel l1	全局光照体素 l1	译文	初始汉化表				
+0994	gi voxel l2	全局光照体素 l2	译文	初始汉化表				
+0995	gi dirty l1	全局光照脏标记 l1	译文	初始汉化表				
+0996	gi voxel update 	全局光照体素更新 	译文	初始汉化表				
+0997	gi voxel update bind	全局光照体素更新绑定	译文	初始汉化表				
+0998	wall bake pl	墙体烘焙管线	译文	初始汉化表				
+0999	room boxes	房间包围盒	译文	初始汉化表				
+1000	gi apply dirty l0	全局光照应用脏标记 l0	译文	初始汉化表				
+1001	gi reduce l1	全局光照归约 l1	译文	初始汉化表				
+1002	gi reduce l2	全局光照归约 l2	译文	初始汉化表				
+1003	pick read	拾取读取	译文	初始汉化表				
+1004	a sent frame was lost	已发送的帧丢失	译文	初始汉化表				
+1005	pigeon shader store	鸽子着色器存储	译文	初始汉化表				
+1006	level depth	关卡深度	译文	初始汉化表				
+1007	ground ring	地面圆环	译文	初始汉化表				
+1008	sky clouds mip	天空云层多级纹理	译文	初始汉化表				
+1009	frame tap	帧采样	译文	初始汉化表				
+1010	gpu timer	GPU 计时器	译文	初始汉化表				
+1011	gi timer readback	全局光照计时器回读	译文	初始汉化表				
+1012	rating	评分	译文	初始汉化表				
+1013	bot	机器人	译文	初始汉化表	Tab 计分板与机器人标识			
+1014	[QUIT] closing:	[退出] 正在关闭：	译文	初始汉化表				
+1015	Packing...	正在打包...	译文	初始汉化表				
+1016	reaching the report server	正在连接报告服务器	译文	初始汉化表				
+1017	starting the upload	正在开始上传	译文	初始汉化表				
+1018	sending the	正在发送	译文	初始汉化表				
+1019	reading the server's answer	正在读取服务器响应	译文	初始汉化表				
+1020	Sent	已发送	译文	初始汉化表				
+1021	Saved, sends later	已保存，稍后发送	译文	初始汉化表				
+1022	Not sent	未发送	译文	初始汉化表				
+1023	the newest match (the picked one is gone)	最新对局（所选对局已不存在）	译文	初始汉化表				
+1024	the newest matchan older match the player	最新对局玩家选择的较早对局	译文	初始汉化表				
+1025	an older match the player picked	玩家选择的较早对局	译文	初始汉化表				
+1026	; includes scrubbed Map Maker session log	；包含已脱敏的地图制作会话日志	译文	初始汉化表				
+1027	; more follows next launch	；其余内容将在下次启动时发送	译文	初始汉化表				
+1028	the game ended abruptly during this match (killed or the PC switched off)	本场对局期间游戏异常终止（被强制结束或电脑断电）	译文	初始汉化表				
+1029	player chose Quit during this match	玩家在本场对局期间选择了退出	译文	初始汉化表				
+1030	Could not pack the report	无法打包报告	译文	初始汉化表				
+1031	: timed out	：超时	译文	初始汉化表				
+1032	: the server name was not found	：未找到服务器名称	译文	初始汉化表				
+1033	: could not connect	：无法连接	译文	初始汉化表				
+1034	: the connection was cut	：连接已中断	译文	初始汉化表				
+1035	: the server's answer was not understood	：无法理解服务器响应	译文	初始汉化表				
+1036	: the secure connection failed	：安全连接失败	译文	初始汉化表				
+1037	open request	打开请求	译文	初始汉化表				
+1038	redirect policy	重定向策略	译文	初始汉化表				
+1039	read response	读取响应	译文	初始汉化表				
+1040	open session	打开会话	译文	初始汉化表				
+1041	: server not found	：未找到服务器	译文	初始汉化表				
+1042	: connection dropped	：连接断开	译文	初始汉化表				
+1043	: unreadable response	：响应无法读取	译文	初始汉化表				
+1044	: secure connection failed	：安全连接失败	译文	初始汉化表				
+1045	pigeon agents test rooftop	鸽子特工测试屋顶	译文	初始汉化表				
+1046	 · test rooftop	 · 测试屋顶	译文	初始汉化表				
+1047	: test rooftop	：测试屋顶	译文	初始汉化表				
+1048	POST	POST	保留原文	初始汉化表				
+1049	GET	GET	保留原文	初始汉化表				
+1050	[WORKSHOP]	[创意工坊]	译文	初始汉化表				
+1051	[MAPSYNC]	[地图同步]	译文	初始汉化表				
+1052	PANIC 	PANIC 	保留原文	初始汉化表				
+1053	NATIVE CRASH	原生崩溃	译文	初始汉化表				
+1054	crash: a crash dump was left by an earlier session (dump at the end of the log)	崩溃：上次会话留下了崩溃转储文件（转储位于日志末尾）	译文	初始汉化表				
+1055	crash: no clean shutdowncrash: the game ended without closing; its last error output 	崩溃：未正常关闭崩溃：游戏未关闭即结束；其最后错误输出 	译文	初始汉化表				
+1056	crash: fatal error during startup or the window event loop (see QUIT)	崩溃：启动或窗口事件循环期间发生致命错误（见 QUIT）	译文	初始汉化表				
+1057	crash: the game crashed (minidump at the end of the log)	崩溃：游戏发生崩溃（迷你转储位于日志末尾）	译文	初始汉化表				
+1058	crash: a stack overflow (at the end of the log)	崩溃：栈溢出（位于日志末尾）	译文	初始汉化表				
+1059	crash: a native crash outside Rust's checks (code and place at the end of the log)	崩溃：Rust 检查之外的原生崩溃（代码与位置位于日志末尾）	译文	初始汉化表				
+1060	crash: the game stopped on an error it caught (PANIC line in the log)	崩溃：游戏因捕获到错误而停止（见日志中的 PANIC 行）	译文	初始汉化表				
+1061	application hang (terminated while unresponsive)	应用程序挂起（无响应时被终止）	译文	初始汉化表				
+1062	cause unknown	原因未知	译文	初始汉化表				
+1063	REPLACE-ME	REPLACE-ME	保留原文	初始汉化表				
+1064	match.pbox.gz	match.pbox.gz	保留原文	初始汉化表				
+1065	action=community	action=community	保留原文	初始汉化表				
+1066	X-Pigeon-Keywarn	X-Pigeon-Keywarn	保留原文	初始汉化表				
+1067	action=publish	action=publish	保留原文	初始汉化表				
+1068	recent	最近	译文	初始汉化表				
+1069	close	关闭	译文	初始汉化表				
+1070	a tuple of size 2	大小为 2 的元组	译文	初始汉化表				
+1071	"""reason"": ""session"""	"""reason"": ""session"""	保留原文	初始汉化表				
+1072	ABCDEFGHJKLMNPQRSTUVWXYZ23456789	ABCDEFGHJKLMNPQRSTUVWXYZ23456789	保留原文	初始汉化表				
+1073	corrupt deflate stream	损坏的 deflate 流	译文	初始汉化表				
+1074	INFO  pigeon: [SESSION] start 	INFO  pigeon: [SESSION] start 	保留原文	初始汉化表				
+1075	Expecting 	正在等待 	译文	初始汉化表				
+1076	 acks!	 个确认！	译文	初始汉化表				
+1077	GPU] adapter 	GPU] 适配器 	译文	初始汉化表				
+1078	sig=	sig=	保留原文	初始汉化表				
+1079	 (AMD proprietary shader compiler)	 （AMD 专有着色器编译器）	译文	初始汉化表				
+1080	player's	玩家的	译文	初始汉化表				
+1081	host's	房主的	译文	初始汉化表				
+1082	5 s after a host was heard again	重新收到房主消息 5 秒后	译文	初始汉化表				
+1083	a planned host move	计划中的房主迁移	译文	初始汉化表				
+1084	 (off: today's buffer)	 （关闭：今日缓冲）	译文	初始汉化表				
+1085	 (left this round, back for the next)	 （本回合已离开，下回合返回）	译文	初始汉化表				
+1086	 (rejoin after host change)	 （更换房主后重新加入）	译文	初始汉化表				
+1087	stays on its starting spots: looking round and pecking, never walking off or flying	停留在初始点：环顾四周并啄食，绝不走开或飞走	译文	初始汉化表				
+1088	the round is not on	回合未进行中	译文	初始汉化表				
+1089	the moved-on host's record	已迁移房主的记录	译文	初始汉化表				
+1090	the host side of the match that moved on	已迁移对局的房主端	译文	初始汉化表				
+1091	the client's old host	客户端的旧房主	译文	初始汉化表				
+1092	the client copies of the match	对局的客户端副本	译文	初始汉化表				
+1093	the match moved on to the next round	对局进入下一回合	译文	初始汉化表				
+1094	my copy ran past the handover tick	我的副本运行超过了移交刻	译文	初始汉化表				
+1095	the host side of the handed over match	已移交对局的房主端	译文	初始汉化表				
+1096	the client copy for after the handover	移交后的客户端副本	译文	初始汉化表				
+1097	the host's own record of the matchthe client's confirmed copy (the host's commands on 	房主自己的对局记录客户端已确认的副本（房主指令作用于 	译文	初始汉化表				
+1098	the client's confirmed copy (the host's commands on the host's snapshot, hash-checked)	客户端已确认的副本（房主指令作用于房主快照，已校验哈希）	译文	初始汉化表				
+1099	stopped thereplayed 	停在那里回放了 	译文	初始汉化表				
+1100	played on to its end	播放直至结束	译文	初始汉化表				
+1101	no detail	无详情	译文	初始汉化表				
+1102	, made at the match's start	，于对局开始时创建	译文	初始汉化表				
+1103	catch-up	追赶进度	译文	初始汉化表				
+1104	Jump	跳跃	译文	初始汉化表				
+1105	Mating	求偶	译文	初始汉化表				
+1106	replay.pbox	replay.pbox	保留原文	初始汉化表				
+1107	ticks missing from the tape (the match thread stalled longer than the tape holds)	磁带中缺少刻数据（对局线程卡顿时间超过磁带容量）	译文	初始汉化表				
+1108	the match clock went back (new or restarted match)	对局时钟回退（新对局或重开对局）	译文	初始汉化表				
+1109	comes for it although the crowd leaves it alone otherwise	虽然鸽群通常不理会它，但还是会朝它过来	译文	初始汉化表				
+1110	; it had the game's priority for the last of it	；在最后阶段它拥有游戏优先级	译文	初始汉化表				
+1111	bot: true	bot: true	保留原文	初始汉化表				
+1112	evenbunched after the far match 	远端对局后均匀聚集 	译文	初始汉化表				
+1113	the far match sent them unevenly	远端对局发送不均匀	译文	初始汉化表				
+1114	Slot	槽位	译文	初始汉化表				
+1115	latest is home before dispatch	分发前最新状态已就绪	译文	初始汉化表				
+1116	closed while graphics	图形阶段关闭	译文	初始汉化表				
+1117	recording.busy	recording.busy	保留原文	初始汉化表				
+1118	replay marker tooltip	回放标记提示	译文	初始汉化表				
+1119	the replay ended	回放已结束	译文	初始汉化表				
+1120	starting to close	正在开始关闭	译文	初始汉化表				
+1121	between frames	帧间	译文	初始汉化表				
+1122	between sections	分段间	译文	初始汉化表				
+1123	frame start	帧开始	译文	初始汉化表				
+1124	agent test banner	特工测试横幅	译文	初始汉化表				
+1125	error output	错误输出	译文	初始汉化表				
+1126	access violation (memory read or write at a bad address)	访问违规（读写了无效的内存地址）	译文	初始汉化表				
+1127	heap corruptionin-page	堆损坏页内	译文	初始汉化表				
+1128	in-page error (the disk could not page code or data in)	页内错误（磁盘无法换入代码或数据）	译文	初始汉化表				
+1129	C++ exception (from a driver or library)	C++ 异常（来自驱动或库）	译文	初始汉化表				
+1130	picture back	画面恢复	译文	初始汉化表				
+1131	fullscreen borderless (exclusive fallback)	无边框全屏（独占全屏回退）	译文	初始汉化表				
+1132	windowed	窗口化	译文	初始汉化表				
+1133	fullscreen exclusive	独占全屏	译文	初始汉化表				
+1134	monitor query failed	显示器查询失败	译文	初始汉化表				
+1135	all exclusive video modes rejected by display driver	显示驱动拒绝了所有独占视频模式	译文	初始汉化表				
+1136	 ͿB	 ͿB	保留原文	初始汉化表				
+1137	xݿB	xݿB	保留原文	初始汉化表				
+1138	graphics start never finished	图形启动未能完成	译文	初始汉化表				
+1139	avx2	avx2	保留原文	初始汉化表				
+1140	sRGBA aware	感知 sRGBA	译文	初始汉化表				
+1141	No mapping found for UUID	未找到该 UUID 的映射	译文	初始汉化表				
+1142	takes the mousewatch only: the mouse goes through it and it is 	捕获鼠标仅观看：鼠标会穿透它且它是 	译文	初始汉化表				
+1143	watch only: the mouse goes through it and it is never activated	仅观看：鼠标会穿透它且永远不会被激活	译文	初始汉化表				
+1144	gate cap	门限上限	译文	初始汉化表				
+1145	in the	位于	译文	初始汉化表				
+1146	above normal	高于正常	译文	初始汉化表				
+1147	Games	游戏	译文	初始汉化表				
+1148	not a replay file	不是回放文件	译文	初始汉化表				
+1149	world tick	世界刻	译文	初始汉化表				
+1150	world soft 	世界柔体 	译文	初始汉化表				
+1151	world wrestles	世界角力	译文	初始汉化表				
+1152	water solver	水流解算器	译文	初始汉化表				
+1153	soft bodies	柔体	译文	初始汉化表				
+1154	grabbed victim has doll	被抓目标拥有布娃娃	译文	初始汉化表				
+1155	water read patch	水面读取补丁	译文	初始汉化表				
+1156	Standard	标准	译文	初始汉化表				
+1157	1room	1个房间	译文	初始汉化表				
+1158	room extras	房间附加内容	译文	初始汉化表				
+1159	every seat is taken	所有座位均已坐满	译文	初始汉化表				
+1160	steam is offline	Steam 处于离线状态	译文	初始汉化表				
+1161	kick	踢出	译文	初始汉化表				
+1162	party	队伍	译文	初始汉化表				
+1163	gonestill running, 	已离开仍在运行， 	译文	初始汉化表				
+1164	still running, but 	仍在运行，但 	译文	初始汉化表				
+1165	match still running	对局仍在运行	译文	初始汉化表				
+1166	telling other builds	通知其他版本	译文	初始汉化表				
+1167	ping estimate	延迟估算	译文	初始汉化表				
+1168	on join	加入时	译文	初始汉化表				
+1169	host let in	房主允许加入	译文	初始汉化表				
+1170	 (not due)	 (未到期)	译文	初始汉化表				
+1171	could not	无法	译文	初始汉化表				
+1172	is hooked	已挂载	译文	初始汉化表				
+1173	InvalidPathP	无效路径P	译文	初始汉化表				
+1174	no room to joinlet in\n	没有可加入的房间允许加入\n	译文	初始汉化表				表中的 \n 表示换行。
+1175	let in	允许加入	译文	初始汉化表				
+1176	a player already connected, 	一名玩家已连接， 	译文	初始汉化表				
+1177	the first packet to this player, so Steam opened the connection inside the call, 	发给该玩家的首个数据包，因此 Steam 在调用内部建立了连接， 	译文	初始汉化表				
+1178	, first contact	, 首次接触	译文	初始汉化表				
+1179	room value	房间值	译文	初始汉化表				
+1180	Serialized inline stats message	序列化的内联统计消息	译文	初始汉化表				
+1181	SDR network config fetch attempt	SDR 网络配置获取尝试	译文	初始汉化表				
+1182	Bypass	绕过	译文	初始汉化表				
+1183	Hidden	已隐藏	译文	初始汉化表				
+1184	live branch	正式分支	译文	初始汉化表				
+1185	confirmed public release	已确认公开发布	译文	初始汉化表				
+1186	Wrong password	密码错误	译文	初始汉化表				
+1187	The host cannot check the password	房主无法校验密码	译文	初始汉化表				
+1188	Invalid	无效	译文	初始汉化表				
+1189	App	应用	译文	初始汉化表				区分大小写。
+1190	LocalNetworkConfigLocalR	本地网络配置LocalR	译文	初始汉化表				
+1191	LocalP2PICENoPublicAddresses	本地P2P ICE无公网地址	译文	初始汉化表				
+1192	RemoteP2PICENoPublicAddresses	远程P2P ICE无公网地址	译文	初始汉化表				
+1193	MiscP2PRendezvous	杂项P2P会合	译文	初始汉化表				
+1194	MiscP2PNATFirewall	杂项P2P NAT防火墙	译文	初始汉化表				
+1195	URL Protocol	URL 协议	译文	初始汉化表				
+1196	map maker look at target	地图制作看向目标	译文	初始汉化表				
+1197	Build roof	建造屋顶	译文	初始汉化表				
+1198	Erase roof	擦除屋顶	译文	初始汉化表				
+1199	String a cable	拉设电缆	译文	初始汉化表				
+1200	Draw where everybody starts	绘制所有人的出生点	译文	初始汉化表				
+1201	Grain field	面包屑区域	译文	初始汉化表				
+1202	Turnnew look	转向新外观	译文	初始汉化表				
+1203	new look	新外观	译文	初始汉化表				
+1204	Remove	移除	译文	初始汉化表				
+1205	Weaponmap maker 	武器地图制作 	译文	初始汉化表				
+1206	map maker weapon	地图制作武器	译文	初始汉化表				
+1207	inspect oob go	检查越界前往	译文	初始汉化表				
+1208	Go to itinspect	前往该处检查	译文	初始汉化表				
+1209	inspect main building	检查主建筑	译文	初始汉化表				
+1210	Shape	形状	译文	初始汉化表				
+1211	Open	打开	译文	初始汉化表				
+1212	Material	材质	译文	初始汉化表				
+1213	group drawer props	道具抽屉分组	译文	初始汉化表				
+1214	group select props	道具选择分组	译文	初始汉化表				
+1215	Select allgroup lock	全选分组锁定	译文	初始汉化表				
+1216	group lock props	分组锁定道具	译文	初始汉化表				
+1217	group unlock props	分组解锁道具	译文	初始汉化表				
+1218	group remove props	分组移除道具	译文	初始汉化表				
+1219	group tool cable	工具分组电缆	译文	初始汉化表				
+1220	group tool rope	工具分组绳索	译文	初始汉化表				
+1221	group remove ropes	分组移除绳索	译文	初始汉化表				
+1222	map maker snap mode	地图制作吸附模式	译文	初始汉化表				
+1223	map maker grid mode	地图制作网格模式	译文	初始汉化表				
+1224	new	新建	译文	初始汉化表				
+1225	Try it (F1)	试玩 (F1)	译文	初始汉化表				
+1226	apply live	实时应用	译文	初始汉化表				
+1227	Apply	应用	译文	初始汉化表				
+1228	map shelf order	地图架排序	译文	初始汉化表				
+1229	inspect roof brush done	检查屋顶笔刷完成	译文	初始汉化表				
+1230	map maker roof brush storeys	地图制作屋顶笔刷层数	译文	初始汉化表				
+1231	Name	名称	译文	初始汉化表				
+1232	inspect unpack custom	检查解包自定义	译文	初始汉化表				
+1233	Unpack	解包	译文	初始汉化表				
+1234	sky template name	天空模板名称	译文	初始汉化表				
+1235	inspect rope remove	检查绳索移除	译文	初始汉化表				
+1236	inspect shape remove	检查形状移除	译文	初始汉化表				
+1237	all	全部	译文	初始汉化表				
+1238	map folder named	地图文件夹已命名	译文	初始汉化表				
+1239	folder cancel	取消文件夹	译文	初始汉化表				
+1240	folder delete	删除文件夹	译文	初始汉化表				
+1241	Melee	近战	译文	初始汉化表				
+1242	map maker texture filtering	地图制作纹理过滤	译文	初始汉化表				
+1243	Knockout width	淘汰区宽度	译文	初始汉化表				
+1244	Knockout depth	淘汰区深度	译文	初始汉化表				
+1245	map apply windows whole	全图应用窗户	译文	初始汉化表				
+1246	live invite	实时邀请	译文	初始汉化表				
+1247	Host	房主	译文	初始汉化表				
+1248	end live	结束实时	译文	初始汉化表				
+1249	leave live	离开实时	译文	初始汉化表				
+1250	edit spawns	编辑出生点	译文	初始汉化表				
+1251	add spawn	添加出生点	译文	初始汉化表				
+1252	auto spawns	自动出生点	译文	初始汉化表				
+1253	Station hall	车站大厅	译文	初始汉化表				
+1254	shaping surprise	塑形随机	译文	初始汉化表				
+1255	shaping plain	塑形默认	译文	初始汉化表				
+1256	As it comes	保持原样	译文	初始汉化表				
+1257	shaping remove	塑形移除	译文	初始汉化表				
+1258	map maker dial	地图制作旋钮	译文	初始汉化表				
+1259	inspect area clear	检查区域清除	译文	初始汉化表				
+1260	Erase All	全部擦除	译文	初始汉化表				
+1261	inspect 	检查 	译文	初始汉化表				
+1262	inspect remove spot	检查移除点位	译文	初始汉化表				
+1263	inspect clear aim	检查清除瞄准	译文	初始汉化表				
+1264	inspect plain	检查默认	译文	初始汉化表				
+1265	map maker teams	地图制作队伍	译文	初始汉化表				
+1266	lobbymaps$min > 	大厅地图$min > 	译文	初始汉化表				
+1267	Jump into an open match, or start straight away with bots on an official map.	直接加入一场公开对局，或在官方地图上立即与电脑玩家开局。	译文	初始汉化表				
+1268	Your party and the quick match: the leader starts the search and everyone goes in together.	你的队伍与快速对局：由队长发起匹配，所有人一同进入。	译文	初始汉化表				
+1269	Quick Play	快速开始	译文	初始汉化表				
+1270	Cancel Quick Play	取消快速开始	译文	初始汉化表				
+1271	Enter: select, Esc: quit	Enter：选择，Esc：退出	译文	初始汉化表				
+1272	A: select, B: quit	A：选择，B：退出	译文	初始汉化表				
+1273	REPLAY	回放	译文	初始汉化表				
+1274	NEMESIS	宿敌	译文	初始汉化表				
+1275	SLOW MOTION	慢动作	译文	初始汉化表				
+1276	ROUND OVER	回合结束	译文	初始汉化表				
+1277	Wheel: zoom   ·   Jump or Shoot: skip	滚轮：缩放   ·   跳跃或射击：跳过	译文	初始汉化表				
+1278	Send gameplay and crash data	发送游玩与崩溃数据	译文	初始汉化表				
+1279	report note	报告备注	译文	初始汉化表				
+1280	Match	对局	译文	初始汉化表				
+1281	pause browser	暂停浏览器	译文	初始汉化表				
+1282	report failed	报告失败	译文	初始汉化表				
+1283	report cancelled	报告已取消	译文	初始汉化表				
+1284	options preview	选项预览	译文	初始汉化表				
+1285	dance keys	舞蹈按键	译文	初始汉化表				
+1286	scoreschatyou are 	分数聊天你是 	译文	初始汉化表				
+1287	you are revealed	你已暴露	译文	初始汉化表				
+1288	REVEALED	已暴露	译文	初始汉化表				
+1289	pigeon toast	鸽子提示	译文	初始汉化表				
+1290	CREDITS	制作人员	译文	初始汉化表				
+1291	options back	选项返回	译文	初始汉化表				
+1292	OPTIONS	选项	译文	初始汉化表				
+1293	options buttons	选项按钮	译文	初始汉化表				
+1294	HOME NETWORK	家庭网络	译文	初始汉化表				
+1295	home net	家庭网络	译文	初始汉化表				
+1296	GAME OVERYOU FELL IN	游戏结束你掉进了	译文	初始汉化表				
+1297	YOU FELL INTO A HOLE	你掉进了洞里	译文	初始汉化表				
+1298	Escape	退出	译文	初始汉化表				
+1299	riding along	搭乘中	译文	初始汉化表				
+1300	pigeon inventory	鸽子物品栏	译文	初始汉化表				
+1301	INVENTORY	物品栏	译文	初始汉化表				
+1302	pigeon inventory slots	鸽子物品栏槽位	译文	初始汉化表				
+1303	Right click	右键点击	译文	初始汉化表				
+1304	RatedR	已评分R	译文	初始汉化表				
+1305	lobby map plate rate area	大厅地图卡评分区域	译文	初始汉化表				
+1306	lobby edit map	大厅编辑地图	译文	初始汉化表				
+1307	Dressing room	更衣室	译文	初始汉化表				
+1308	Map	地图	译文	初始汉化表				
+1309	What you wear	你的装扮	译文	初始汉化表				
+1310	Revolver	左轮手枪	译文	初始汉化表				
+1311	Sniper	狙击步枪	译文	初始汉化表				区分大小写。
+1312	Bazooka	火箭筒	译文	初始汉化表				
+1313	Shotgun	霰弹枪	译文	初始汉化表				
+1314	Grenade	手雷	译文	初始汉化表				区分大小写。
+1315	Pin	别针	译文	初始汉化表				
+1316	How you look	你的外观	译文	初始汉化表				
+1317	Unseen	未看到	译文	初始汉化表				
+1318	UnseenS	未看到S	译文	初始汉化表				
+1319	Seen	已看到	译文	初始汉化表				
+1320	dressing name over the head	更衣室头顶名称	译文	初始汉化表				
+1321	dressing turn	更衣室转向	译文	初始汉化表				
+1322	Golden Classic	经典金色	译文	初始汉化表				
+1323	a menu openeda key let goyou let go of a	菜单已打开松开了按键你松开了	译文	初始汉化表				
+1324	you let go of a key	你松开了一个按键	译文	初始汉化表				
+1325	press a number to move it	按数字键移动它	译文	初始汉化表				
+1326	its slot emptied	其槽位已清空	译文	初始汉化表				
+1327	the same number again	再次按下相同数字	译文	初始汉化表				
+1328	map maker gizmo words	地图制作操作控件文字	译文	初始汉化表				
+1329	Map from above	俯视地图	译文	初始汉化表				
+1330	Pigeon starts spread over the whole map	鸽子出生点分布在整张地图上	译文	初始汉化表				
+1331	Pigeons start all over the map again	鸽子重新在整张地图上出生	译文	初始汉化表				
+1332	map maker props	地图制作道具	译文	初始汉化表				
+1333	shape it	塑形	译文	初始汉化表				
+1334	weaponIt 	武器它 	译文	初始汉化表				
+1335	remove spot	移除点位	译文	初始汉化表				
+1336	Look at	看向	译文	初始汉化表				
+1337	Snap to	吸附到	译文	初始汉化表				
+1338	map maker gizmo plate	地图制作操作控件底板	译文	初始汉化表				
+1339	its icon	其图标	译文	初始汉化表				
+1340	map maker view toggle	地图制作视图切换	译文	初始汉化表				
+1341	saveautosavemap 	保存自动保存地图 	译文	初始汉化表				
+1342	map maker update chip	地图制作更新徽标	译文	初始汉化表				
+1343	inspect world go	检查世界前往	译文	初始汉化表				
+1344	Out-of-bounds knockout	越界淘汰	译文	初始汉化表				
+1345	Placed	已放置	译文	初始汉化表				
+1346	Locked	已锁定	译文	初始汉化表				
+1347	Floor hole knockout	落洞淘汰	译文	初始汉化表				
+1348	inspect ground go	检查地面前往	译文	初始汉化表				
+1349	inspect remove container	检查移除容器	译文	初始汉化表				
+1350	map maker past row	地图制作历史行	译文	初始汉化表				
+1351	Opened	已打开	译文	初始汉化表				
+1352	map maker side title	地图制作侧栏标题	译文	初始汉化表				
+1353	MAP MAKER	地图制作	译文	初始汉化表				
+1354	map maker side	地图制作侧栏	译文	初始汉化表				
+1355	Free rotation	自由旋转	译文	初始汉化表				
+1356	map maker tools	地图制作工具	译文	初始汉化表				
+1357	map maker looseness	地图制作松弛度	译文	初始汉化表				
+1358	Maps	地图	译文	初始汉化表				
+1359	A copy	副本	译文	初始汉化表				
+1360	map maker shelf row	地图制作货架行	译文	初始汉化表				
+1361	roof drawn on	屋顶绘制于	译文	初始汉化表				
+1362	menu video	菜单视频	译文	初始汉化表				
+1363	rate map card	地图评分卡片	译文	初始汉化表				
+1364	knocked out	被淘汰	译文	初始汉化表				
+1365	create lobby	创建大厅	译文	初始汉化表				
+1366	 · friend	 · 好友	译文	初始汉化表				
+1367	REPLAYS	回放列表	译文	初始汉化表				
+1368	replay playback bar	回放控制栏	译文	初始汉化表				
+1369	Beta Tester	测试玩家	译文	初始汉化表				
+1370	the players' room	玩家房间	译文	初始汉化表				
+1371	dressing hint	更衣室提示	译文	初始汉化表				
+1372	Drag to walk round your pigeon, wheel to come closer	拖动围绕鸽子旋转视角，滚轮拉近距离	译文	初始汉化表				
+1373	Right stick to walk round your pigeon	右摇杆围绕鸽子旋转视角	译文	初始汉化表				
+1374	Damage	伤害	译文	初始汉化表				
+1375	Stamina	体力	译文	初始汉化表				
+1376	Pigeon HP	鸽子生命值	译文	初始汉化表				
+1377	map maker game modes	地图制作游戏模式	译文	初始汉化表				
+1378	Rule presets	规则预设	译文	初始汉化表				
+1379	Space	空格	译文	初始汉化表				
+1380	Roof style	屋顶样式	译文	初始汉化表				
+1381	inspect apply roof whole	检查全图应用屋顶	译文	初始汉化表				
+1382	map maker inspector lock	地图制作检查器锁定	译文	初始汉化表				
+1383	map maker page note	地图制作页面备注	译文	初始汉化表				
+1384	Publishing...	发布中...	译文	初始汉化表				
+1385	Unpublishing...	取消发布中...	译文	初始汉化表				
+1386	Unpublished	未发布	译文	初始汉化表				
+1387	Publish	发布	译文	初始汉化表				
+1388	Unpublish	取消发布	译文	初始汉化表				
+1389	Elevation	海拔高度	译文	初始汉化表				
+1390	Left out	已忽略	译文	初始汉化表				
+1391	Looseness	松弛度	译文	初始汉化表				
+1392	Heights	高度	译文	初始汉化表				
+1393	Wire toughness	线缆韧性	译文	初始汉化表				
+1394	map maker panels hidden	地图制作面板已隐藏	译文	初始汉化表				
+1395	Panels hidden (H)	面板已隐藏 (H)	译文	初始汉化表				
+1396	map maker sky gizmo	地图制作天空控件	译文	初始汉化表				
+1397	Overcast	阴天	译文	初始汉化表				
+1398	Warmth	色温	译文	初始汉化表				
+1399	Haze	薄雾	译文	初始汉化表				
+1400	Clouds	云层	译文	初始汉化表				
+1401	Cloud softness	云层柔和度	译文	初始汉化表				
+1402	screen size	屏幕尺寸	译文	初始汉化表				
+1403	the W key	W 键	译文	初始汉化表				
+1404	On the ground	在地面上	译文	初始汉化表				
+1405	map maker drawer	地图制作抽屉	译文	初始汉化表				
+1406	Duplicated	已复制	译文	初始汉化表				
+1407	duplicated group of	已复制分组共	译文	初始汉化表				
+1408	left of	剩余	译文	初始汉化表				
+1409	pigeon hud	鸽子HUD	译文	初始汉化表				
+1410	too tired to fly	太累了飞不动	译文	初始汉化表				
+1411	match chat line	对局聊天行	译文	初始汉化表				
+1412	create maps rail	创建地图栏	译文	初始汉化表				
+1413	choose team	选择队伍	译文	初始汉化表				
+1414	NEXT MATCH	下一局	译文	初始汉化表				
+1415	lobby hide area	大厅隐藏区域	译文	初始汉化表				
+1416	🔒 password	🔒 密码	译文	初始汉化表	密码提示			
+1417	lobby buttons	大厅按钮	译文	初始汉化表				
+1418	open slot	空位	译文	初始汉化表				
+1419	HOSTS  	房主  	译文	初始汉化表				
+1420	HOST  	房主  	译文	初始汉化表				
+1421	not ready	未准备	译文	初始汉化表				
+1422	READY	已准备	译文	初始汉化表				区分大小写。
+1423	lobby kick	大厅踢人	译文	初始汉化表				
+1424	top left update chip	左上角更新徽标	译文	初始汉化表				
+1425	build refusal	版本拒绝	译文	初始汉化表				
+1426	lobby invite drop	大厅邀请下拉	译文	初始汉化表				
+1427	lobby invite drawer	大厅邀请抽屉	译文	初始汉化表				
+1428	replays tabs	回放标签页	译文	初始汉化表				
+1429	star rate map card	星级评价地图卡	译文	初始汉化表				
+1430	password prompt	密码提示	译文	初始汉化表				
+1431	RELOADING	换弹中	译文	初始汉化表				
+1432	MELEE	近战	译文	初始汉化表				
+1433	PLAY	开始游戏	译文	初始汉化表				区分大小写。
+1434	play settings	游戏设置	译文	初始汉化表				
+1435	play buttons	开始按钮	译文	初始汉化表				
+1436	party slot	队伍槽位	译文	初始汉化表				
+1437	chat bg	聊天背景	译文	初始汉化表				
+1438	pause dim	暂停压暗	译文	初始汉化表				
+1439	Enter: select, Esc: close	Enter：选择，Esc：关闭	译文	初始汉化表				
+1440	A: select, B: close	A：选择，B：关闭	译文	初始汉化表				
+1441	quit box	退出框	译文	初始汉化表				
+1442	pigeon busy bar	鸽子进度条	译文	初始汉化表				
+1443	community page	社区页面	译文	初始汉化表				
+1444	map maker coop voice	地图制作合作语音	译文	初始汉化表				
+1445	Far dimming	远景变暗	译文	初始汉化表				
+1446	map folder move pick	地图文件夹移动选择	译文	初始汉化表				
+1447	map maker weapon loot table	地图制作武器掉落表	译文	初始汉化表				
+1448	Hide damage feed	隐藏伤害信息	译文	初始汉化表				
+1449	the split between the hierarchy and the inspector	层级视图与检查器之间的分隔线	译文	初始汉化表				
+1450	map maker gear starting items	地图制作初始装备	译文	初始汉化表				
+1451	Start with Marker	初始携带标记器	译文	初始汉化表				
+1452	map maker players exact count	地图制作玩家精确人数	译文	初始汉化表				
+1453	map maker quick search	地图制作快速搜索	译文	初始汉化表				
+1454	gameplay oob bounds	游玩越界边界	译文	初始汉化表				
+1455	map maker oob bounds	地图制作越界边界	译文	初始汉化表				
+1456	Depth m	深度 (m)	译文	初始汉化表				
+1457	grain field done	面包屑区域完成	译文	初始汉化表				
+1458	inspect apply windows whole	检查全图应用窗户	译文	初始汉化表				
+1459	Applied windows to whole map	已将窗户应用到整张地图	译文	初始汉化表				
+1460	Destructibility	可破坏性	译文	初始汉化表				
+1461	Ctrl erase	Ctrl 擦除	译文	初始汉化表				
+1462	R turn	R 旋转	译文	初始汉化表				
+1463	Ctrl erase, Shift+drag size	Ctrl 擦除，Shift+拖动调整大小	译文	初始汉化表				
+1464	S size, R turn	S 大小，R 旋转	译文	初始汉化表				
+1465	map maker plan	地图制作平面图	译文	初始汉化表				
+1466	There is no place to keep maps on this PC	此电脑上没有可用于保存地图的位置	译文	初始汉化表				
+1467	Look speed	视角速度	译文	初始汉化表				
+1468	Show pigeon starts	显示鸽子出生点	译文	初始汉化表				
+1469	on: the buildings go down forever	开启：建筑物向下无限延伸	译文	初始汉化表				
+1470	Rope	绳索	译文	初始汉化表				
+1471	map maker view mode	地图制作视图模式	译文	初始汉化表				
+1472	map maker strip	地图制作工具条	译文	初始汉化表				
+1473	Anti-aliasing	抗锯齿	译文	初始汉化表				
+1474	Ambient occlusion	环境光遮蔽	译文	初始汉化表				
+1475	undo	撤销	译文	初始汉化表				
+1476	what is picked	当前选中项	译文	初始汉化表				
+1477	Fog of war	战争迷雾	译文	初始汉化表				
+1478	map maker scene	地图制作场景	译文	初始汉化表				
+1479	from belowin the inspector on	从下方在检查器中开启	译文	初始汉化表				
+1480	in the inspector	在检查器中	译文	初始汉化表				
+1481	from the drawer, bottom left	从左下角的抽屉中	译文	初始汉化表				
+1482	Right click turn	右键旋转	译文	初始汉化表				
+1483	Ctrl exact	Ctrl 精确	译文	初始汉化表				
+1484	Click where the cable ends: anywhere, through walls too. Right click or Esc lets go of it. Hold Ctrl to put the end exactly where you point.	点击电缆终点位置：任意位置，也可穿墙。右键或 Esc 取消。按住 Ctrl 可将终点精确放到指针所指处。	译文	初始汉化表				
+1485	Click where a cable starts: a pole's top, a corner, a wall, anywhere. Then click where it ends. Hold Ctrl to put an end exactly where you point. Esc puts the tool away.	点击电缆起点位置：电线杆顶部、墙角、墙面等任意位置，再点击终点位置。按住 Ctrl 可将终点精确放到指针所指处。按 Esc 收起工具。	译文	初始汉化表				
+1486	C mode, RMB resetLet go to take it away.Let go to build it.C mode@Let go to put it down exactly	C 模式，右键重置松开以移除。松开以建造。C 模式@松开以精确放置	译文	初始汉化表				
+1487	C mode, Shift snap	C 模式，Shift 吸附	译文	初始汉化表				
+1488	Shift+drag corners, C mode	Shift+拖动边角，C 模式	译文	初始汉化表				
+1489	Shift+drag size	Shift+拖动调整大小	译文	初始汉化表				
+1490	Ctrl erase, Shift+drag corners, C mode	Ctrl 擦除，Shift+拖动边角，C 模式	译文	初始汉化表				
+1491	Outer wall	外墙	译文	初始汉化表				
+1492	map maker mutual aim	地图制作互相瞄准	译文	初始汉化表				
+1493	map maker blast motion	地图制作爆炸动态	译文	初始汉化表				
+1494	Friendly fire	友军伤害	译文	初始汉化表				
+1495	map maker bot difficulty	地图制作电脑难度	译文	初始汉化表				
+1496	map maker host lock	地图制作房主锁定	译文	初始汉化表				
+1497	map maker coop chat line	地图制作合作聊天行	译文	初始汉化表				
+1498	map maker coop chat lines	地图制作合作聊天记录	译文	初始汉化表				
+1499	The building cannot be duplicated	无法复制建筑物	译文	初始汉化表				
+1500	The sky cannot be duplicated	无法复制天空	译文	初始汉化表				
+1501	selection modifiers	选择修饰键	译文	初始汉化表				
+1502	inspect area eraser	检查区域橡皮擦	译文	初始汉化表				
+1503	Eraser	橡皮擦	译文	初始汉化表				
+1504	Can't be used	无法使用	译文	初始汉化表				
+1505	inspect unpack	检查解包	译文	初始汉化表				
+1506	Facing	朝向	译文	初始汉化表				
+1507	map maker inspector	地图制作检查器	译文	初始汉化表				
+1508	map maker disco	地图制作迪斯科	译文	初始汉化表				
+1509	Respawn (s)	重生 (秒)	译文	初始汉化表				
+1510	map maker team hats	地图制作队伍帽子	译文	初始汉化表				
+1511	inspect start tool done	检查出生点工具完成	译文	初始汉化表				
+1512	Pigeon Y2K	鸽子 Y2K	译文	初始汉化表				
+1513	Chat	聊天	译文	初始汉化表				
+1514	Choice	选项	译文	初始汉化表				
+1515	Moment	时刻	译文	初始汉化表				
+1516	Mine	我的	译文	初始汉化表	物品归属			地雷道具见 2690。
+1517	Downloaded	已下载	译文	初始汉化表				
+1518	Place	放置	译文	初始汉化表				
+1519	Prefab	预制体	译文	初始汉化表				
+1520	Mark	标记	译文	初始汉化表				
+1521	Select	选择	译文	初始汉化表				
+1522	Try	试玩	译文	初始汉化表				
+1523	Remix	二创	译文	初始汉化表				
+1524	Restore	恢复	译文	初始汉化表				
+1525	Red	红	译文	初始汉化表				
+1526	Green	绿	译文	初始汉化表				
+1527	Yellow	黄	译文	初始汉化表				
+1528	Blue	蓝	译文	初始汉化表				
+1529	Corner	墙角	译文	初始汉化表				
+1530	Props	道具	译文	初始汉化表				
+1531	Events	事件	译文	初始汉化表				
+1532	Weapons	武器	译文	初始汉化表				
+1533	Spots	点位	译文	初始汉化表				
+1534	Cables	电缆	译文	初始汉化表				
+1535	Ropes	绳索	译文	初始汉化表				
+1536	the map	地图	译文	初始汉化表				
+1537	Here	此处	译文	初始汉化表				
+1538	Into the wall	嵌入墙内	译文	初始汉化表				
+1539	Middle of the edge	边缘中点	译文	初始汉化表				
+1540	hid every panel, only the 3D view shows	已隐藏所有面板，仅显示 3D 视图	译文	初始汉化表				
+1541	Pick target	选择目标	译文	初始汉化表				
+1542	Walls	墙壁	译文	初始汉化表				
+1543	grain	面包屑	译文	初始汉化表				
+1544	skyoobnodeP	天空越界节点P	译文	初始汉化表				
+1545	value is missing	缺少值	译文	初始汉化表				
+1546	create fallen items	生成掉落物品	译文	初始汉化表				
+1547	Volume of the music.	音乐音量。	译文	初始汉化表				
+1548	setting tip	设置提示	译文	初始汉化表				
+1549	play hub tab create	游玩中心标签页 创建	译文	初始汉化表				
+1550	Remixed	已改编	译文	初始汉化表				
+1551	Wood	木质	译文	初始汉化表				
+1552	Silver	白银	译文	初始汉化表				
+1553	Style	样式	译文	初始汉化表				
+1554	Pitch	俯仰	译文	初始汉化表				
+1555	Roll	翻滚	译文	初始汉化表				
+1556	map maker inspect tone	地图制作检查色调	译文	初始汉化表				
+1557	Civilians	平民鸽	译文	初始汉化表				
+1558	Fly off	飞走	译文	初始汉化表				
+1559	Never	从不	译文	初始汉化表				
+1560	Crumb bribes	面包屑贿赂	译文	初始汉化表				
+1561	Flocking	结群	译文	初始汉化表				
+1562	Angry mob	愤怒鸽群	译文	初始汉化表				
+1563	Chase	追击	译文	初始汉化表				
+1564	Mob flies up	鸽群飞起	译文	初始汉化表				
+1565	Manhunt heads	追猎目标数	译文	初始汉化表				
+1566	map maker corner kind	地图制作转角类型	译文	初始汉化表				
+1567	map maker inspector dial	地图制作检查器旋钮	译文	初始汉化表				
+1568	Track bed	轨道道床	译文	初始汉化表				
+1569	Gravel paths	碎石小径	译文	初始汉化表				
+1570	Paved walk	铺砌步道	译文	初始汉化表				
+1571	Low iron fence	低矮铁栅栏	译文	初始汉化表				
+1572	Woods	树林	译文	初始汉化表				
+1573	Open sky	开阔天空	译文	初始汉化表				
+1574	Forest vista	森林远景	译文	初始汉化表				
+1575	Bricks	砖块	译文	初始汉化表				
+1576	Round	回合	译文	初始汉化表				
+1577	map maker place dial	地图制作放置旋钮	译文	初始汉化表				
+1578	A random map	随机地图	译文	初始汉化表				
+1579	Privacy	隐私	译文	初始汉化表				
+1580	lobby game mode	大厅游戏模式	译文	初始汉化表				
+1581	Players	玩家	译文	初始汉化表				
+1582	Bronze	青铜	译文	初始汉化表				
+1583	Gold	黄金	译文	初始汉化表				
+1584	Diamond	钻石	译文	初始汉化表				
+1585	Comes back	返回	译文	初始汉化表				
+1586	Rebuild map every round	每回合重建地图	译文	初始汉化表				
+1587	Rebuild map every 	重建地图间隔 	译文	初始汉化表				
+1588	Rounds	回合数	译文	初始汉化表				
+1589	World	世界	译文	初始汉化表				
+1590	Surroundings	周围环境	译文	初始汉化表				
+1591	create lobby privacy	创建大厅隐私	译文	初始汉化表				
+1592	set by the map	由地图设定	译文	初始汉化表				
+1593	create item persistence	创建物品保留	译文	初始汉化表				
+1594	Winner keeps inventory	胜者保留背包	译文	初始汉化表				
+1595	KO highlights	击倒集锦	译文	初始汉化表				
+1596	Lobby name	房间名称	译文	初始汉化表				
+1597	build label	版本标签	译文	初始汉化表				
+1598	Starting items	初始物品	译文	初始汉化表				
+1599	Starts after	开始倒计时	译文	初始汉化表				
+1600	Revealed / Hidden	已暴露 / 隐藏	译文	初始汉化表				
+1601	Hide again	再次隐藏	译文	初始汉化表				
+1602	Civilian courage	平民鸽胆量	译文	初始汉化表				
+1603	Weapon spawns	武器刷新	译文	初始汉化表				
+1604	Grain in the hot bar	快捷栏中的面包屑	译文	初始汉化表				
+1605	create rebuild kept cadence	创建重建保留频率	译文	初始汉化表				
+1606	Support Pigeon Agents	支持《Pigeon Agents》	译文	初始汉化表				
+1607	main menu supporter pill	主菜单支持者标签	译文	初始汉化表				
+1608	MIC	麦克风	译文	初始汉化表				
+1609	recorder hud	录制器HUD	译文	初始汉化表				
+1610	REC	录制	译文	初始汉化表				
+1611	MIC OFF	麦克风已关	译文	初始汉化表				
+1612	SAVING CLIP...	正在保存片段...	译文	初始汉化表				
+1613	NOT SAVED	未保存	译文	初始汉化表				
+1614	map maker roof style	地图制作屋顶样式	译文	初始汉化表				
+1615	map maker building hole ko	地图制作建筑洞口击倒	译文	初始汉化表				
+1616	Weapon loot tables	武器战利品表	译文	初始汉化表				
+1617	map maker plan outline	地图制作平面轮廓	译文	初始汉化表				
+1618	Flat	平顶	译文	初始汉化表				
+1619	Pitched	坡顶	译文	初始汉化表				
+1620	Hipped	四坡顶	译文	初始汉化表				
+1621	Tar felt	油毡	译文	初始汉化表				
+1622	Metal sheet	金属板	译文	初始汉化表				
+1623	Clay tile	陶瓦	译文	初始汉化表				
+1624	Turn ridge	旋转屋脊	译文	初始汉化表				
+1625	Toughness	耐久度	译文	初始汉化表				
+1626	(fence)	（围栏）	译文	初始汉化表				
+1627	(street)	（街道）	译文	初始汉化表				
+1628	Knockout height	击倒高度	译文	初始汉化表				
+1629	Knockout leeway	击倒容差	译文	初始汉化表				
+1630	Place a machine	放置机器	译文	初始汉化表				
+1631	Paint an area	绘制区域	译文	初始汉化表				
+1632	Attach a rope	连接绳索	译文	初始汉化表				
+1633	Pick and move	选取并移动	译文	初始汉化表				
+1634	styleturnedA	样式转向A	译文	初始汉化表				
+1635	quality	画质	译文	初始汉化表				
+1636	tree name	树木名称	译文	初始汉化表				
+1637	Tab	Tab键	译文	初始汉化表				
+1638	Lobby	大厅	译文	初始汉化表				
+1639	LAST KO	上次击倒	译文	初始汉化表				
+1640	replay marker	回放标记	译文	初始汉化表				
+1641	a made map	自制地图	译文	初始汉化表				
+1642	create map official drag	创建地图官方拖动	译文	初始汉化表				
+1643	new Grid	新建网格	译文	初始汉化表				
+1644	drag start	开始拖动	译文	初始汉化表				
+1645	Qwerty	QWERTY	译文	初始汉化表				
+1646	Azerty	AZERTY	译文	初始汉化表				
+1647	look at pick	注视选择	译文	初始汉化表				
+1648	look at remove	注视移除	译文	初始汉化表				
+1649	new cancel	新建取消	译文	初始汉化表				
+1650	publish confirm	确认发布	译文	初始汉化表				
+1651	unpublish confirm	确认取消发布	译文	初始汉化表				
+1652	snap floor remove	吸附地面移除	译文	初始汉化表				
+1653	Quality	画质	译文	初始汉化表				
+1654	inspect add tag	检查添加标签	译文	初始汉化表				
+1655	+ Tag	+ 标签	译文	初始汉化表				
+1656	Rotation	旋转	译文	初始汉化表				
+1657	Loading	加载中	译文	初始汉化表				
+1658	map maker spawn facing compass	地图制作出生点朝向罗盘	译文	初始汉化表				
+1659	create map official remove	创建地图官方移除	译文	初始汉化表				
+1660	community close	社区关闭	译文	初始汉化表				
+1661	Reason	原因	译文	初始汉化表				
+1662	Note (optional)	备注（可选）	译文	初始汉化表				
+1663	community note	社区备注	译文	初始汉化表				
+1664	community reason	社区原因	译文	初始汉化表				
+1665	match chat input	对局聊天输入	译文	初始汉化表				
+1666	Top rated	最高评分	译文	初始汉化表				
+1667	Newest	最新	译文	初始汉化表				
+1668	Most votes	最多投票	译文	初始汉化表				
+1669	MAP OF THE DAY	今日地图	译文	初始汉化表				
+1670	create advanced on	创建高级开启	译文	初始汉化表				
+1671	create short reveal time	创建短暴露时间	译文	初始汉化表				
+1672	lobby invite row	大厅邀请行	译文	初始汉化表				
+1673	community action	社区操作	译文	初始汉化表				
+1674	Delete	删除	译文	初始汉化表				
+1675	delete	删除	译文	初始汉化表				
+1676	create room name	创建房间名称	译文	初始汉化表				
+1677	Low graphics	低画质	译文	初始汉化表				
+1678	Dynamic resolution	动态分辨率	译文	初始汉化表				
+1679	Global lightingMine	全局光照我的	译文	初始汉化表				
+1680	Public	公开	译文	初始汉化表				
+1681	Lowest	最低	译文	初始汉化表				
+1682	Low	低	译文	初始汉化表				
+1683	High	高	译文	初始汉化表				
+1684	Highest	最高	译文	初始汉化表				
+1685	Clear	晴朗	译文	初始汉化表				
+1686	Rain	下雨	译文	初始汉化表				
+1687	map maker group skin	地图制作群组皮肤	译文	初始汉化表				
+1688	map maker crowd pick	地图制作群体选择	译文	初始汉化表				
+1689	map maker kept fold	地图制作保留折叠	译文	初始汉化表				
+1690	Activity	活跃度	译文	初始汉化表				
+1691	Fear & Flight	惊吓与起飞	译文	初始汉化表				
+1692	Food & Grain	食物与面包屑	译文	初始汉化表				
+1693	Social & Voices	社交与鸣叫	译文	初始汉化表				
+1694	Crowd Anger	鸽群怒气	译文	初始汉化表				
+1695	QWERTYAZERTY	QWERTYAZERTY	保留原文	初始汉化表				
+1696	Combination doesn't yet exist	该组合尚不存在	译文	初始汉化表				
+1697	it stopped	已停止	译文	初始汉化表				
+1698	load	加载	译文	初始汉化表				
+1699	[UI] top left notice	[UI] 左上角提示	译文	初始汉化表				
+1700	[LOBBY] notice	[LOBBY] 提示	译文	初始汉化表				
+1701	rate map	评价地图	译文	初始汉化表				
+1702	star rate map skip	星级评价跳过	译文	初始汉化表				
+1703	c panel	c面板	译文	初始汉化表				
+1704	Your maps	你的地图	译文	初始汉化表				
+1705	Maps from other hosts	其他房主的地图	译文	初始汉化表				
+1706	Aviator	飞行员	译文	初始汉化表				
+1707	password	密码	译文	初始汉化表				
+1708	Near me	附近	译文	初始汉化表				
+1709	My region	我的地区	译文	初始汉化表				
+1710	Far	较远	译文	初始汉化表				
+1711	My Maps	我的地图	译文	初始汉化表				
+1712	Public Library	公共图库	译文	初始汉化表				
+1713	Join game	加入游戏	译文	初始汉化表				
+1714	Invite friends to this match	邀请好友加入本局	译文	初始汉化表				
+1715	Key bindings	按键绑定	译文	初始汉化表				
+1716	Save mapS	保存地图S	译文	初始汉化表				
+1717	Quit to main menu	返回主菜单	译文	初始汉化表				
+1718	Quit game	退出游戏	译文	初始汉化表				
+1719	play hub preview action	游玩中心预览操作	译文	初始汉化表				
+1720	empty roof	空屋顶	译文	初始汉化表				
+1721	Unassigned	未分配	译文	初始汉化表				
+1722	Bullet time	子弹时间	译文	初始汉化表				
+1723	Explosion bullet time	爆炸子弹时间	译文	初始汉化表				
+1724	Speed	速度	译文	初始汉化表				
+1725	Pigeon speed	鸽子速度	译文	初始汉化表				
+1726	Ramp out (ms)	淡出时间（毫秒）	译文	初始汉化表				
+1727	Library	图库	译文	初始汉化表				
+1728	create map tab library	创建地图标签页 图库	译文	初始汉化表				
+1729	create map strip	创建地图条	译文	初始汉化表				
+1730	clip export hud	片段导出HUD	译文	初始汉化表				
+1731	CLIP FAILED	片段失败	译文	初始汉化表				
+1732	clip export btn	片段导出按钮	译文	初始汉化表				
+1733	clip export choices	片段导出选项	译文	初始汉化表				
+1734	create map menu	创建地图菜单	译文	初始汉化表				
+1735	create map official remix	创建地图官方改编	译文	初始汉化表				
+1736	Official	官方	译文	初始汉化表				
+1737	create map tab official	创建地图标签页 官方	译文	初始汉化表				
+1738	create map tab my maps	创建地图标签页 我的地图	译文	初始汉化表				
+1739	create map grid	创建地图网格	译文	初始汉化表				
+1740	create advanced wing	创建高级侧翼	译文	初始汉化表				
+1741	create map official edit	创建地图官方编辑	译文	初始汉化表				
+1742	Looking for a match {} · {}	正在寻找对局 {} · {}	动态译文	初始汉化表				变量依次为文本、文本。
+1743	Joining · {}	正在加入 · {}	动态译文	初始汉化表				变量依次为文本。
+1744	Opening a match · {}	正在开启对局 · {}	动态译文	初始汉化表				变量依次为文本。
+1745	Search stopped: {}	搜索已停止：{}	动态译文	初始汉化表				变量依次为文本。
+1746	OUT OF BREATH	气喘吁吁	译文	初始汉化表				
+1747	Community Maps	社区地图	译文	初始汉化表				
+1748	Components	组件	译文	初始汉化表				
+1749	a sequence	一段序列	译文	初始汉化表				
+1750	Stars must be 1 to 5	星级必须为 1 到 5	译文	初始汉化表				
+1751	Cannot rate own map	无法评价自己的地图	译文	初始汉化表				
+1752	create map official press	创建地图官方按下	译文	初始汉化表				
+1753	create rebuild every	创建重建间隔	译文	初始汉化表				
+1754	lobby map plate rate	大厅地图铭牌评价	译文	初始汉化表				
+1755	play hub	游玩中心	译文	初始汉化表				
+1756	map maker game mode	地图制作游戏模式	译文	初始汉化表				
+1757	Failed to find current viewport in egui RawInput. This is the fault of the egui backend	未能在 egui RawInput 中找到当前视口。这是 egui 后端的问题	译文	初始汉化表				
+1758	{} player 	{} 名玩家 	动态译文	初始汉化表				变量依次为数字。
+1759	{} players	{} 名玩家	动态译文	初始汉化表				变量依次为数字。
+1760	community title	社区标题	译文	初始汉化表				
+1761	map maker coop chat input	地图制作合作聊天输入	译文	初始汉化表				
+1762	Recordings folder	录制文件夹	译文	初始汉化表				
+1763	refusal join	拒绝加入	译文	初始汉化表				
+1764	refusal ok	拒绝确定	译文	初始汉化表				
+1765	refusal update	拒绝更新	译文	初始汉化表				
+1766	password cancel	密码取消	译文	初始汉化表				
+1767	password join	密码加入	译文	初始汉化表				
+1768	Your name	你的名称	译文	初始汉化表				
+1769	options name	选项名称	译文	初始汉化表				
+1770	Record microphone	录制麦克风	译文	初始汉化表				
+1771	back	返回	译文	初始汉化表				
+1772	replays back	回放返回	译文	初始汉化表				
+1773	password field	密码输入框	译文	初始汉化表				
+1774	Show password	显示密码	译文	初始汉化表				
+1775	All games	所有游戏	译文	初始汉化表				
+1776	Friends	好友	译文	初始汉化表				
+1777	Favorites	收藏	译文	初始汉化表				
+1778	History	历史记录	译文	初始汉化表				
+1779	Hide full	隐藏已满	译文	初始汉化表				
+1780	Hide running	隐藏进行中	译文	初始汉化表				
+1781	Hide empty	隐藏空房	译文	初始汉化表				
+1782	pause browser refresh	暂停浏览器刷新	译文	初始汉化表				
+1783	Refresh	刷新	译文	初始汉化表				
+1784	Refreshing...	正在刷新...	译文	初始汉化表				
+1785	pause browser favorite	暂停浏览器收藏	译文	初始汉化表				
+1786	Favorite	收藏	译文	初始汉化表				
+1787	pause browser join	暂停浏览器加入	译文	初始汉化表				
+1788	Steam is not signed in.	Steam 未登录。	译文	初始汉化表				
+1789	No other open games right now.	目前没有其他公开游戏。	译文	初始汉化表				
+1790	No other games this close right now.	目前附近没有其他游戏。	译文	初始汉化表				
+1791	No Steam friends have another game open.	没有 Steam 好友开启了其他游戏。	译文	初始汉化表				
+1792	No other favorite games open.	目前没有其他收藏的游戏。	译文	初始汉化表				
+1793	No other recent games open.	目前没有其他最近的游戏。	译文	初始汉化表				
+1794	Looking for games...	正在寻找游戏...	译文	初始汉化表				
+1795	Vertical sync	垂直同步	译文	初始汉化表				
+1796	Frame rate	帧率	译文	初始汉化表				
+1797	Map Maker music	地图制作音乐	译文	初始汉化表				
+1798	Headphones	耳机	译文	初始汉化表				
+1799	Mute in background	后台静音	译文	初始汉化表				
+1800	Invert mouse Y	反转鼠标Y轴	译文	初始汉化表				
+1801	home host	主页创建房主	译文	初始汉化表				
+1802	home code join	主页代码加入	译文	初始汉化表				
+1803	browser join	浏览器加入	译文	初始汉化表				
+1804	Date	日期	译文	初始汉化表				
+1805	Length	时长	译文	初始汉化表				
+1806	Pigeons	鸽子	译文	初始汉化表				
+1807	Size	大小	译文	初始汉化表				
+1808	replays play	回放播放	译文	初始汉化表				
+1809	replays delete	回放删除	译文	初始汉化表				
+1810	create map button	创建地图按钮	译文	初始汉化表				
+1811	lobby leave	大厅离开	译文	初始汉化表				
+1812	lobby invite	大厅邀请	译文	初始汉化表				
+1813	lobby save map	大厅保存地图	译文	初始汉化表				
+1814	lobby watch instead	大厅改为观战	译文	初始汉化表				
+1815	lobby take seat	大厅就座	译文	初始汉化表				
+1816	Back to matchWatch 	返回对局观战 	译文	初始汉化表				
+1817	lobby back to match	大厅返回对局	译文	初始汉化表				
+1818	clips open folder	片段打开文件夹	译文	初始汉化表				
+1819	clips refresh	片段刷新	译文	初始汉化表				
+1820	party chat	小队聊天	译文	初始汉化表				
+1821	map maker quick search scroll	地图制作快速搜索滚动	译文	初始汉化表				
+1822	Rules	规则	译文	初始汉化表				
+1823	choice button	选择按钮	译文	初始汉化表				
+1824	JOIN GAME	加入游戏	译文	初始汉化表				
+1825	pause browser close	暂停浏览器关闭	译文	初始汉化表				
+1826	pause browser scroll	暂停浏览器滚动	译文	初始汉化表				
+1827	Update in Steam.	请在 Steam 中更新。	译文	初始汉化表				
+1828	credits back button	制作人员返回按钮	译文	初始汉化表				
+1829	inv slot	物品槽	译文	初始汉化表				
+1830	map maker props scroll	地图制作道具滚动	译文	初始汉化表				
+1831	map maker side scroll	地图制作侧边滚动	译文	初始汉化表				
+1832	game list footer	游戏列表页脚	译文	初始汉化表				
+1833	No replays yet.	暂无回放。	译文	初始汉化表				
+1834	replay scrub	回放进度条	译文	初始汉化表				
+1835	next	下一个	译文	初始汉化表				
+1836	replay btn hud	回放按钮HUD	译文	初始汉化表				
+1837	replay btn exit	回放按钮退出	译文	初始汉化表				
+1838	HOST AT HOME	本地主机	译文	初始汉化表				
+1839	lobby hide	大厅隐藏	译文	初始汉化表				
+1840	lobby settings close	大厅设置关闭	译文	初始汉化表				
+1841	lobby rules scroll	大厅规则滚动	译文	初始汉化表				
+1842	INVITE	邀请	译文	初始汉化表				
+1843	lobby invite close button	大厅邀请关闭按钮	译文	初始汉化表				
+1844	Recent	最近	译文	初始汉化表				
+1845	lobby invite tab recent	大厅邀请标签页 最近	译文	初始汉化表				
+1846	lobby invite scroll friends	大厅邀请滚动 好友	译文	初始汉化表				
+1847	lobby invite scroll recent	大厅邀请滚动 最近	译文	初始汉化表				
+1848	LIVE	直播中	译文	初始汉化表				
+1849	No clips yet.	暂无片段。	译文	初始汉化表				
+1850	replays tab	回放标签页	译文	初始汉化表				
+1851	Matches	对局	译文	初始汉化表				
+1852	Clips	片段	译文	初始汉化表				
+1853	RATE MAP	评价地图	译文	初始汉化表				
+1854	PASSWORD	密码	译文	初始汉化表				
+1855	chat lines	聊天行	译文	初始汉化表				
+1856	quit no	退出 否	译文	初始汉化表				
+1857	Quit Pigeon Agents?	确定退出《Pigeon Agents》吗？	译文	初始汉化表				
+1858	Yes	是	译文	初始汉化表				
+1859	map maker hierarchy scroll	地图制作层级滚动	译文	初始汉化表				
+1860	HIERARCHY	层级	译文	初始汉化表				
+1861	map maker inspector scroll	地图制作检查器滚动	译文	初始汉化表				
+1862	clip aspect	片段画幅比例	译文	初始汉化表				
+1863	PUBLIC LIBRARY	公共图库	译文	初始汉化表				
+1864	create players	创建玩家	译文	初始汉化表				
+1865	Action	操作	译文	初始汉化表				
+1866	ko edit cam	击倒编辑镜头	译文	初始汉化表				
+1867	ko edit loop	击倒编辑循环	译文	初始汉化表				
+1868	ko edit replay	击倒编辑回放	译文	初始汉化表				
+1869	ko edit close	击倒编辑关闭	译文	初始汉化表				
+1870	KO Cut	击倒剪辑	译文	初始汉化表				
+1871	Golden Pecker	金色啄木鸟	译文	初始汉化表				
+1872	Not saved	未保存	译文	初始汉化表				
+1873	replay aim overlay	回放瞄准叠加层	译文	初始汉化表				
+1874	COVER BLOWN	身份暴露	译文	初始汉化表				
+1875	Bots	机器人	译文	初始汉化表				
+1876	fog of war	战争迷雾	译文	初始汉化表				
+1877	Delete from My Maps	从我的地图中删除	译文	初始汉化表				
+1878	loading progress	加载进度	译文	初始汉化表				
+1879	setting tip hover	设置提示悬停	译文	初始汉化表				
+1880	map maker inspector flash	地图制作检查器闪烁	译文	初始汉化表				
+1881	Area	区域	译文	初始汉化表				
+1882	Building	建筑	译文	初始汉化表				
+1883	Sky	天空	译文	初始汉化表				
+1884	Key	按键	译文	初始汉化表				
+1885	KeyA	A键	译文	初始汉化表				
+1886	KeyB	B键	译文	初始汉化表				
+1887	KeyC	C键	译文	初始汉化表				
+1888	KeyD	D键	译文	初始汉化表				
+1889	KeyE	E键	译文	初始汉化表				
+1890	KeyF	F键	译文	初始汉化表				
+1891	KeyG	G键	译文	初始汉化表				
+1892	KeyH	H键	译文	初始汉化表				
+1893	KeyI	I键	译文	初始汉化表				
+1894	KeyJ	J键	译文	初始汉化表				
+1895	KeyK	K键	译文	初始汉化表				
+1896	KeyL	L键	译文	初始汉化表				
+1897	KeyM	M键	译文	初始汉化表				
+1898	KeyN	N键	译文	初始汉化表				
+1899	KeyO	O键	译文	初始汉化表				
+1900	KeyP	P键	译文	初始汉化表				
+1901	KeyQ	Q键	译文	初始汉化表				
+1902	KeyR	R键	译文	初始汉化表				
+1903	KeyS	S键	译文	初始汉化表				
+1904	KeyTKeyUKey	T键U键键	译文	初始汉化表				
+1905	KeyU	U键	译文	初始汉化表				
+1906	KeyV	V键	译文	初始汉化表				
+1907	KeyW	W键	译文	初始汉化表				
+1908	KeyX	X键	译文	初始汉化表				
+1909	KeyY	Y键	译文	初始汉化表				
+1910	KeyZ	Z键	译文	初始汉化表				
+1911	Digit0	数字0	译文	初始汉化表				
+1912	Digit1	数字1	译文	初始汉化表				
+1913	Digit2	数字2	译文	初始汉化表				
+1914	Digit3	数字3	译文	初始汉化表				
+1915	Digit4	数字4	译文	初始汉化表				
+1916	Digit5	数字5	译文	初始汉化表				
+1917	Digit6	数字6	译文	初始汉化表				
+1918	Digit7	数字7	译文	初始汉化表				
+1919	Digit8	数字8	译文	初始汉化表				
+1920	Digit9	数字9	译文	初始汉化表				
+1921	AltL	左Alt	译文	初始汉化表				
+1922	Enter	回车	译文	初始汉化表				
+1923	Backspace	退格	译文	初始汉化表				
+1924	Backquote	反引号	译文	初始汉化表				
+1925	Minus	减号	译文	初始汉化表				
+1926	Equal	等号	译文	初始汉化表				
+1927	Semicolon	分号	译文	初始汉化表				
+1928	Quote	引号	译文	初始汉化表				
+1929	Comma	逗号	译文	初始汉化表				
+1930	Period	句号	译文	初始汉化表				
+1931	Slash	斜杠	译文	初始汉化表				
+1932	Backslash	反斜杠	译文	初始汉化表				
+1933	ArrowUpA	上方向键A	译文	初始汉化表				
+1934	Insert	Insert键	译文	初始汉化表				
+1935	Home	Home键	译文	初始汉化表				区分大小写。
+1936	End	End键	译文	初始汉化表				
+1937	Numpad	小键盘	译文	初始汉化表				
+1938	Numpad8	小键盘8	译文	初始汉化表				
+1939	Numpad9M	小键盘9M	译文	初始汉化表				
+1940	Left	左	译文	初始汉化表				
+1941	South	南	译文	初始汉化表				
+1942	East	东	译文	初始汉化表				
+1943	West	西	译文	初始汉化表				
+1944	North	北	译文	初始汉化表				
+1945	Start	开始	译文	初始汉化表				
+1946	Dpad	十字键	译文	初始汉化表				
+1947	Mouse	鼠标	译文	初始汉化表				
+1948	Pad	手柄	译文	初始汉化表				
+1949	Sprint	冲刺	译文	初始汉化表				
+1950	Peck	啄食	译文	初始汉化表				
+1951	Binoculars	望远镜	译文	初始汉化表				
+1952	Spin	旋转	译文	初始汉化表				
+1953	Shoot	射击	译文	初始汉化表				
+1954	Reload	装弹	译文	初始汉化表				
+1955	Scores	计分板	译文	初始汉化表				
+1956	Console	控制台	译文	初始汉化表				
+1957	Menu	菜单	译文	初始汉化表				
+1958	Inventory	物品栏	译文	初始汉化表				
+1959	Crouch	下蹲	译文	初始汉化表				
+1960	Lean	探身	译文	初始汉化表				
+1961	Mirror	镜像	译文	初始汉化表				
+1962	Slot1Slot	槽位1槽位	译文	初始汉化表				
+1963	Slot2	槽位2	译文	初始汉化表				
+1964	Slot6S	槽位6S	译文	初始汉化表				
+1965	Slot7S	槽位7S	译文	初始汉化表				
+1966	Light	灯光	译文	初始汉化表				
+1967	map maker window storeys	地图制作窗户楼层数	译文	初始汉化表				
+1968	map maker window style	地图制作窗户样式	译文	初始汉化表				
+1969	steam virtual	Steam 虚拟	译文	初始汉化表				
+1970	wireless controller	无线手柄	译文	初始汉化表				
+1971	Run forward	向前跑	译文	初始汉化表				
+1972	Run back	向后跑	译文	初始汉化表				
+1973	Run left	向左跑	译文	初始汉化表				
+1974	Jump / roll / fly	跳跃 / 翻滚 / 飞行	译文	初始汉化表				
+1975	Hop	小跳	译文	初始汉化表				
+1976	Peck / peck up / car door	啄食 / 啄起 / 车门	译文	初始汉化表				
+1977	Pigeon actions	鸽子动作	译文	初始汉化表				
+1978	Swap shoulder	切换持枪肩	译文	初始汉化表				
+1979	Throw crumbs	投掷面包屑	译文	初始汉化表				
+1980	Throw weapon	投掷武器	译文	初始汉化表				
+1981	Record clipO	录制片段O	译文	初始汉化表				
+1982	Orbit camera	环绕镜头	译文	初始汉化表				
+1983	Eat / 	吃 / 	译文	初始汉化表				
+1984	Hot bar 2	快捷栏 2	译文	初始汉化表				
+1985	Hot bar 	快捷栏 	译文	初始汉化表				
+1986	Hot bar 4Hot bar 5Hot bar	快捷栏 4快捷栏 5快捷栏	译文	初始汉化表				
+1987	Hot bar 6Hot	快捷栏 6快捷	译文	初始汉化表				
+1988	Hot bar 8	快捷栏 8	译文	初始汉化表				
+1989	Circle	圆圈	译文	初始汉化表				
+1990	Steam is offline.	Steam 已离线。	译文	初始汉化表				
+1991	Connecting to Steam...	正在连接 Steam...	译文	初始汉化表				
+1992	invite only	仅限邀请	译文	初始汉化表				
+1993	Marker	标记	译文	初始汉化表				
+1994	Holes open onto real rooms	洞口通向真实房间	译文	初始汉化表				
+1995	A decoy looks like an agent with his gun out	诱饵看起来像持枪的特工	译文	初始汉化表				
+1996	Height a decoy leaves the wing from	诱饵从翅膀脱手的高度	译文	初始汉化表				
+1997	Decoys from one pickup	每次拾取获得的诱饵数	译文	初始汉化表				
+1998	Decoys at the start of a life (pickups off)	每条命初始诱饵数（关闭拾取）	译文	初始汉化表				
+1999	Most decoys carried	最大诱饵携带数	译文	初始汉化表				
+2000	Most decoys up per pigeon	每只鸽子最多同时部署的诱饵数	译文	初始汉化表				
+2001	Decoy healthTime until a decoy pops upLift 	诱饵生命值诱饵弹出前的时间升力 	译文	初始汉化表				
+2002	Time until a decoy pops up	诱饵弹出前的时间	译文	初始汉化表				
+2003	Decoys	诱饵	译文	初始汉化表				
+2004	Height a mine leaves the wing from	地雷从翅膀脱手的高度	译文	初始汉化表				
+2005	Mines from one pickup	每次拾取获得的地雷数	译文	初始汉化表				
+2006	Mines at the start of a life (pickups off)	每条命初始地雷数（关闭拾取）	译文	初始汉化表				
+2007	Most mines carried	最大地雷携带数	译文	初始汉化表				
+2008	Time between two mines	两颗地雷之间的间隔时间	译文	初始汉化表				
+2009	Splashed crumbs that land again (mine)	被震飞后重新落地的面包屑（地雷）	译文	初始汉化表				
+2010	A mine splashes the crumbs near it	地雷会震飞附近的面包屑	译文	初始汉化表				
+2011	Sets off explosives within	引爆以下范围内的爆炸物	译文	初始汉化表				
+2012	How far a mine throws you	地雷击飞距离	译文	初始汉化表				
+2013	Mine knocks out cold within	地雷击晕范围	译文	初始汉化表				
+2014	Mine blast radius	地雷爆炸半径	译文	初始汉化表				
+2015	Your own mines spare you	自己的地雷不会伤到自己	译文	初始汉化表				
+2016	Most mines down per	每只最多放置地雷数	译文	初始汉化表				
+2017	Click to blast	点击引爆	译文	初始汉化表				
+2018	How near the plate a foot sets it off	脚部距踏板多近会触发	译文	初始汉化表				
+2019	Lift as it is set down	放置时的升力	译文	初始汉化表				
+2020	How far in front it is set down	放置在前方的距离	译文	初始汉化表				
+2021	Mines	地雷	译文	初始汉化表				
+2022	Lift a shot-away weapon gets	被击飞武器获得的升力	译文	初始汉化表				
+2023	Speed a shot-away weapon flies off	被击飞武器的飞出速度	译文	初始汉化表				
+2024	Weapon thickness as a target (0 = never hit)	武器作为目标的厚度（0 = 无法击中）	译文	初始汉化表				
+2025	Fly anywhere, never knocked out past the roofs (testing)	随处飞行，飞出屋顶也不会被击晕（测试）	译文	初始汉化表				
+2026	How hard a shot tips the shooter on a wire	射击使电线上射手倾斜的力度	译文	初始汉化表				
+2027	A kick on the wire can put others off	电线受冲击可能会把其他鸽子震下去	译文	初始汉化表				
+2028	Share of a gun's kick the wire takes	电线承受的枪械后坐力比例	译文	初始汉化表				
+2029	Mine cuts wires	地雷可切断电线	译文	初始汉化表				
+2030	Bazooka cuts wiresDouble 	火箭筒可切断电线双管 	译文	初始汉化表				
+2031	Double barrel cuts wires	双管霰弹枪可切断电线	译文	初始汉化表				
+2032	Shotgun cuts wiresM	霰弹枪可切断电线M	译文	初始汉化表				
+2033	Machine gun cuts wires	机枪可切断电线	译文	初始汉化表				
+2034	Revolver cuts wires	左轮手枪可切断电线	译文	初始汉化表				
+2035	A round cuts a wire it passes this near	子弹擦过电线此距离内会切断电线	译文	初始汉化表				
+2036	Wire takes a shot this far off the crosshair (at 10 m)	电线在准星偏离此距离内可被击中（10 米处）	译文	初始汉化表				
+2037	Ricochet scatter	跳弹散布	译文	初始汉化表				
+2038	How steeply a ricochet leaves	跳弹弹射角度	译文	初始汉化表				
+2039	Speed a ricochet keeps	跳弹速度保留比例	译文	初始汉化表				
+2040	Ricochet angle (shallower hits skip off)	跳弹角度（更浅的命中会弹开）	译文	初始汉化表				
+2041	Lean per step	每次探身幅度	译文	初始汉化表				
+2042	Time to lean out or tuck in	探身或收回时间	译文	初始汉化表				
+2043	Splashed crumbs that land again (dynamite)	被震飞后重新落地的面包屑（炸药）	译文	初始汉化表				
+2044	Dynamite splashes the crumbs near it	炸药会震飞附近的面包屑	译文	初始汉化表				
+2045	A grenade flings the crumbs near it	手雷会震飞附近的面包屑	译文	初始汉化表				
+2046	Flattest angle a grenade on the ground throws at	地面手雷的最低投掷角度	译文	初始汉化表				
+2047	Grenade on the ground throws up and out (height)	地面手雷向上向外投掷（高度）	译文	初始汉化表				
+2048	Sticks from one pickup	每次拾取获得的炸药棒数	译文	初始汉化表				
+2049	Sticks at the start of a life (pickups off)	每条命初始炸药棒数（关闭拾取）	译文	初始汉化表				
+2050	Most sticks carried	最大炸药棒携带数	译文	初始汉化表				
+2051	Grenades from one pickupGrenades at the	每次拾取获得的手雷数初始手雷数（在	译文	初始汉化表				
+2052	Grenades at the start of a life (pickups off)	每条命初始手雷数（关闭拾取）	译文	初始汉化表				
+2053	Most grenades carried	最大手雷携带数	译文	初始汉化表				
+2054	Bots with a leaf blower	携带吹叶机的机器人	译文	初始汉化表				
+2055	How far the motor scares the crowd	电机声惊吓鸽群的距离	译文	初始汉化表				
+2056	Leaf blower push back in the air (per puff)	吹叶机在空中的后坐推力（每次喷吹）	译文	初始汉化表				
+2057	Share of the push a pigeon's body takesH	鸽子身体承受的推力比例H	译文	初始汉化表				
+2058	How long one puff blows	单次喷吹持续时间	译文	初始汉化表				
+2059	Reach: how far the air carries	射程：气流吹送距离	译文	初始汉化表				
+2060	Force: air speed at the nozzle (per second)	风力：喷口风速（每秒）	译文	初始汉化表				
+2061	Leaf blower	吹叶机	译文	初始汉化表				
+2062	Time to get one more firecracker ready	准备下一串鞭炮的时间	译文	初始汉化表				
+2063	Height a firecracker leaves the wing from	鞭炮从翅膀脱手的高度	译文	初始汉化表				
+2064	Firecrackers at the start of a life (pickups off)	每条命初始鞭炮数（关闭拾取）	译文	初始汉化表				
+2065	Most firecrackers carried	最大鞭炮携带数	译文	初始汉化表				
+2066	Time between two firecrackersSpeed a 	两串鞭炮之间的间隔时间鞭炮速度 	译文	初始汉化表				
+2067	Speed a firecracker loses on a bounce	鞭炮弹跳时损失的速度	译文	初始汉化表				
+2068	How lively a firecracker bounces	鞭炮弹跳弹性	译文	初始汉化表				
+2069	How far the last crack scares the crowd	最后一声爆响惊吓鸽群的距离	译文	初始汉化表				
+2070	How hard a crack kicks the string	每次爆响对鞭炮串的冲击力	译文	初始汉化表				
+2071	Time between two cracks	两次爆响之间的间隔时间	译文	初始汉化表				
+2072	Cracks in one string	一串鞭炮的爆响次数	译文	初始汉化表				
+2073	Lift as a firecracker is thrown	投掷鞭炮时的升力	译文	初始汉化表				
+2074	How hard a firecracker is thrown	鞭炮投掷力度	译文	初始汉化表				
+2075	Holding fire burns the fuse down	按住开火会燃烧引线	译文	初始汉化表				
+2076	Firecracker fuse	鞭炮引线时间	译文	初始汉化表				
+2077	Bots with a double barrel	携带双管霰弹枪的机器人	译文	初始汉化表				
+2078	Shells in a double barrel you peck up	啄起的双管霰弹枪内弹药数	译文	初始汉化表				
+2079	Double barrel muzzles ahead of the feet	双管霰弹枪枪口超出脚部距离	译文	初始汉化表				
+2080	Double barrel shove on the roof	双管霰弹枪在屋顶上的后坐推力	译文	初始汉化表				
+2081	Double barrel kick in the air	双管霰弹枪在空中的后坐力	译文	初始汉化表				
+2082	Double barrel pattern left when crouched	下蹲时双管霰弹枪保留的散布	译文	初始汉化表				
+2083	Double barrel extra spread in the air	双管霰弹枪在空中的额外散布	译文	初始汉化表				
+2084	Double barrel extra spread sprinting	双管霰弹枪冲刺时的额外散布	译文	初始汉化表				
+2085	Double barrel extra spread moving	双管霰弹枪移动时的额外散布	译文	初始汉化表				
+2086	Double barrel pellet damage left far away	双管霰弹枪远距离弹丸保留伤害	译文	初始汉化表				
+2087	Double barrel	双管霰弹枪	译文	初始汉化表				
+2088	Double barrel pellets hit whole out to	双管霰弹枪弹丸全额伤害距离	译文	初始汉化表				
+2089	Double barrel pellet range	双管霰弹枪弹丸射程	译文	初始汉化表				
+2090	Double barrel pellet headshot	双管霰弹枪弹丸爆头伤害	译文	初始汉化表				
+2091	Double barrel pellet body hit	双管霰弹枪弹丸身体伤害	译文	初始汉化表				
+2092	Double barrel pattern at 10 m	双管霰弹枪 10 米处散布	译文	初始汉化表				
+2093	Pellets in a double barrel shell	每发双管霰弹的弹丸数	译文	初始汉化表				
+2094	Time to break it open	折开枪管时间	译文	初始汉化表				
+2095	Grain a double barrel shell costs	一发双管霰弹消耗的面包屑	译文	初始汉化表				
+2096	Double barrelPellet 	双管霰弹枪弹丸 	译文	初始汉化表				
+2097	Pellet damage left far away	远距离弹丸保留伤害	译文	初始汉化表				
+2098	Pellets are weakest from	弹丸伤害最低的起始距离	译文	初始汉化表				
+2099	Grain a shotgun shell costsC	一发霰弹消耗的面包屑C	译文	初始汉化表				
+2100	Crumbs one pellet costs (shell price 0)	单颗弹丸消耗的面包屑（整发价格为 0 时）	译文	初始汉化表				
+2101	Shells in a shotgun you peck up	啄起的霰弹枪内弹药数	译文	初始汉化表				
+2102	Shells in the tube	弹管容量	译文	初始汉化表				
+2103	Crumbs one machine gun round costs	一发机枪子弹消耗的面包屑	译文	初始汉化表				
+2104	Rounds in a machine gun you peck up	啄起的机枪内子弹数	译文	初始汉化表				
+2105	Rounds in a magazine	弹匣容量	译文	初始汉化表				
+2106	Peck reach on a lying gun	啄起地面枪械的距离	译文	初始汉化表				
+2107	Guns leaned against a wall	靠墙放置的枪械	译文	初始汉化表				
+2108	Knocked-out agents drop their picked-up guns	被击晕的特工会掉落拾取的枪械	译文	初始汉化表				
+2109	A taken gun comes back after (0: never)	被拿走的枪械刷新时间（0：永不）	译文	初始汉化表				
+2110	Guns lying about (0: fits the map)	散落枪械数量（0：随地图自动适配）	译文	初始汉化表				
+2111	Crumbs one revolver round costs	一发左轮子弹消耗的面包屑	译文	初始汉化表				
+2112	Recoil hop height	后坐力跳起高度	译文	初始汉化表				
+2113	Recoil kick	后坐力冲击	译文	初始汉化表				
+2114	What a bullet's push counts as	子弹推力系数	译文	初始汉化表				
+2115	Peck speed: time to the blow	啄击速度：出招耗时	译文	初始汉化表				
+2116	How long one peck takes	单次啄击耗时	译文	初始汉化表				
+2117	Peck damage	啄击伤害	译文	初始汉化表				
+2118	Bots never fire a rocket closer than	机器人发射火箭的最小安全距离	译文	初始汉化表				
+2119	Bots fire their bazooka	机器人发射火箭筒	译文	初始汉化表				
+2120	Rocket leaves this far to the right	火箭弹向右偏移距离	译文	初始汉化表				
+2121	Rocket leaves this far ahead	火箭弹向前偏移距离	译文	初始汉化表				
+2122	Rocket leaves at height	火箭弹发射高度	译文	初始汉化表				
+2123	Machine gun spread left when crouched	下蹲时机枪保留的散布	译文	初始汉化表				
+2124	Shotgun pattern left when crouched	下蹲时霰弹枪保留的散布	译文	初始汉化表				
+2125	Revolver spread left when crouched	下蹲时左轮手枪保留的散布	译文	初始汉化表				
+2126	Bazooka spread left when crouched	下蹲时火箭筒保留的散布	译文	初始汉化表				
+2127	Extra bazooka spread in the air	火箭筒在空中的额外散布	译文	初始汉化表				
+2128	Extra bazooka spread walking	火箭筒行走时的额外散布	译文	初始汉化表				
+2129	Bazooka spread standing still	火箭筒静止时的散布	译文	初始汉化表				
+2130	Bazooka recoil kick	火箭筒后坐力	译文	初始汉化表				
+2131	Backblast damage	尾焰伤害	译文	初始汉化表				
+2132	Backblast shove	尾焰推力	译文	初始汉化表				
+2133	Backblast reach behind the tube	发射管后方尾焰范围	译文	初始汉化表				
+2134	Explosives near a rocket blast go off	火箭爆炸附近的爆炸物会被引爆	译文	初始汉化表				
+2135	Rocket blast throws a pigeon	火箭爆炸击飞鸽子	译文	初始汉化表				
+2136	Rocket damage at the edge	火箭边缘伤害	译文	初始汉化表				
+2137	Rocket damage near the knockout zone	火箭击晕区附近伤害	译文	初始汉化表				
+2138	Rocket blast knocks out within	火箭爆炸击晕范围	译文	初始汉化表				
+2139	Rocket blast radius	火箭爆炸半径	译文	初始汉化表				
+2140	Rocket flies through its shooter for	火箭穿透射手的初始时间	译文	初始汉化表				
+2141	Rocket speed lost to the air each second	火箭每秒空气阻力减速	译文	初始汉化表				
+2142	Rocket top speed (per second)	火箭最高速度（每秒）	译文	初始汉化表				
+2143	Gravity the lit rocket shrugs off	点火火箭抵消的重力	译文	初始汉化表				
+2144	Rocket motor burns for	火箭发动机燃烧时间	译文	初始汉化表				
+2145	Rocket motor push (per second, each second)	火箭发动机推力（每秒加速度）	译文	初始汉化表				
+2146	Rockets at the start of a life (pickups off)	每条命初始火箭弹数（关闭拾取）	译文	初始汉化表				
+2147	Rockets in a bazooka you peck up	啄起的火箭筒内火箭弹数	译文	初始汉化表				
+2148	Crumbs one rocket costs	一发火箭弹消耗的面包屑	译文	初始汉化表				
+2149	Bazooka reload	火箭筒装弹时间	译文	初始汉化表				
+2150	Shortest gap between rockets	火箭弹最短发射间隔	译文	初始汉化表				
+2151	Rockets in the tube	发射管装弹量	译文	初始汉化表				
+2152	Crowbar hit damage	撬棍击打伤害	译文	初始汉化表				
+2153	Dynamite damage near the knockout zone	炸药击晕区附近伤害	译文	初始汉化表				
+2154	Grenade damage at the edge	手雷边缘伤害	译文	初始汉化表				
+2155	Grenade damage near the knockout zone	手雷击晕区附近伤害	译文	初始汉化表				
+2156	Grenade lumpiness	手雷不规则度	译文	初始汉化表				
+2157	How fast its roll runs out	滚动衰减速度	译文	初始汉化表				
+2158	Grenade grip on a bounce	手雷弹跳摩擦力	译文	初始汉化表				
+2159	Speed lost along 	沿途损失的速度 	译文	初始汉化表				
+2160	Slowest touch that still bounces	仍可触发弹跳的最小碰触速度	译文	初始汉化表				
+2161	Grenade bounce	手雷弹性	译文	初始汉化表				
+2162	Grenade spin from the throw	投掷时手雷的旋转	译文	初始汉化表				
+2163	Grenade gravity	手雷重力	译文	初始汉化表				
+2164	Grenade size (half its width)Pellet headshot	手雷尺寸（半宽）弹丸爆头伤害	译文	初始汉化表				
+2165	Pellet headshot	弹丸爆头伤害	译文	初始汉化表				
+2166	Pellet body hit	弹丸身体伤害	译文	初始汉化表				
+2167	Machine gun headshot	机枪爆头伤害	译文	初始汉化表				
+2168	Machine gun body hit	机枪身体伤害	译文	初始汉化表				
+2169	Revolver headshot	左轮爆头伤害	译文	初始汉化表				
+2170	Revolver body hit	左轮身体伤害	译文	初始汉化表				
+2171	Peck stun	啄击眩晕	译文	初始汉化表				
+2172	Health	生命值	译文	初始汉化表				
+2173	Drawing a revolver scares neighbours	拔出左轮手枪会惊吓周围鸽子	译文	初始汉化表				
+2174	Short reveal time	短暂暴露时间	译文	初始汉化表				
+2175	Short reveals	短暂暴露	译文	初始汉化表				
+2176	Shot agents drop their disguise	被击中的特工会解除伪装	译文	初始汉化表				
+2177	Watching yourself go down before the replay	回放前观看自己倒下的时间	译文	初始汉化表				
+2178	Late joiners play at once	中途加入者立即参战	译文	初始汉化表				
+2179	Respawn this far from every agent	重生时与所有特工的最小距离	译文	初始汉化表				
+2180	Shortest gap between window bread	窗口投喂面包的最短间隔	译文	初始汉化表				
+2181	The old lady throws bread	老奶奶会投喂面包	译文	初始汉化表				
+2182	Throws arc out of the thrower	投掷物呈弧线离手	译文	初始汉化表				
+2183	Crumbs of a handful land apart by	一把面包屑落地间距	译文	初始汉化表				
+2184	A handful leaves the wing this wide	一把面包屑离手散布宽度	译文	初始汉化表				
+2185	Bullet kick speed	子弹击退速度	译文	初始汉化表				
+2186	Fling left at the blast's edge	爆炸边缘保留的击飞力度	译文	初始汉化表				
+2187	Blast speed varies by	爆炸速度波动范围	译文	初始汉化表				
+2188	Blast throws 	爆炸击飞 	译文	初始汉化表				
+2189	Extra launch angle under the blast	爆炸正下方的额外仰角	译文	初始汉化表				
+2190	Blast launch angle at the edge	爆炸边缘的抛出仰角	译文	初始汉化表				
+2191	Crumbs lie still below	面包屑低于此速度时静止	译文	初始汉化表				
+2192	Skid braking	滑行制动	译文	初始汉化表				
+2193	Bounces veer off by	弹跳偏转角度	译文	初始汉化表				
+2194	Crumb bounce	面包屑弹性	译文	初始汉化表				
+2195	Air drag on a crumb	面包屑空气阻力	译文	初始汉化表				
+2196	Gravity on a crumb	面包屑重力	译文	初始汉化表				
+2197	Extra reach for a peck on the move	移动啄食的额外距离	译文	初始汉化表				
+2198	Beak touches down this far ahead	鸟喙向前落点距离	译文	初始汉化表				
+2199	Beak reach on a crumb	鸟喙啄食面包屑的距离	译文	初始汉化表				
+2200	Thrown crumbs last	投掷的面包屑持续时间	译文	初始汉化表				
+2201	Flight time of a handful	一把面包屑的飞行时间	译文	初始汉化表				
+2202	Time between throws	投掷间隔时间	译文	初始汉化表				
+2203	Throw range	投掷距离	译文	初始汉化表				
+2204	Lone crumbs grow back in	零散面包屑再生时间	译文	初始汉化表				
+2205	Lone crumbs per 10 m2	每 10 平方米的零散面包屑数	译文	初始汉化表				
+2206	Lone crumbs lie about the roofs	屋顶上散落的零散面包屑	译文	初始汉化表				
+2207	Crumbs a throw	每次投掷的面包屑数	译文	初始汉化表				
+2208	Crumbs in a handful	一把面包屑的数量	译文	初始汉化表				
+2209	Pigeons that come to the lure	被诱饵吸引过来的鸽子数	译文	初始汉化表				
+2210	Lure reach	诱饵吸引范围	译文	初始汉化表				
+2211	Thrown crumbs lure pigeons in	投掷的面包屑会吸引鸽子	译文	初始汉化表				
+2212	Pecked crumbs go in your hot bar	啄食的面包屑会进入快捷栏	译文	初始汉化表				
+2213	Bonus for the last agent standing	最后幸存特工的额外加分	译文	初始汉化表				
+2214	Points for surviving a round	回合存活得分	译文	初始汉化表				
+2215	Points for shooting an agent	击中特工得分	译文	初始汉化表				
+2216	Melee weapons keep you hidden	近战武器不会暴露身份	译文	初始汉化表				
+2217	Knocking out an AI pigeon reveals you	击晕 AI 鸽子会暴露身份	译文	初始汉化表				
+2218	A shot reveals the shooter for the round	开枪会使射手在本回合暴露	译文	初始汉化表				
+2219	An impact scares pigeons within	撞击会惊吓以下范围内的鸽子	译文	初始汉化表				
+2220	A shot scares pigeons within	枪声会惊吓以下范围内的鸽子	译文	初始汉化表				
+2221	Gun height	枪械高度	译文	初始汉化表				
+2222	Bullet speed (per second)	子弹速度（每秒）	译文	初始汉化表				
+2223	Longest pause between aimed steps	瞄准踱步的最长停顿	译文	初始汉化表				
+2224	Shortest pause between aimed 	瞄准踱步的最短停顿 	译文	初始汉化表				
+2225	Longest step while aiming	瞄准时的最长步幅	译文	初始汉化表				
+2226	Shortest step while aiming	瞄准时的最短步幅	译文	初始汉化表				
+2227	Bullet range	子弹射程	译文	初始汉化表				
+2228	Reload time per round	单发装弹时间	译文	初始汉化表				
+2229	Reload start	开始装弹时间	译文	初始汉化表				
+2230	Time between shots	射击间隔	译文	初始汉化表				
+2231	Rounds in the cylinder	转轮弹巢容量	译文	初始汉化表				
+2232	Draw time, 	拔枪时间， 	译文	初始汉化表				
+2233	1v1 slow-motion cooldown1	1v1 慢动作冷却1	译文	初始汉化表				
+2234	1v1 slow-motion max duration1v1 slow	1v1 慢动作最长持续时间1v1 慢	译文	初始汉化表				
+2235	1v1 slow-motion hold time1v1 slow	1v1 慢动作保持时间1v1 慢	译文	初始汉化表				
+2236	1v1 slow-motion speed	1v1 慢动作速度	译文	初始汉化表				
+2237	Ghost Spectate	幽灵观战	译文	初始汉化表				
+2238	The winner of a round keeps its inventory	回合胜者保留物品栏	译文	初始汉化表				
+2239	Rebuild map	重建地图	译文	初始汉化表				
+2240	Round ends with one agent left	仅剩一名特工时结束回合	译文	初始汉化表				
+2241	Round wins needed	获胜所需回合数	译文	初始汉化表				
+2242	Win by round wins instead of points	按胜场数而非积分判定胜利	译文	初始汉化表				
+2243	Rounds in a match	每场对局回合数	译文	初始汉化表				
+2244	Scoreboard between rounds	回合间显示计分板	译文	初始汉化表				
+2245	Countdown before a round	回合前倒计时	译文	初始汉化表				
+2246	replay ko edit strip	回放击晕编辑条	译文	初始汉化表				
+2247	ko edit cam menu	击晕编辑镜头菜单	译文	初始汉化表				
+2248	ko edit handle out	击晕编辑出点手柄	译文	初始汉化表				
+2249	MAP	地图	译文	初始汉化表				
+2250	feed outer stroke	信息流外描边	译文	初始汉化表				
+2251	feed stroke	信息流描边	译文	初始汉化表				
+2252	Wide	宽	译文	初始汉化表				
+2253	Tall	高	译文	初始汉化表				
+2254	Arched	拱形	译文	初始汉化表				
+2255	Strip	条形	译文	初始汉化表				
+2256	All	全部	译文	初始汉化表				
+2257	Top only	仅顶部	译文	初始汉化表				
+2258	Upper half	上半部	译文	初始汉化表				
+2259	Lower half	下半部	译文	初始汉化表				
+2260	Alternating	交替	译文	初始汉化表				
+2261	Skip ground	跳过底层	译文	初始汉化表				
+2262	Pane height	窗格高度	译文	初始汉化表				
+2263	Spacing	间距	译文	初始汉化表				
+2264	Density	密度	译文	初始汉化表				
+2265	vent pipe, pipe, roof vent, exhaust, ductac, aircon, air con,	通气管, 管道, 屋顶通风口, 排气管, 风管空调, 空调机, 空调,	译文	初始汉化表				
+2266	hut, shack, concrete room, stairhut, shed,	小屋, 棚屋, 水泥房, 楼梯间, 棚子,	译文	初始汉化表				
+2267	antenna, tv antenna, tv, aerial, polesatellite, tv dish, radar	天线, 电视天线, 电视, 天线杆, 卫星锅, 电视接收盘, 雷达	译文	初始汉化表				
+2268	coop, birdhouse, bird house, chicken coop, pigeon	鸽舍, 鸟屋, 小鸟屋, 鸡舍, 鸽子	译文	初始汉化表				
+2269	water tank, tank, tower, wooden towertable,	水箱, 储水罐, 水塔, 木塔桌子,	译文	初始汉化表				
+2270	table, office desk, wooden desk, furniturevehicle, 	桌子, 办公桌, 木桌, 家具车辆, 	译文	初始汉化表				
+2271	bench, seat, sit, chair, park seat,	长椅, 座位, 坐, 椅子, 公园长椅,	译文	初始汉化表				
+2272	chimney, edge chimney, brick chimney, stackbench	烟囱, 边缘烟囱, 砖烟囱, 烟道长椅	译文	初始汉化表				
+2273	bench, seat, sit, chair, station bench, wooden benchlamp,	长椅, 座位, 坐, 椅子, 车站长椅, 木长椅灯,	译文	初始汉化表				
+2274	board, timetable, train board, sign, departures	公告板, 时刻表, 列车时刻牌, 标识牌, 出发班次	译文	初始汉化表				
+2275	disco, mirror ball, party, dance, music, event,	迪斯科, 镜面球, 派对, 跳舞, 音乐, 活动,	译文	初始汉化表				
+2276	chimney, brick chimney, outside chimney, 	烟囱, 砖烟囱, 外置烟囱, 	译文	初始汉化表				
+2277	tower, round tower, turret, brick tower, 	塔, 圆塔, 炮塔, 砖塔, 	译文	初始汉化表				
+2278	pipe, flue, stovepipe, chimney pipe, metal piperod	管道, 烟道, 炉管, 烟囱管, 金属管杆	译文	初始汉化表				
+2279	hatch, trapdoor, roof door, access hatch,	舱口, 活板门, 屋顶门, 检修口,	译文	初始汉化表				
+2280	ladder, fire escape, escape ladder, climbmast	梯子, 消防梯, 逃生梯, 攀爬桅杆	译文	初始汉化表				
+2281	mast, radio mast, radio tower, tall antenna, 	桅杆, 无线电桅杆, 无线电塔, 高天线, 	译文	初始汉化表				
+2282	branch, limb, bough, tree limb, woodvent, steam vent, nyc	树枝, 枝干, 大树枝, 树杈, 木通风口, 蒸汽通风口, 纽约	译文	初始汉化表				
+2283	vent, steam vent, nyc vent, duct, exhaust,	通风口, 蒸汽通风口, 纽约通风口, 风管, 排气口,	译文	初始汉化表				
+2284	trash, garbage, bin, skip, rubbish, containerphone, 	垃圾, 垃圾桶, 箱, 废料斗, 废弃物, 容器电话, 	译文	初始汉化表				
+2285	phone, payphone, telephone, phone	电话, 投币电话, 电话机, 电话	译文	初始汉化表				
+2286	vending, soda machine, drink machine, drinks,	自动售货机, 汽水机, 饮料机, 饮料,	译文	初始汉化表				
+2287	fan, extractor, roof fan, turbine, vent	风扇, 抽风机, 屋顶风扇, 涡轮, 通风口	译文	初始汉化表				
+2288	slope, incline, wedge, slantedtreehouse, tree house, fort,	斜坡, 坡道, 楔形, 倾斜树屋, 小木屋, 堡垒,	译文	初始汉化表				
+2289	tree, big tree, canopy, trunk, giant treepower pylon	树, 大树, 树冠, 树干, 巨树电线塔	译文	初始汉化表				
+2290	power pylon, electricity tower, transmission tower, high voltage, tower	电线塔, 电力塔, 输电塔, 高压电, 高塔	译文	初始汉化表				
+2291	Prop	道具	译文	初始汉化表				
+2292	Part	部件	译文	初始汉化表				
+2293	Machine	机器	译文	初始汉化表				
+2294	seed,	种子,	译文	初始汉化表				
+2295	erase,	擦除,	译文	初始汉化表				
+2296	cable,	电缆,	译文	初始汉化表				
+2297	select, cursor, pointer, move, pick, edit, arrow	选择, 光标, 指针, 移动, 拾取, 编辑, 箭头	译文	初始汉化表				
+2298	Tool	工具	译文	初始汉化表				
+2299	Civiliansnpc, pigeon, pigeons, crowd, birds, civilian, civilians, ai, bots, flock,	平民鸽npc, 鸽子, 鸽群, 人群, 鸟类, 平民鸽, 平民鸽们, ai, 机器人, 鸽群,	译文	初始汉化表				
+2300	Rectangle	矩形	译文	初始汉化表				
+2301	Line	直线	译文	初始汉化表				
+2302	Freehand	自由绘制	译文	初始汉化表				
+2303	variant identifier	变体标识符	译文	初始汉化表				
+2304	checked rope	已勾选绳索	译文	初始汉化表				
+2305	checked cable	已勾选电缆	译文	初始汉化表				
+2306	any team	任意队伍	译文	初始汉化表				
+2307	checked marker	已勾选标记	译文	初始汉化表				
+2308	not hunted	未被追猎	译文	初始汉化表				
+2309	HUNTED	被追猎	译文	初始汉化表				
+2310	Big Mad	暴怒	译文	初始汉化表				
+2311	acrossat its 	横向最 	译文	初始汉化表				
+2312	at its widest	最宽处	译文	初始汉化表				
+2313	Civilian toughness	平民鸽韧性	译文	初始汉化表				
+2314	Fixed player count	固定玩家人数	译文	初始汉化表				
+2315	Disco	迪斯科	译文	初始汉化表				
+2316	Bot difficulty	机器人难度	译文	初始汉化表				
+2317	Field	田野	译文	初始汉化表				
+2318	City	城市	译文	初始汉化表				
+2319	Hall	大厅	译文	初始汉化表				
+2320	Walk	步行	译文	初始汉化表				
+2321	Fence	围栏	译文	初始汉化表				
+2322	team	队伍	译文	初始汉化表				
+2323	Create	创建	译文	待补译 · 简体中文	主菜单与设置			
+2324	Join	加入	译文	待补译 · 简体中文	主菜单与设置			
+2325	Quit	退出	译文	待补译 · 简体中文	主菜单与设置			
+2326	What's New	更新日志	译文	待补译 · 简体中文	主菜单与设置			
+2327	Hello!	你好！	译文	待补译 · 简体中文	主菜单与设置			
+2328	Game	游戏	译文	待补译 · 简体中文	主菜单与设置			
+2329	Sound	声音	译文	待补译 · 简体中文	主菜单与设置			
+2330	Graphics	画面	译文	待补译 · 简体中文	主菜单与设置			
+2331	Controls	控制	译文	待补译 · 简体中文	主菜单与设置			
+2332	Reports	反馈	译文	待补译 · 简体中文	主菜单与设置			
+2333	Colorblind teams	色盲队伍标识	译文	待补译 · 简体中文	主菜单与设置			
+2334	Fullscreen	全屏	译文	待补译 · 简体中文	主菜单与设置			
+2335	Frame rate cap	帧率上限	译文	待补译 · 简体中文	主菜单与设置			
+2336	Render scale	渲染比例	译文	待补译 · 简体中文	主菜单与设置			
+2337	Global lighting	全局光照	译文	待补译 · 简体中文	主菜单与设置			
+2338	Map default	地图默认	译文	待补译 · 简体中文	主菜单与设置			
+2339	HUD size	界面大小	译文	待补译 · 简体中文	主菜单与设置			
+2340	Mouse sensitivity	鼠标灵敏度	译文	待补译 · 简体中文	操作与按键			
+2341	Scroll wheel	鼠标滚轮	译文	待补译 · 简体中文	操作与按键			
+2342	Switch weapons	切换武器	译文	待补译 · 简体中文	操作与按键			
+2343	Camera zoom	镜头缩放	译文	待补译 · 简体中文	操作与按键			
+2344	Keyboard layout	键盘布局	译文	待补译 · 简体中文	操作与按键			
+2345	Esc cancels, Backspace clears	按 Esc 取消，按 Backspace 清除	译文	待补译 · 简体中文	操作与按键			
+2346	Key or mouse	键鼠	译文	待补译 · 简体中文	操作与按键			
+2347	Gamepad	手柄	译文	待补译 · 简体中文	操作与按键			
+2348	Left stick up	左摇杆上	译文	待补译 · 简体中文	操作与按键			
+2349	Left stick down	左摇杆下	译文	待补译 · 简体中文	操作与按键			
+2350	Left stick left	左摇杆左	译文	待补译 · 简体中文	操作与按键			
+2351	Run right	向右跑	译文	待补译 · 简体中文	操作与按键			
+2352	Left stick right	左摇杆右	译文	待补译 · 简体中文	操作与按键			
+2353	Left Shift	左 Shift	译文	待补译 · 简体中文	操作与按键			
+2354	Right Mouse	鼠标右键	译文	待补译 · 简体中文	操作与按键			
+2355	Left Mouse	鼠标左键	译文	待补译 · 简体中文	操作与按键			
+2356	View	视角	译文	待补译 · 简体中文	操作与按键			
+2357	Record clip	录制片段	译文	待补译 · 简体中文	操作与按键			
+2358	Middle Mouse	鼠标中键	译文	待补译 · 简体中文	操作与按键			
+2359	D-pad Up	十字键上	译文	待补译 · 简体中文	操作与按键			
+2360	Eat / use	吃 / 使用	译文	待补译 · 简体中文	操作与按键			
+2361	D-pad Down	十字键下	译文	待补译 · 简体中文	操作与按键			
+2362	Left Ctrl	左 Ctrl	译文	待补译 · 简体中文	操作与按键			
+2363	Lean / peek	探身 / 窥视	译文	待补译 · 简体中文	操作与按键			
+2364	Mirror view	镜像视角	译文	待补译 · 简体中文	操作与按键			
+2365	Master volume	主音量	译文	待补译 · 简体中文	声音设置			
+2366	Pigeons, guns and the world	鸽子、枪械与场景	译文	待补译 · 简体中文	声音设置			
+2367	Wind and city	风声与城市	译文	待补译 · 简体中文	声音设置			
+2368	Music	音乐	译文	待补译 · 简体中文	声音设置			
+2369	Menus and alerts	菜单与提示音	译文	待补译 · 简体中文	声音设置			
+2370	what happened?	发生了什么？	译文	待补译 · 简体中文	问题反馈			
+2371	Send report	发送报告	译文	待补译 · 简体中文	问题反馈			
+2372	Friends only	仅限好友	译文	待补译 · 简体中文	房间设置			
+2373	Game mode	游戏模式	译文	待补译 · 简体中文	房间设置			
+2374	Advanced settings	高级设置	译文	待补译 · 简体中文	房间设置			
+2375	Cancel	取消	译文	待补译 · 简体中文	房间设置			
+2376	The Roof	屋顶之上	译文	待补译 · 简体中文	地图名称			
+2377	The Split	裂谷双顶	译文	待补译 · 简体中文	地图名称			
+2378	The Pigeon Lady	喂鸽老太	译文	待补译 · 简体中文	地图名称			
+2379	Bazookas n Snipers	火箭筒与狙击枪	译文	待补译 · 简体中文	地图名称			
+2380	Eightfold	八方汇聚	译文	待补译 · 简体中文	地图名称			
+2381	Random	随机	译文	待补译 · 简体中文	地图名称			
+2382	Fallen items	掉落物品	译文	待补译 · 简体中文	对局与地图			
+2383	Nearest roof	最近屋顶	译文	待补译 · 简体中文	对局与地图			
+2384	Map center	地图中心	译文	待补译 · 简体中文	对局与地图			
+2385	Reveal duration	暴露时长	译文	待补译 · 简体中文	对局与地图			
+2386	Getting the map ready...	正在准备地图...	译文	待补译 · 简体中文	对局与地图			
+2387	Glasses	眼镜	译文	待补译 · 简体中文	装扮			
+2388	Hats	帽子	译文	待补译 · 简体中文	装扮			
+2389	Draw	平局	译文	待补译 · 简体中文	比赛结算			比赛结果使用 Draw / DRAW。装扮动作另见 2689。
+2390	Watch the reveal	观看揭晓	译文	待补译 · 简体中文				
+2391	Only you are here, on a real map.	这里只有你一人，身处真实地图之中。	译文	待补译 · 简体中文				
+2392	Room	房间	译文	待补译 · 简体中文	房间列表			
+2393	Ping	延迟	译文	待补译 · 简体中文	Tab 计分板			房主与机器人分别使用 0129、1013。
+2394	Status	状态	译文	待补译 · 简体中文	房间列表			
+2395	Only games within	仅显示此延迟内的对局	译文	待补译 · 简体中文	房间列表			
+2396	Watch	观战	译文	待补译 · 简体中文	房间列表			
+2397	No	否	译文	待补译 · 简体中文				
+2398	Connected to Steam as {}	已作为 {} 连接至 Steam	动态译文	待补译 · 简体中文	界面与房间信息			变量依次为文本。
+2399	{} December	12 月 {} 日	动态译文	待补译 · 简体中文	界面与房间信息			变量依次为数字。
+2400	Clip recorder ({})	片段录制器（{}）	动态译文	待补译 · 简体中文	界面与房间信息			变量依次为文本。
+2401	Hot bar {}	快捷栏 {}	动态译文	待补译 · 简体中文	快捷栏设置			快捷栏数字 7 的显示修复见 M01。
+2402	Civilians: {}	平民鸽：{}	动态译文	待补译 · 简体中文	界面与房间信息			变量依次为数字。
+2403	Player-hosted · {}	玩家自建 · {}	动态译文	待补译 · 简体中文	界面与房间信息			变量依次为文本。
+2404	{}'s lobby	{} 的房间	动态译文	待补译 · 简体中文	界面与房间信息			变量依次为文本。
+2405	round {} of {} · join in	第 {}/{} 回合 · 可加入	动态译文	待补译 · 简体中文	界面与房间信息			变量依次为数字、数字。
+2406	round {} of {} · watch	第 {}/{} 回合 · 观战	动态译文	待补译 · 简体中文	界面与房间信息			变量依次为数字、数字。
+2407	round {} of {} · watch · {} watching	第 {}/{} 回合 · 观战 · {} 人观看中	动态译文	待补译 · 简体中文	界面与房间信息			变量依次为数字、数字、数字。
+2408	match on · join in	对局进行中 · 可加入	译文	待补译 · 简体中文	界面与房间信息			
+2409	waiting · join	等待中 · 加入	译文	待补译 · 简体中文	界面与房间信息			
+2410	Random roof (medium)	随机屋顶（中型）	译文	待补译 · 简体中文	地图名称			
+2411	Quick Match	快速对局	译文	待补译 · 简体中文	界面与房间信息			
+2412	QUICK MATCH · {} · {} · PLAYER-HOSTED	快速对局 · {} · {} · 玩家自建	动态译文	待补译 · 简体中文	快速对局标题			两个变量依次为地图、玩法。
+2413	{}/{} players	{}/{} 名玩家	动态译文	待补译 · 简体中文	界面与房间信息			变量依次为数字、数字。
+2414	{} bots	{} 个机器人	动态译文	待补译 · 简体中文	界面与房间信息			变量依次为数字。
+2415	{} bot	{} 个机器人	动态译文	待补译 · 简体中文	界面与房间信息			变量依次为数字。
+2416	A different shape for each team in TDM.	团队死斗中为每支队伍使用不同形状。	译文	待补译 · 简体中文	设置与说明			
+2417	Fills the whole screen with the game.	让游戏画面铺满整个屏幕。	译文	待补译 · 简体中文	设置与说明			
+2418	Stops the picture from tearing.	防止画面出现撕裂。	译文	待补译 · 简体中文	设置与说明			
+2419	The most frames drawn each second.	每秒绘制的最大帧数。	译文	待补译 · 简体中文	设置与说明			
+2420	Simpler lighting and shadows.	简化光照和阴影效果。	译文	待补译 · 简体中文	设置与说明			
+2421	Adjusts picture detail to keep play smooth.	自动调整画面细节以保持流畅运行。	译文	待补译 · 简体中文	设置与说明			
+2422	Resolution of the game world.	游戏世界的渲染分辨率。	译文	待补译 · 简体中文	设置与说明			
+2423	Light bouncing off roofs and walls.	光线在屋顶和墙面之间的反射效果。	译文	待补译 · 简体中文	设置与说明			
+2424	How fine the bounced light is. Higher costs frames.	反射光照的精细程度，越高越消耗帧率。	译文	待补译 · 简体中文	设置与说明			
+2425	Size of everything on screen in a match.	对局中屏幕上所有界面元素的大小。	译文	待补译 · 简体中文	设置与说明			
+2426	Map Maker size	地图制作界面大小	译文	待补译 · 简体中文	设置与说明			
+2427	Size of the Map Maker's panels and text.	地图制作中面板和文字的大小。	译文	待补译 · 简体中文	设置与说明			
+2428	Map Maker thumbnails	地图制作缩略图	译文	待补译 · 简体中文	设置与说明			
+2429	Size of the picture cards in the Map Maker's drawer.	地图制作抽屉栏中图片卡片的大小。	译文	待补译 · 简体中文	设置与说明			
+2430	Volume of everything.	所有声音的总音量。	译文	待补译 · 简体中文	设置与说明			
+2431	Volume of pigeons, shots and everything in the match.	鸽子、枪声及对局中一切音效的音量。	译文	待补译 · 简体中文	设置与说明			
+2432	Volume of the wind and the city below.	风声与下方城市环境音的音量。	译文	待补译 · 简体中文	设置与说明			
+2433	Volume of menu clicks and alerts.	菜单点击和提示音效的音量。	译文	待补译 · 简体中文	设置与说明			
+2434	3D sound for headphones. Off for speakers.	适用于耳机的 3D 音效，使用扬声器时请关闭。	译文	待补译 · 简体中文	设置与说明			
+2435	Silences the game while another window is in front.	当其他窗口位于前台时静音游戏。	译文	待补译 · 简体中文	设置与说明			
+2436	How fast the camera turns with the mouse.	鼠标移动时镜头转向的速度。	译文	待补译 · 简体中文	设置与说明			
+2437	Moving the mouse up looks down.	向上移动鼠标时向下看。	译文	待补译 · 简体中文	设置与说明			
+2438	What the mouse wheel does in a match.	鼠标滚轮在对局中的功能。	译文	待补译 · 简体中文	设置与说明			
+2439	Your keyboard's layout, so the keys sit where you expect.	你的键盘布局，使按键位置符合习惯。	译文	待补译 · 简体中文	设置与说明			
+2440	The name other players see. Empty uses your Steam name.	其他玩家看到的昵称，留空则使用你的 Steam 名称。	译文	待补译 · 简体中文	设置与说明			
+2441	Clip recorder	片段录制器	译文	待补译 · 简体中文	设置与说明			
+2442	Saves the last moments of play as a clip on its key.	按下快捷键即可将最近的游戏片段保存下来。	译文	待补译 · 简体中文	设置与说明			
+2443	Your microphone goes into clips too.	将你的麦克风声音也录进片段中。	译文	待补译 · 简体中文	设置与说明			
+2444	Where your clips are saved.	游戏片段的保存位置。	译文	待补译 · 简体中文	设置与说明			
+2445	The name players see in the lobby list.	玩家在房间列表中看到的名称。	译文	待补译 · 简体中文	设置与说明			
+2446	Who can see and join your lobby.	决定谁可以查看并加入你的房间。	译文	待补译 · 简体中文	设置与说明			
+2447	How many players the match is for.	本场对局容纳的玩家人数。	译文	待补译 · 简体中文	设置与说明			
+2448	Bots fill the empty seats.	由机器人填补空缺席位。	译文	待补译 · 简体中文	设置与说明			
+2449	Map seed	地图种子	译文	待补译 · 简体中文	设置与说明			
+2450	The number the map is built from. Same number, same map.	用于生成地图的数字，相同数字会生成相同地图。	译文	待补译 · 简体中文	设置与说明			
+2451	How many civilians are on the roofs.	屋顶上平民鸽的数量。	译文	待补译 · 简体中文	设置与说明			
+2452	How often the map is repaired between rounds.	回合之间修复地图的频率。	译文	待补译 · 简体中文	设置与说明			
+2453	The round's winner starts the next round with their items.	回合胜者在下一回合开局时保留其物品。	译文	待补译 · 简体中文	设置与说明			
+2454	Knocked out players watch the rest of the round as a ghost.	被淘汰的玩家以幽灵形态观战剩余回合。	译文	待补译 · 简体中文	设置与说明			
+2455	Shows the round's last knockout again.	回放本回合最后一次淘汰画面。	译文	待补译 · 简体中文	设置与说明			
+2456	Where items that fall off the map turn up.	掉出地图的物品重新出现的位置。	译文	待补译 · 简体中文	设置与说明			
+2457	How many rounds the match has.	本场对局包含的回合数。	译文	待补译 · 简体中文	设置与说明			
+2458	How long a revealed agent stays shown.	已暴露特工保持显示状态的时长。	译文	待补译 · 简体中文	设置与说明			
+2459	Smooths jagged edges.	平滑锯齿边缘。	译文	待补译 · 简体中文	设置与说明			
+2460	Soft shade in corners and under things.	在角落和物体下方添加柔和阴影。	译文	待补译 · 简体中文	设置与说明			
+2461	Volumetric fog	体积雾	译文	待补译 · 简体中文	设置与说明			
+2462	Fog that hangs in the air and catches the light.	悬浮在空中并能承接光线的雾效。	译文	待补译 · 简体中文	设置与说明			
+2463	God rays	丁达尔光束	译文	待补译 · 简体中文	设置与说明			
+2464	Beams of light through the fog.	穿透雾气的光束。	译文	待补译 · 简体中文	设置与说明			
+2465	Tint	色调	译文	待补译 · 简体中文	设置与说明			
+2466	The fog's colour.	雾气的颜色。	译文	待补译 · 简体中文	设置与说明			
+2467	How much far buildings fade into the haze.	远处建筑融入薄雾的程度。	译文	待补译 · 简体中文	设置与说明			
+2468	Texture filtering	纹理过滤	译文	待补译 · 简体中文	设置与说明			
+2469	Smooth or pixelated textures on this map.	控制此地图上的纹理平滑度或像素感。	译文	待补译 · 简体中文	设置与说明			
+2470	Special effects	特效强度	译文	待补译 · 简体中文	设置与说明			
+2471	How strong the map's effects are. 0 turns them off.	地图特效的强度，设为 0 则关闭。	译文	待补译 · 简体中文	设置与说明			
+2472	Hides what your pigeon can't see.	隐藏你的鸽子看不到的区域。	译文	待补译 · 简体中文	设置与说明			
+2473	Leaving the map knocks a pigeon out.	离开地图范围会使鸽子被淘汰。	译文	待补译 · 简体中文	设置与说明			
+2474	Falling through a hole in the roof knocks a pigeon out.	从屋顶破洞坠落会使鸽子被淘汰。	译文	待补译 · 简体中文	设置与说明			
+2475	How easily things on the map break.	地图上物体的易碎程度。	译文	待补译 · 简体中文	设置与说明			
+2476	How much it takes to snap a wire.	拉断电线所需的力度。	译文	待补译 · 简体中文	设置与说明			
+2477	Saved sets of rules for this map.	为此地图保存的规则预设。	译文	待补译 · 简体中文	设置与说明			
+2478	How much a pigeon takes before it's knocked out.	鸽子被淘汰前能承受的伤害量。	译文	待补译 · 简体中文	设置与说明			
+2479	How hard every hit lands.	每次命中的伤害力度。	译文	待补译 · 简体中文	设置与说明			
+2480	How bold civilians are around danger.	平民鸽面对危险时的胆量。	译文	待补译 · 简体中文	设置与说明			
+2481	How much a civilian takes before it's knocked out.	平民鸽被淘汰前能承受的伤害量。	译文	待补译 · 简体中文	设置与说明			
+2482	A disco breaks out during the match.	对局期间会突然开启迪斯科派对。	译文	待补译 · 简体中文	设置与说明			
+2483	When the disco starts.	迪斯科开始的时间。	译文	待补译 · 简体中文	设置与说明			
+2484	The disco comes back later in the match.	迪斯科会在对局后期再次开启。	译文	待补译 · 简体中文	设置与说明			
+2485	Lights	灯光	译文	待补译 · 简体中文	设置与说明			
+2486	The disco's lights.	迪斯科的灯光效果。	译文	待补译 · 简体中文	设置与说明			
+2487	The disco's song.	迪斯科的配乐。	译文	待补译 · 简体中文	设置与说明			
+2488	Which weapons can spawn on the map, not what players start with.	地图上可刷新的武器种类（不含玩家开局自带武器）。	译文	待补译 · 简体中文	设置与说明			
+2489	On: click a weapon spot to tick which weapons it can spawn.	开启：点击武器刷新点以勾选可刷新的武器。	译文	待补译 · 简体中文	设置与说明			
+2490	What every player starts with.	每位玩家开局自带的装备。	译文	待补译 · 简体中文	设置与说明			
+2491	How much grain every player starts with.	每位玩家开局携带的面包屑数量。	译文	待补译 · 简体中文	设置与说明			
+2492	This map is for an exact number of players.	此地图仅适用于固定人数游玩。	译文	待补译 · 简体中文	设置与说明			
+2493	Activity pace	活跃度	译文	待补译 · 简体中文	设置与说明			
+2494	How busy the civilians are.	平民鸽的忙碌程度。	译文	待补译 · 简体中文	设置与说明			
+2495	Roaming	漫游范围	译文	待补译 · 简体中文	设置与说明			
+2496	How far civilians wander.	平民鸽四处游荡的距离。	译文	待补译 · 简体中文	设置与说明			
+2497	Wire perching	电线栖息	译文	待补译 · 简体中文	设置与说明			
+2498	How often pigeons sit on wires.	鸽子停在电线上的频率。	译文	待补译 · 简体中文	设置与说明			
+2499	Pecking	啄食频率	译文	待补译 · 简体中文	设置与说明			
+2500	How often pigeons peck at the ground.	鸽子低头啄食地面的频率。	译文	待补译 · 简体中文	设置与说明			
+2501	Fear radius	警戒半径	译文	待补译 · 简体中文	设置与说明			
+2502	How close danger gets before pigeons react.	危险靠近到多近时鸽子会做出反应。	译文	待补译 · 简体中文	设置与说明			
+2503	Flight distance	惊飞距离	译文	待补译 · 简体中文	设置与说明			
+2504	How far startled pigeons fly.	受惊鸽子飞离的距离。	译文	待补译 · 简体中文	设置与说明			
+2505	Panic cascade	恐慌蔓延	译文	待补译 · 简体中文	设置与说明			
+2506	How far fear spreads through the civilians.	恐慌在平民鸽之间扩散的范围。	译文	待补译 · 简体中文	设置与说明			
+2507	Appetite	食欲	译文	待补译 · 简体中文	设置与说明			
+2508	How hungry the civilians are.	平民鸽的饥饿程度。	译文	待补译 · 简体中文	设置与说明			
+2509	Cooing	咕咕叫频率	译文	待补译 · 简体中文	设置与说明			
+2510	How often pigeons coo.	鸽子咕咕叫的频率。	译文	待补译 · 简体中文	设置与说明			
+2511	How much pigeons keep together.	鸽子聚在一起的紧密程度。	译文	待补译 · 简体中文	设置与说明			
+2512	Personal space	社交距离	译文	待补译 · 简体中文	设置与说明			
+2513	How close pigeons stand to each other.	鸽子彼此站立的接近程度。	译文	待补译 · 简体中文	设置与说明			
+2514	Squabbles	争吵频率	译文	待补译 · 简体中文	设置与说明			
+2515	How often pigeons squabble.	鸽子互相打闹争吵的频率。	译文	待补译 · 简体中文	设置与说明			
+2516	Can't reach other players. Try another connection.	无法连接其他玩家，请尝试更换网络。	译文	待补译 · 简体中文	连接提示			
+2517	Can't reach other players. Starting with bots.	无法连接其他玩家，正在以机器人模式开始。	译文	待补译 · 简体中文	连接提示			
+2518	Support code	支持代码	译文	待补译 · 简体中文	问题反馈			
+2519	Report queued	报告已加入队列	译文	待补译 · 简体中文	问题反馈			
+2520	Not queued	未加入队列	译文	待补译 · 简体中文	问题反馈			
+2521	your name, clip recorder	昵称、片段录制器	译文	待补译 · 简体中文	设置说明			
+2522	window, frame rate, HUD size	窗口、帧率、界面大小	译文	待补译 · 简体中文	设置说明			
+2523	volumes, 3D ears	音量、3D 音效	译文	待补译 · 简体中文	设置说明			
+2524	one key or mouse button each	每项对应一个按键或鼠标键	译文	待补译 · 简体中文	设置说明			
+2525	report a problem, shared game data	反馈问题、共享游戏数据	译文	待补译 · 简体中文	设置说明			
+2526	what is not ours, and who shared it	第三方素材及贡献者名单	译文	待补译 · 简体中文	设置说明			
+2527	Right Shift	右 Shift	译文	待补译 · 简体中文	操作与按键			
+2528	Right Ctrl	右 Ctrl	译文	待补译 · 简体中文	操作与按键			
+2529	Left Alt	左 Alt	译文	待补译 · 简体中文	操作与按键			
+2530	Right Alt	右 Alt	译文	待补译 · 简体中文	操作与按键			
+2531	Left Stick	左摇杆	译文	待补译 · 简体中文	操作与按键			
+2532	Right Stick	右摇杆	译文	待补译 · 简体中文	操作与按键			
+2533	D-pad Left	十字键左	译文	待补译 · 简体中文	操作与按键			
+2534	D-pad Right	十字键右	译文	待补译 · 简体中文	操作与按键			
+2535	Move	移动	译文	待补译 · 简体中文	操作与按键			
+2536	Click	点击	译文	待补译 · 简体中文	操作与按键			
+2537	press...	请按键...	译文	待补译 · 简体中文	操作与按键			
+2538	KeyT	T 键	译文	待补译 · 简体中文	操作与按键			
+2539	ArrowUp	方向键上	译文	待补译 · 简体中文	操作与按键			
+2540	ArrowDown	方向键下	译文	待补译 · 简体中文	操作与按键			
+2541	ArrowLeft	方向键左	译文	待补译 · 简体中文	操作与按键			
+2542	ArrowRight	方向键右	译文	待补译 · 简体中文	操作与按键			
+2543	Shift	Shift 键	译文	待补译 · 简体中文	操作与按键			
+2544	Mode: Classic	模式：经典	译文	待补译 · 简体中文	玩法名称			
+2545	Mode: Team Deathmatch	模式：团队死斗	译文	待补译 · 简体中文	玩法名称			
+2546	Mode: Deathmatch	模式：死斗	译文	待补译 · 简体中文	玩法名称			
+2547	Default map	默认地图	译文	待补译 · 简体中文	地图名称			
+2548	Alley	小巷	译文	待补译 · 简体中文	地图名称			
+2549	Junction	枢纽	译文	待补译 · 简体中文	地图名称			
+2550	Terminus	终点站	译文	待补译 · 简体中文	地图名称			
+2551	Plaza	广场	译文	待补译 · 简体中文	地图名称			
+2552	Random park	随机公园	译文	待补译 · 简体中文	地图名称			
+2553	Random train station	随机火车站	译文	待补译 · 简体中文	地图名称			
+2554	Random map	随机地图	译文	待补译 · 简体中文	地图名称			
+2555	Hat	帽子	译文	待补译 · 简体中文	装扮与收藏			
+2556	Outfit	服装	译文	待补译 · 简体中文	装扮与收藏			
+2557	Golden Aviators	金色飞行员墨镜	译文	待补译 · 简体中文	装扮与收藏			
+2558	Unfavorite	取消收藏	译文	待补译 · 简体中文	装扮与收藏			
+2559	Player-hosted	玩家自建	译文	待补译 · 简体中文	房间列表			
+2560	Player-hosted lobby	玩家自建房间	译文	待补译 · 简体中文	房间列表			
+2561	waiting	等待中	译文	待补译 · 简体中文	房间列表			
+2562	join in	加入对局	译文	待补译 · 简体中文	房间列表			
+2563	match on	对局中	译文	待补译 · 简体中文	房间列表			
+2564	Full	已满	译文	待补译 · 简体中文	房间列表			
+2565	Newer version · update	发现新版本 · 请更新	译文	待补译 · 简体中文	房间列表			
+2566	Older version	旧版本	译文	待补译 · 简体中文	房间列表			
+2567	Snap to floor	贴合地面	译文	待补译 · 简体中文				
+2568	Change	更改	译文	待补译 · 简体中文				
+2569	Update	更新	译文	待补译 · 简体中文				
+2570	Find it	查找	译文	待补译 · 简体中文				
+2571	Save map	保存地图	译文	待补译 · 简体中文	地图编辑			
+2572	Create map	创建地图	译文	待补译 · 简体中文	地图编辑			
+2573	Edit map	编辑地图	译文	待补译 · 简体中文	地图编辑			
+2574	Remix map	改编地图	译文	待补译 · 简体中文	地图编辑			
+2575	Saved	已保存	译文	待补译 · 简体中文	地图编辑			
+2576	Saving...	保存中...	译文	待补译 · 简体中文	地图编辑			
+2577	the lobby needs a name	房间需要填写名称	译文	待补译 · 简体中文	大厅与对局			
+2578	Watch instead	改为观战	译文	待补译 · 简体中文	大厅与对局			
+2579	Take a seat	上场参战	译文	待补译 · 简体中文	大厅与对局			
+2580	Join match	加入对局	译文	待补译 · 简体中文	大厅与对局			
+2581	Back to match	返回对局	译文	待补译 · 简体中文	大厅与对局			
+2582	Watch match	观战对局	译文	待补译 · 简体中文	大厅与对局			
+2583	Match host	对局房主	译文	待补译 · 简体中文	大厅与对局			
+2584	In game	游戏中	译文	待补译 · 简体中文	在线状态			
+2585	Busy	忙碌	译文	待补译 · 简体中文	在线状态			
+2586	Away	离开	译文	待补译 · 简体中文	在线状态			
+2587	Open folder	打开文件夹	译文	待补译 · 简体中文				
+2588	Invite friends	邀请好友	译文	待补译 · 简体中文	好友与匹配			
+2589	+ Invite a friend	+ 邀请好友	译文	待补译 · 简体中文	好友与匹配			
+2590	Leave party	离开小队	译文	待补译 · 简体中文	好友与匹配			
+2591	Cancel search	取消搜索	译文	待补译 · 简体中文	好友与匹配			
+2592	No matches	暂无对局	译文	待补译 · 简体中文	好友与匹配			
+2593	Nothing placed yet	尚未放置任何物体	译文	待补译 · 简体中文				
+2594	Included with the Supporter Pack	包含于支持者礼包	译文	待补译 · 简体中文				
+2595	Unlocked by map	通过地图解锁	译文	待补译 · 简体中文				
+2596	Rooftops on your home network	局域网内的屋顶对局	译文	待补译 · 简体中文				
+2597	Enter sends, Esc cancels	按 Enter 发送，按 Esc 取消	译文	待补译 · 简体中文	聊天提示			
+2598	the map is coming up	地图即将加载完成	译文	待补译 · 简体中文				
+2599	Hide	隐藏	译文	待补译 · 简体中文				
+2600	No friends online	暂无在线好友	译文	待补译 · 简体中文	好友列表			
+2601	No recent players	暂无近期玩家	译文	待补译 · 简体中文	好友列表			
+2602	Pigeon Agents Supporter Badge	《鸽子特工》支持者徽章	译文	待补译 · 简体中文				
+2603	Early access beta feature	抢先体验测试功能	译文	待补译 · 简体中文				
+2604	Hang on, fixing something	稍等，正在修复问题	译文	待补译 · 简体中文				
+2605	Next round	下一回合	译文	待补译 · 简体中文	对局信息与操作			
+2606	Agent	特工	译文	待补译 · 简体中文	对局信息与操作			
+2607	Agents	特工	译文	待补译 · 简体中文	对局信息与操作			
+2608	Wins	胜场	译文	待补译 · 简体中文	对局信息与操作			
+2609	KOs	淘汰	译文	待补译 · 简体中文	对局信息与操作			
+2610	Dive roll	飞扑翻滚	译文	待补译 · 简体中文	对局信息与操作			
+2611	coo / flap	咕咕叫 / 拍翅	译文	待补译 · 简体中文	对局信息与操作			
+2612	anyone can join	所有人均可加入	译文	待补译 · 简体中文	房间权限			
+2613	Game over	游戏结束	译文	待补译 · 简体中文	对局状态			
+2614	You fell in	你掉下去了	译文	待补译 · 简体中文	对局状态			
+2615	Spotted by	识破者	译文	待补译 · 简体中文	对局状态			
+2616	Thrown off the edge by	推下屋顶者	译文	待补译 · 简体中文	对局状态			
+2617	Closed	已关闭	译文	待补译 · 简体中文	对局状态			
+2618	Watching	观战中	译文	待补译 · 简体中文	对局状态			
+2619	ZQSD fly   ·   Space up   ·   Shift faster   ·   click: ride along   ·   right click: fly free   ·   Esc: menu	ZQSD 飞行   ·   空格上升   ·   Shift 加速   ·   左键：跟随视角   ·   右键：自由飞行   ·   Esc：菜单	译文	待补译 · 简体中文	自由视角操作			
+2620	WASD fly   ·   Space up   ·   Shift faster   ·   click: ride along   ·   right click: fly free   ·   Esc: menu	WASD 飞行   ·   空格上升   ·   Shift 加速   ·   左键：跟随视角   ·   右键：自由飞行   ·   Esc：菜单	译文	待补译 · 简体中文	自由视角操作			
+2621	Rated	已评分	译文	待补译 · 简体中文				
+2622	Rate	评分	译文	待补译 · 简体中文				
+2623	Loop	循环	译文	待补译 · 简体中文				
+2624	Team hats	队伍帽子	译文	待补译 · 简体中文				
+2625	Machine gun	机枪	译文	待补译 · 简体中文	装备与物品			
+2626	Sniper rifle	狙击步枪	译文	待补译 · 简体中文	装备与物品			
+2627	Decoy	诱饵	译文	待补译 · 简体中文	装备与物品			
+2628	Dynamite	炸药	译文	待补译 · 简体中文	装备与物品			
+2629	Crowbar	撬棍	译文	待补译 · 简体中文	装备与物品			
+2630	Umbrella	雨伞	译文	待补译 · 简体中文	装备与物品			
+2631	Baguette	法棍	译文	待补译 · 简体中文	装备与物品			
+2632	Plank	木板	译文	待补译 · 简体中文	装备与物品			
+2633	Rake	耙子	译文	待补译 · 简体中文	装备与物品			
+2634	Butter knife	黄油刀	译文	待补译 · 简体中文	装备与物品			
+2635	Knife	小刀	译文	待补译 · 简体中文	装备与物品			
+2636	Firecracker	鞭炮	译文	待补译 · 简体中文	装备与物品			
+2637	Grappling hook	抓钩	译文	待补译 · 简体中文	装备与物品			
+2638	Phone	手机	译文	待补译 · 简体中文	装备与物品			
+2639	Ball	球	译文	待补译 · 简体中文	装备与物品			
+2640	Item	物品	译文	待补译 · 简体中文	装备与物品			
+2641	Items	物品	译文	待补译 · 简体中文	装备与物品			
+2642	1 player still in	还剩 1 名玩家	译文	待补译 · 简体中文	对局提示			
+2643	{} players still in	还剩 {} 名玩家	动态译文	待补译 · 简体中文	对局提示			变量依次为数字。
+2644	next round in {}	{} 后开始下一回合	动态译文	待补译 · 简体中文	对局提示			变量依次为文本。
+2645	SPOTTED BY {}	被 {} 识破	动态译文	待补译 · 简体中文	对局提示			变量依次为文本。
+2646	THROWN OFF THE EDGE BY {}	被 {} 推下屋顶	动态译文	待补译 · 简体中文	对局提示			变量依次为文本。
+2647	you spotted {}	你识破了 {}	动态译文	待补译 · 简体中文	对局提示			变量依次为文本。
+2648	you threw {} off the edge	你将 {} 推下了屋顶	动态译文	待补译 · 简体中文	对局提示			变量依次为文本。
+2649	Host: {}	房主：{}	动态译文	待补译 · 简体中文	对局提示			变量依次为文本。
+2650	{} player fought on your map while you were away	你离开期间有 {} 名玩家在你的地图上展开了对决	动态译文	待补译 · 简体中文	地图统计			变量依次为数字。
+2651	{} player fought on your maps while you were away	你离开期间有 {} 名玩家在你的多张地图上展开了对决	动态译文	待补译 · 简体中文	地图统计			变量依次为数字。
+2652	{} players fought on your map while you were away	你离开期间有 {} 名玩家在你的地图上展开了对决	动态译文	待补译 · 简体中文	地图统计			变量依次为数字。
+2653	{} players fought on your maps while you were away	你离开期间有 {} 名玩家在你的多张地图上展开了对决	动态译文	待补译 · 简体中文	地图统计			变量依次为数字。
+2654	{} things placed	已放置 {} 个物体	动态译文	待补译 · 简体中文	地图统计			变量依次为数字。
+2655	{} props	{} 个道具	动态译文	待补译 · 简体中文	地图统计			变量依次为数字。
+2656	{} grains	{} 个面包屑	动态译文	待补译 · 简体中文	地图统计			变量依次为数字。
+2657	Open drawer	打开抽屉栏	译文	待补译 · 简体中文	地图编辑			
+2658	Select all	全选	译文	待补译 · 简体中文	地图编辑			
+2659	Lock all	全部锁定	译文	待补译 · 简体中文	地图编辑			
+2660	Unlock all	全部解锁	译文	待补译 · 简体中文	地图编辑			
+2661	Click to put it down, right click turns it. Esc stops placing.	点击放置，右键旋转，按 Esc 停止放置。	译文	待补译 · 简体中文	地图编辑			
+2662	Let go to keep the new size.	松开以保留新尺寸。	译文	待补译 · 简体中文	地图编辑			
+2663	Let go to select.	松开以选中。	译文	待补译 · 简体中文	地图编辑			
+2664	Let go to move the selected objects.	松开以移动所选物体。	译文	待补译 · 简体中文	地图编辑			
+2665	Let go to fix the cable's end there. Hold Ctrl to put it exactly where you point.	松开以将电缆末端固定在此处，按住 Ctrl 可精准放置到指向位置。	译文	待补译 · 简体中文	地图编辑			
+2666	Let go to fix the rope's end there. Hold Ctrl for exact placement.	松开以将绳索末端固定在此处，按住 Ctrl 可精准放置。	译文	待补译 · 简体中文	地图编辑			
+2667	Click anchor point 2 to attach the rope. Right click or Esc cancels. Hold Ctrl for exact placement.	点击锚点 2 以连接绳索，右键或按 Esc 取消，按住 Ctrl 可精准放置。	译文	待补译 · 简体中文	地图编辑			
+2668	Click anchor point 1 on a rotor, prop, ball or wall, then click point 2 to attach a rope. Esc puts the tool away.	先在转子、道具、球体或墙面上点击锚点 1，再点击锚点 2 连接绳索，按 Esc 收起工具。	译文	待补译 · 简体中文	地图编辑			
+2669	Drag corner inward to chamfer or round. C flips mode, Alt drags one corner, right click resets.	向内拖动角点以倒角或圆角。按 C 切换模式，按住 Alt 拖动单个角点，右键重置。	译文	待补译 · 简体中文	地图编辑			
+2670	C mode, RMB reset	C 切换模式，右键重置	译文	待补译 · 简体中文	地图编辑			
+2671	Let go to take it away.	松开以移除。	译文	待补译 · 简体中文	地图编辑			
+2672	Let go to build it.	松开以建造。	译文	待补译 · 简体中文	地图编辑			
+2673	Let go to put it down exactly there. Right click or R turns it.	松开即可精准放置在此处，右键或按 R 旋转。	译文	待补译 · 简体中文	地图编辑			
+2674	ROUND {}	第 {} 回合	动态译文	对局补译汇总 · 简体中文	回合与结算			变量依次为数字。
+2675	ROUND {} OF {}	第 {} / {} 回合	动态译文	对局补译汇总 · 简体中文	回合与结算			变量依次为数字、数字。
+2676	ROUND {}   ·   FIRST TO {}	第 {} 回合   ·   先赢 {} 局获胜	动态译文	对局补译汇总 · 简体中文	回合与结算			变量依次为数字、数字。
+2677	NEXT ROUND {}	下一回合 {}	动态译文	对局补译汇总 · 简体中文	回合与结算			变量依次为数字。
+2678	NEXT ROUND {}   ·   {}	下一回合 {}   ·   {}	动态译文	对局补译汇总 · 简体中文	回合与结算			变量依次为数字、界面词条或文本。
+2679	ROUND {} OVER	第 {} 回合结束	动态译文	对局补译汇总 · 简体中文	回合与结算			变量依次为数字。
+2680	ROUND {} TO {}	第 {} 回合归属 {}	动态译文	对局补译汇总 · 简体中文	回合与结算			变量依次为数字、文本。
+2681	MATCH OVER	对局结束	译文	对局补译汇总 · 简体中文	回合与结算			
+2682	{} Team wins	{} 队获胜	动态译文	对局补译汇总 · 简体中文	回合与结算			变量依次为界面词条或文本。
+2683	{} takes the match	{} 赢得对局	动态译文	对局补译汇总 · 简体中文	回合与结算			变量依次为文本。
+2684	{} wins	{} 获胜	动态译文	对局补译汇总 · 简体中文	回合与结算			变量依次为文本。
+2685	headshots	爆头	译文	对局补译汇总 · 简体中文	回合与结算			
+2686	score	得分	译文	对局补译汇总 · 简体中文	回合与结算			
+2687	YOUR TEAM	你的队伍	译文	对局补译汇总 · 简体中文	回合与结算			
+2688	step	步	译文	对局补译汇总 · 简体中文	对局操作与提示			
+2689	draw	拔枪	译文	对局补译汇总 · 简体中文	鼠标右键与装扮动作			右键动作使用小写 draw。装扮菜单的 Draw 也引用此行。
+2690	mine	地雷	译文	对局补译汇总 · 简体中文	地雷道具			大写 MINE 也使用此行。首字母大写的 Mine 见 1516。
+2691	EMPTY  ·  {} TO RELOAD	弹药耗尽  ·  按 {} 装弹	动态译文	对局补译汇总 · 简体中文	对局操作与提示			变量依次为界面词条或文本。
+2692	+{} spare	+{} 备用	动态译文	对局补译汇总 · 简体中文	对局操作与提示			变量依次为数字。
+2693	SPOTTED BY  {}   ·   {} m away	被 {} 识破   ·   距离 {} 米	动态译文	对局补译汇总 · 简体中文	对局操作与提示			变量依次为文本、数字。
+2694	SPOTTED BY {}  ·  {} m	被 {} 识破  ·  {} 米	动态译文	对局补译汇总 · 简体中文	对局操作与提示			变量依次为文本、数字。
+2695	Respawn  {}s	重生  {} 秒	动态译文	对局补译汇总 · 简体中文	对局操作与提示			变量依次为数字。
+2696	{} scores	{} 得分	动态译文	对局补译汇总 · 简体中文	计分板提示			变量依次为界面词条或文本。
+2697	{}: scores	{}：得分	动态译文	对局补译汇总 · 简体中文	计分板提示			变量依次为界面词条或文本。
+2698	FREE	免费	译文	对局补译汇总 · 简体中文	对局操作与提示			
+2699	skip	跳过	译文	对局补译汇总 · 简体中文	对局操作与提示			
+2700	empty slot	空槽位	译文	对局补译汇总 · 简体中文	物品与制作			
+2701	Craft {}	制作 {}	动态译文	对局补译汇总 · 简体中文	物品与制作			变量依次为界面词条或文本。
+2702	vest worn through	防弹背心已磨穿	译文	对局补译汇总 · 简体中文	物品与制作			
+2703	rolled newspaper	卷起来的报纸	译文	对局补译汇总 · 简体中文	物品与制作			
+2704	briefcase	公文包	译文	对局补译汇总 · 简体中文	物品与制作			
+2705	spiked plank	带刺木板	译文	对局补译汇总 · 简体中文	物品与制作			
+2706	phone light	手机手电筒	译文	对局补译汇总 · 简体中文	物品与制作			
+2707	blowpipe	吹箭筒	译文	对局补译汇总 · 简体中文	物品与制作			
+2708	Leave match	离开对局	译文	对局补译汇总 · 简体中文	暂停菜单与大厅			
+2709	Return to lobby	返回大厅	译文	对局补译汇总 · 简体中文	暂停菜单与大厅			
+2710	Back to replays	返回回放列表	译文	对局补译汇总 · 简体中文	暂停菜单与大厅			
+2711	MATCH RULES	对局规则	译文	对局补译汇总 · 简体中文	暂停菜单与大厅			
+2712	MATCH SETTINGS	对局设置	译文	对局补译汇总 · 简体中文	暂停菜单与大厅			
+2713	Settings	设置	译文	对局补译汇总 · 简体中文	暂停菜单与大厅			
+2714	Leave	离开	译文	对局补译汇总 · 简体中文	暂停菜单与大厅			
+2715	Players / Bots	玩家 / 机器人	译文	对局补译汇总 · 简体中文	房间与组队			
+2716	match starts in {} s	对局将在 {} 秒后开始	动态译文	对局补译汇总 · 简体中文	房间与组队			变量依次为数字。
+2717	quick match · {} · waiting for players{}	快速对局 · {} · 等待玩家加入{}	动态译文	对局补译汇总 · 简体中文	房间与组队			变量依次为界面词条或文本、文本。
+2718	watching · {}	观战中 · {}	动态译文	对局补译汇总 · 简体中文	房间与组队			变量依次为文本。
+2719	match in progress	对局进行中	译文	对局补译汇总 · 简体中文	房间与组队			
+2720	starting the match...	正在开始对局...	译文	对局补译汇总 · 简体中文	房间与组队			
+2721	Watching ({}): {}	观战中（{}）：{}	动态译文	对局补译汇总 · 简体中文	房间与组队			变量依次为数字、文本。
+2722	Party of {}	{} 人小队	动态译文	对局补译汇总 · 简体中文	房间与组队			变量依次为数字。
+2723	Waiting for your party leader to start	正在等待队长开始	译文	对局补译汇总 · 简体中文	房间与组队			
+2724	Your party leader is looking for a match	队长正在寻找对局	译文	对局补译汇总 · 简体中文	房间与组队			
+2725	You	你	译文	对局补译汇总 · 简体中文	房间与组队			
+2726	solo	单人	译文	对局补译汇总 · 简体中文	房间与组队			
+2727	open seat	空位	译文	对局补译汇总 · 简体中文	房间与组队			
+2728	LEADER	队长	译文	对局补译汇总 · 简体中文	房间与组队			
+2729	In a Quick Play lobby	位于快速开始大厅	译文	对局补译汇总 · 简体中文	房间与组队			
+2730	Start anyway ({} in)	直接开始（{} 人已就绪）	动态译文	对局补译汇总 · 简体中文	大厅房主操作			变量依次为数字。
+2731	Host here	在此建房	译文	对局补译汇总 · 简体中文	房间与组队			
+2732	{} rounds	{} 回合	动态译文	对局补译汇总 · 简体中文	对局规则			变量依次为数字。
+2733	first to {} round wins	先赢 {} 回合获胜	动态译文	对局补译汇总 · 简体中文	对局规则			变量依次为数字。
+2734	Endless	无尽模式	译文	对局补译汇总 · 简体中文	对局规则			
+2735	Hidden again after	重新隐藏倒计时	译文	对局补译汇总 · 简体中文	对局规则			
+2736	Revealed only	仅已暴露	译文	对局补译汇总 · 简体中文	对局规则			
+2737	All pigeons	所有鸽子	译文	对局补译汇总 · 简体中文	对局规则			
+2738	KNOCKOUT	淘汰	译文	对局补译汇总 · 简体中文	回放与场景事件			
+2739	ROUND END	回合结束	译文	对局补译汇总 · 简体中文	回放与场景事件			
+2740	BIG MOMENT	高光时刻	译文	对局补译汇总 · 简体中文	回放与场景事件			
+2741	KO	淘汰	译文	对局补译汇总 · 简体中文	回放与场景事件			
+2742	{} s	{} 秒	动态译文	对局补译汇总 · 简体中文	回放与场景事件			变量依次为数字。
+2743	{} caught	{} 着火了	动态译文	对局补译汇总 · 简体中文	回放与场景事件			变量依次为文本。
+2744	{} revealed	{} 已暴露	动态译文	对局补译汇总 · 简体中文	回放与场景事件			变量依次为文本。
+2745	{} lit up	{} 被点亮	动态译文	对局补译汇总 · 简体中文	回放与场景事件			变量依次为文本。
+2746	Revealed by fire	因着火已暴露	译文	对局补译汇总 · 简体中文	回放与场景事件			
+2747	{} L spilled	洒出 {} 升	动态译文	对局补译汇总 · 简体中文	回放与场景事件			变量依次为数字。
+2748	Water tank burst	水箱破裂	译文	对局补译汇总 · 简体中文	回放与场景事件			
+2749	{} down	{} 倒塌	动态译文	对局补译汇总 · 简体中文	回放与场景事件			变量依次为界面词条或文本。
+2750	Structure collapsed	结构坍塌	译文	对局补译汇总 · 简体中文	回放与场景事件			
+2751	{} slabs collapsed	{} 块楼板坍塌	动态译文	对局补译汇总 · 简体中文	回放与场景事件			变量依次为数字。
+2752	Building collapse	建筑倒塌	译文	对局补译汇总 · 简体中文	回放与场景事件			
+2753	a hole -> {}	破洞 -> {}	动态译文	对局补译汇总 · 简体中文	回放与场景事件			变量依次为文本。
+2754	{} down · {}	{} 倒下 · {}	动态译文	对局补译汇总 · 简体中文	回放与场景事件			变量依次为界面词条或文本、文本。
+2755	{} provoked the crowd	{} 激怒了鸽群	动态译文	对局补译汇总 · 简体中文	回放与场景事件			变量依次为文本。
+2756	Old lady's bench down	老太太的长椅塌了	译文	对局补译汇总 · 简体中文	回放与场景事件			
+2757	{} broke the bench	{} 弄坏了长椅	动态译文	对局补译汇总 · 简体中文	回放与场景事件			变量依次为文本。
+2758	Structure felled	建筑被击倒	译文	对局补译汇总 · 简体中文	回放与场景事件			
+2759	a tree	一棵树	译文	对局补译汇总 · 简体中文	回放与场景事件			
+2760	a telephone pole	一根电线杆	译文	对局补译汇总 · 简体中文	回放与场景事件			
+2761	a street lamp	一盏路灯	译文	对局补译汇总 · 简体中文	回放与场景事件			
+2762	an antenna	一根天线	译文	对局补译汇总 · 简体中文	回放与场景事件			
+2763	a water tower	一座水塔	译文	对局补译汇总 · 简体中文	回放与场景事件			
+2764	a radio hut	一座无线电小屋	译文	对局补译汇总 · 简体中文	回放与场景事件			
+2765	a chimney	一根烟囱	译文	对局补译汇总 · 简体中文	回放与场景事件			
+2766	a building	一栋建筑	译文	对局补译汇总 · 简体中文	回放与场景事件			
+2767	broken off	已中断	译文	对局补译汇总 · 简体中文	动作中断提示			
+2768	the inventory closed	物品栏已关闭	译文	对局补译汇总 · 简体中文	动作中断提示			
+2769	you were hit	你被击中了	译文	对局补译汇总 · 简体中文	动作中断提示			
+2770	you drew or switched	你拔枪或切换了装备	译文	对局补译汇总 · 简体中文	动作中断提示			
+2771	you moved	你移动了	译文	对局补译汇总 · 简体中文	动作中断提示			
+2772	a gun left your bag	一把枪离开了你的背包	译文	对局补译汇总 · 简体中文	动作中断提示			
+2773	the round ended	回合已结束	译文	对局补译汇总 · 简体中文	动作中断提示			
+2774	Stop {}s	停止 {} 秒	动态译文	对局补译汇总 · 简体中文	片段录制			变量依次为数字。
+2775	CLIP {}	片段 {}	动态译文	对局补译汇总 · 简体中文	片段录制			变量依次为文本。
+2776	SAVING {}...	正在保存 {}...	动态译文	对局补译汇总 · 简体中文	片段录制			变量依次为文本。
+2777	CLIP SAVED  {}	片段已保存  {}	动态译文	对局补译汇总 · 简体中文	片段录制			变量依次为文本。
+2778	Desktop  ·  {} MB	桌面  ·  {} MB	动态译文	对局补译汇总 · 简体中文	片段录制			变量依次为数字。
+2779	Early access with the Supporter Pack	支持者礼包抢先体验	译文	对局补译汇总 · 简体中文	片段录制			
+2780	lobby chat	大厅聊天	译文	对局补译汇总 · 简体中文	大厅聊天与建房			
+2781	Enter sends	按 Enter 发送	译文	对局补译汇总 · 简体中文	大厅聊天与建房			
+2782	hosting · {} players	建房中 · {} 名玩家	动态译文	对局补译汇总 · 简体中文	大厅聊天与建房			变量依次为数字。
+2783	Puff up	炸毛	译文	对局补译汇总 · 简体中文	动作轮盘			
+2784	Dance	跳舞	译文	对局补译汇总 · 简体中文	动作轮盘			
+2785	Flap	拍翅	译文	对局补译汇总 · 简体中文	动作轮盘			
+2786	out of ammo	弹药耗尽	译文	对局补译汇总 · 简体中文	物品与弹药			
+2787	not enough crumbs: {}/{}	面包屑不足：{}/{}	动态译文	对局补译汇总 · 简体中文	物品与弹药			变量依次为数字、数字。
+2788	{}  peck up {}	{}  啄食拾取 {}	动态译文	对局补译汇总 · 简体中文	物品与弹药			变量依次为界面词条或文本、界面词条或文本。
+2789	{} ms · host {}	{} ms · 房主 {}	动态译文	对局补译汇总 · 简体中文	网络与房间状态			变量依次为数字、文本。
+2790	Host: you	房主：你	译文	对局补译汇总 · 简体中文	网络与房间状态			
+2791	ping {} ms	延迟 {} ms	动态译文	对局补译汇总 · 简体中文	网络与房间状态			变量依次为数字。
+2792	ping {} ms, {}% lost	延迟 {} ms，丢包 {}%	动态译文	对局补译汇总 · 简体中文	网络与房间状态			变量依次为数字、数字。
+2793	not in a lobby	未在大厅中	译文	对局补译汇总 · 简体中文	网络与房间状态			
+2794	joining...	正在加入...	译文	对局补译汇总 · 简体中文	网络与房间状态			
+2795	creating...	正在创建...	译文	对局补译汇总 · 简体中文	网络与房间状态			
+2796	{} · {} caught	{} · {} 着火了	动态译文	对局补译汇总 · 简体中文	场景事件			变量依次为文本、文本。
+2797	Back to the game	返回游戏	译文	对局补译汇总 · 简体中文	暂停与回放			
+2798	Back to replay	返回回放	译文	对局补译汇总 · 简体中文	暂停与回放			
+2799	Free cam	自由视角	译文	对局补译汇总 · 简体中文	暂停与回放			
+2800	Save Clip	保存片段	译文	对局补译汇总 · 简体中文	暂停与回放			
+2801	Hide HUD	隐藏界面	译文	对局补译汇总 · 简体中文	暂停与回放			
+2802	Gameplay POV	实机视角	译文	对局补译汇总 · 简体中文	暂停与回放			
+2803	Follow	跟随	译文	对局补译汇总 · 简体中文	暂停与回放			
+2804	Find match	寻找对局	译文	对局补译汇总 · 简体中文	房间与联机			
+2805	online	在线	译文	对局补译汇总 · 简体中文	房间与联机			
+2806	the room creator?	房间创建者？	译文	对局补译汇总 · 简体中文	房间与联机			
+2807	This PC's code: {}	本机代码：{}	动态译文	对局补译汇总 · 简体中文	房间与联机			变量依次为文本。
+2808	by {}	由 {}	动态译文	对局补译汇总 · 简体中文	房间与联机			变量依次为文本。
+2809	your mine	你的地雷	译文	对局补译汇总 · 简体中文	地雷状态			
+2810	your mine, arming	你的地雷，正在启动	译文	对局补译汇总 · 简体中文	地雷状态			
+2811	a menu or the inventory opened	菜单或物品栏已打开	译文	对局补译汇总 · 简体中文	动作中断提示			
+2812	a menu opened	菜单已打开	译文	对局补译汇总 · 简体中文	动作中断提示			
+2813	a key let go	按键已松开	译文	对局补译汇总 · 简体中文	动作中断提示			
+2814	no number was pressed in time	未在规定时间内按下数字键	译文	对局补译汇总 · 简体中文	动作中断提示			
+2815	your party leader starts the search	队长已开始匹配	译文	对局补译汇总 · 简体中文	组队与联机			
+2816	Steam is not running	Steam 未运行	译文	对局补译汇总 · 简体中文	组队与联机			
+2817	that party is full or gone	该小队已满或已解散	译文	对局补译汇总 · 简体中文	组队与联机			
+2818	that lobby is full or closed	该房间已满或已关闭	译文	对局补译汇总 · 简体中文	组队与联机			
+2819	Steam could not open a lobby	Steam 无法创建房间	译文	对局补译汇总 · 简体中文	组队与联机			
+2820	could not make a party on Steam	无法在 Steam 上创建小队	译文	对局补译汇总 · 简体中文	组队与联机			
+2821	{} was removed from the party	{} 已被移出小队	动态译文	对局补译汇总 · 简体中文	组队与联机			变量依次为文本。
+2822	MG	机枪	译文	对局补译汇总 · 简体中文	装备与装扮			
+2823	Translucent revolver	半透明左轮手枪	译文	对局补译汇总 · 简体中文	装备与装扮			
+2824	Twirl	转枪	译文	对局补译汇总 · 简体中文	装备与装扮			
+2825	Unseen: how everyone sees you while you hide. A plain pigeon, whatever you wear.	隐匿状态：你伪装时在其他人眼中的样子。无论穿什么，看起来都只是一只普通鸽子。	译文	对局补译汇总 · 简体中文	装备与装扮			
+2826	Still unseen. Watch: this is the second before you draw.	仍处于隐匿状态。注意看：这是你拔枪前一秒的样子。	译文	对局补译汇总 · 简体中文	装备与装扮			
+2827	Seen: you drew. From now on everyone sees what you wear.	已显露：你拔枪了。从现在起，所有人都能看到你的装扮。	译文	对局补译汇总 · 简体中文	装备与装扮			
+2828	Edit	编辑	译文	对局补译汇总 · 简体中文	装备与装扮			
+2829	Press {} to chat	按 {} 聊天	动态译文	对局补译 · 聊天提示	对局左下角聊天提示			{} 取当前聊天键，默认是 Enter。
+2830	civilian	平民鸽	译文	对局补译 · 击倒提示	右侧击倒记录			
+2831	{} civilians	{} 只平民鸽	动态译文	对局补译 · 击倒提示	右侧击倒记录			变量依次为数字。
+2832	an angry pigeon	一只愤怒的鸽子	译文	对局补译 · 击倒提示	右侧击倒记录			
+2833	{} angry pigeons	{} 只愤怒的鸽子	动态译文	对局补译 · 击倒提示	右侧击倒记录			变量依次为数字。
+2834	a really angry pigeon	一只暴怒的鸽子	译文	对局补译 · 击倒提示	右侧击倒记录			
+2835	{} really angry pigeons	{} 只暴怒的鸽子	动态译文	对局补译 · 击倒提示	右侧击倒记录			变量依次为数字。
+2836	a hole	一个破洞	译文	对局补译 · 击倒提示	右侧击倒记录			
+D001	Pause	暂停	程序复用	1281	暂停菜单			从既有译文中提取。
+D002	Exit	退出	程序复用	2325	退出操作			复用对应词条。
+D003	MINE	地雷	程序复用	2690	地雷道具			复用对应词条。
+D004	Ready	已准备	程序复用	1422	准备状态			复用对应词条。
+D005	DRAW	平局	程序复用	2389	比赛结算			复用对应词条。
+D006	BOT	机器人	程序复用	1013	机器人标识			复用对应词条。
+D007	Bot	机器人	程序复用	1013	机器人标识			复用对应词条。
+D008	MAP · Classic	地图 · 经典模式	程序组合	2249、0712	地图与玩法			由关联词条拼接。
+D009	MAP  ·  Classic	地图 · 经典模式	程序组合	2249、0712	地图与玩法			由关联词条拼接。
+D010	MAP   ·   Classic	地图 · 经典模式	程序组合	2249、0712	地图与玩法			由关联词条拼接。
+D011	Quick Match · Classic	快速对局 · 经典模式	程序组合	2411、0712	快速对局与玩法			由关联词条拼接。
+D012	QUICK MATCH · RANDOM ROOF · CLASSIC · PLAYER-HOSTED	快速对局 · 随机屋顶 · 经典模式 · 玩家自建	程序组合	2412、0732、0712	快速对局标题			由关联词条拼接。
+D013	Random roof · Classic	随机屋顶 · 经典模式	程序组合	0732、0712	地图与玩法			由关联词条拼接。
+D014	invite only · Random roof · Classic	仅限邀请 · 随机屋顶 · 经典模式	程序组合	1992、0732、0712	房间权限、地图与玩法			由关联词条拼接。
+D015	Friends only · Random roof · Classic	仅限好友 · 随机屋顶 · 经典模式	程序组合	2372、0732、0712	房间权限、地图与玩法			由关联词条拼接。
+D016	anyone can join · Random roof · Classic	所有人均可加入 · 随机屋顶 · 经典模式	程序组合	2612、0732、0712	房间权限、地图与玩法			由关联词条拼接。
+D017	Public · Random roof · Classic	公开 · 随机屋顶 · 经典模式	程序组合	1680、0732、0712	房间权限、地图与玩法			由关联词条拼接。
+D018	QUICK MATCH · THE ROOF · CLASSIC · PLAYER-HOSTED	快速对局 · 屋顶之上 · 经典模式 · 玩家自建	程序组合	2412、2376、0712	快速对局标题			由关联词条拼接。
+D019	The Roof · Classic	屋顶之上 · 经典模式	程序组合	2376、0712	地图与玩法			由关联词条拼接。
+D020	invite only · The Roof · Classic	仅限邀请 · 屋顶之上 · 经典模式	程序组合	1992、2376、0712	房间权限、地图与玩法			由关联词条拼接。
+D021	Friends only · The Roof · Classic	仅限好友 · 屋顶之上 · 经典模式	程序组合	2372、2376、0712	房间权限、地图与玩法			由关联词条拼接。
+D022	anyone can join · The Roof · Classic	所有人均可加入 · 屋顶之上 · 经典模式	程序组合	2612、2376、0712	房间权限、地图与玩法			由关联词条拼接。
+D023	Public · The Roof · Classic	公开 · 屋顶之上 · 经典模式	程序组合	1680、2376、0712	房间权限、地图与玩法			由关联词条拼接。
+D024	QUICK MATCH · THE SPLIT · CLASSIC · PLAYER-HOSTED	快速对局 · 裂谷双顶 · 经典模式 · 玩家自建	程序组合	2412、2377、0712	快速对局标题			由关联词条拼接。
+D025	The Split · Classic	裂谷双顶 · 经典模式	程序组合	2377、0712	地图与玩法			由关联词条拼接。
+D026	invite only · The Split · Classic	仅限邀请 · 裂谷双顶 · 经典模式	程序组合	1992、2377、0712	房间权限、地图与玩法			由关联词条拼接。
+D027	Friends only · The Split · Classic	仅限好友 · 裂谷双顶 · 经典模式	程序组合	2372、2377、0712	房间权限、地图与玩法			由关联词条拼接。
+D028	anyone can join · The Split · Classic	所有人均可加入 · 裂谷双顶 · 经典模式	程序组合	2612、2377、0712	房间权限、地图与玩法			由关联词条拼接。
+D029	Public · The Split · Classic	公开 · 裂谷双顶 · 经典模式	程序组合	1680、2377、0712	房间权限、地图与玩法			由关联词条拼接。
+D030	QUICK MATCH · THE PIGEON LADY · CLASSIC · PLAYER-HOSTED	快速对局 · 喂鸽老太 · 经典模式 · 玩家自建	程序组合	2412、2378、0712	快速对局标题			由关联词条拼接。
+D031	The Pigeon Lady · Classic	喂鸽老太 · 经典模式	程序组合	2378、0712	地图与玩法			由关联词条拼接。
+D032	invite only · The Pigeon Lady · Classic	仅限邀请 · 喂鸽老太 · 经典模式	程序组合	1992、2378、0712	房间权限、地图与玩法			由关联词条拼接。
+D033	Friends only · The Pigeon Lady · Classic	仅限好友 · 喂鸽老太 · 经典模式	程序组合	2372、2378、0712	房间权限、地图与玩法			由关联词条拼接。
+D034	anyone can join · The Pigeon Lady · Classic	所有人均可加入 · 喂鸽老太 · 经典模式	程序组合	2612、2378、0712	房间权限、地图与玩法			由关联词条拼接。
+D035	Public · The Pigeon Lady · Classic	公开 · 喂鸽老太 · 经典模式	程序组合	1680、2378、0712	房间权限、地图与玩法			由关联词条拼接。
+D036	QUICK MATCH · BAZOOKAS N SNIPERS · CLASSIC · PLAYER-HOSTED	快速对局 · 火箭筒与狙击枪 · 经典模式 · 玩家自建	程序组合	2412、2379、0712	快速对局标题			由关联词条拼接。
+D037	Bazookas n Snipers · Classic	火箭筒与狙击枪 · 经典模式	程序组合	2379、0712	地图与玩法			由关联词条拼接。
+D038	invite only · Bazookas n Snipers · Classic	仅限邀请 · 火箭筒与狙击枪 · 经典模式	程序组合	1992、2379、0712	房间权限、地图与玩法			由关联词条拼接。
+D039	Friends only · Bazookas n Snipers · Classic	仅限好友 · 火箭筒与狙击枪 · 经典模式	程序组合	2372、2379、0712	房间权限、地图与玩法			由关联词条拼接。
+D040	anyone can join · Bazookas n Snipers · Classic	所有人均可加入 · 火箭筒与狙击枪 · 经典模式	程序组合	2612、2379、0712	房间权限、地图与玩法			由关联词条拼接。
+D041	Public · Bazookas n Snipers · Classic	公开 · 火箭筒与狙击枪 · 经典模式	程序组合	1680、2379、0712	房间权限、地图与玩法			由关联词条拼接。
+D042	QUICK MATCH · EIGHTFOLD · CLASSIC · PLAYER-HOSTED	快速对局 · 八方汇聚 · 经典模式 · 玩家自建	程序组合	2412、2380、0712	快速对局标题			由关联词条拼接。
+D043	Eightfold · Classic	八方汇聚 · 经典模式	程序组合	2380、0712	地图与玩法			由关联词条拼接。
+D044	invite only · Eightfold · Classic	仅限邀请 · 八方汇聚 · 经典模式	程序组合	1992、2380、0712	房间权限、地图与玩法			由关联词条拼接。
+D045	Friends only · Eightfold · Classic	仅限好友 · 八方汇聚 · 经典模式	程序组合	2372、2380、0712	房间权限、地图与玩法			由关联词条拼接。
+D046	anyone can join · Eightfold · Classic	所有人均可加入 · 八方汇聚 · 经典模式	程序组合	2612、2380、0712	房间权限、地图与玩法			由关联词条拼接。
+D047	Public · Eightfold · Classic	公开 · 八方汇聚 · 经典模式	程序组合	1680、2380、0712	房间权限、地图与玩法			由关联词条拼接。
+D048	QUICK MATCH · RANDOM · CLASSIC · PLAYER-HOSTED	快速对局 · 随机 · 经典模式 · 玩家自建	程序组合	2412、2381、0712	快速对局标题			由关联词条拼接。
+D049	Random · Classic	随机 · 经典模式	程序组合	2381、0712	地图与玩法			由关联词条拼接。
+D050	invite only · Random · Classic	仅限邀请 · 随机 · 经典模式	程序组合	1992、2381、0712	房间权限、地图与玩法			由关联词条拼接。
+D051	Friends only · Random · Classic	仅限好友 · 随机 · 经典模式	程序组合	2372、2381、0712	房间权限、地图与玩法			由关联词条拼接。
+D052	anyone can join · Random · Classic	所有人均可加入 · 随机 · 经典模式	程序组合	2612、2381、0712	房间权限、地图与玩法			由关联词条拼接。
+D053	Public · Random · Classic	公开 · 随机 · 经典模式	程序组合	1680、2381、0712	房间权限、地图与玩法			由关联词条拼接。
+D054	QUICK MATCH · RANDOM ROOF (MEDIUM) · CLASSIC · PLAYER-HOSTED	快速对局 · 随机屋顶（中型） · 经典模式 · 玩家自建	程序组合	2412、2410、0712	快速对局标题			由关联词条拼接。
+D055	Random roof (medium) · Classic	随机屋顶（中型） · 经典模式	程序组合	2410、0712	地图与玩法			由关联词条拼接。
+D056	invite only · Random roof (medium) · Classic	仅限邀请 · 随机屋顶（中型） · 经典模式	程序组合	1992、2410、0712	房间权限、地图与玩法			由关联词条拼接。
+D057	Friends only · Random roof (medium) · Classic	仅限好友 · 随机屋顶（中型） · 经典模式	程序组合	2372、2410、0712	房间权限、地图与玩法			由关联词条拼接。
+D058	anyone can join · Random roof (medium) · Classic	所有人均可加入 · 随机屋顶（中型） · 经典模式	程序组合	2612、2410、0712	房间权限、地图与玩法			由关联词条拼接。
+D059	Public · Random roof (medium) · Classic	公开 · 随机屋顶（中型） · 经典模式	程序组合	1680、2410、0712	房间权限、地图与玩法			由关联词条拼接。
+D060	QUICK MATCH · DEFAULT MAP · CLASSIC · PLAYER-HOSTED	快速对局 · 默认地图 · 经典模式 · 玩家自建	程序组合	2412、2547、0712	快速对局标题			由关联词条拼接。
+D061	Default map · Classic	默认地图 · 经典模式	程序组合	2547、0712	地图与玩法			由关联词条拼接。
+D062	invite only · Default map · Classic	仅限邀请 · 默认地图 · 经典模式	程序组合	1992、2547、0712	房间权限、地图与玩法			由关联词条拼接。
+D063	Friends only · Default map · Classic	仅限好友 · 默认地图 · 经典模式	程序组合	2372、2547、0712	房间权限、地图与玩法			由关联词条拼接。
+D064	anyone can join · Default map · Classic	所有人均可加入 · 默认地图 · 经典模式	程序组合	2612、2547、0712	房间权限、地图与玩法			由关联词条拼接。
+D065	Public · Default map · Classic	公开 · 默认地图 · 经典模式	程序组合	1680、2547、0712	房间权限、地图与玩法			由关联词条拼接。
+D066	QUICK MATCH · ALLEY · CLASSIC · PLAYER-HOSTED	快速对局 · 小巷 · 经典模式 · 玩家自建	程序组合	2412、2548、0712	快速对局标题			由关联词条拼接。
+D067	Alley · Classic	小巷 · 经典模式	程序组合	2548、0712	地图与玩法			由关联词条拼接。
+D068	invite only · Alley · Classic	仅限邀请 · 小巷 · 经典模式	程序组合	1992、2548、0712	房间权限、地图与玩法			由关联词条拼接。
+D069	Friends only · Alley · Classic	仅限好友 · 小巷 · 经典模式	程序组合	2372、2548、0712	房间权限、地图与玩法			由关联词条拼接。
+D070	anyone can join · Alley · Classic	所有人均可加入 · 小巷 · 经典模式	程序组合	2612、2548、0712	房间权限、地图与玩法			由关联词条拼接。
+D071	Public · Alley · Classic	公开 · 小巷 · 经典模式	程序组合	1680、2548、0712	房间权限、地图与玩法			由关联词条拼接。
+D072	QUICK MATCH · JUNCTION · CLASSIC · PLAYER-HOSTED	快速对局 · 枢纽 · 经典模式 · 玩家自建	程序组合	2412、2549、0712	快速对局标题			由关联词条拼接。
+D073	Junction · Classic	枢纽 · 经典模式	程序组合	2549、0712	地图与玩法			由关联词条拼接。
+D074	invite only · Junction · Classic	仅限邀请 · 枢纽 · 经典模式	程序组合	1992、2549、0712	房间权限、地图与玩法			由关联词条拼接。
+D075	Friends only · Junction · Classic	仅限好友 · 枢纽 · 经典模式	程序组合	2372、2549、0712	房间权限、地图与玩法			由关联词条拼接。
+D076	anyone can join · Junction · Classic	所有人均可加入 · 枢纽 · 经典模式	程序组合	2612、2549、0712	房间权限、地图与玩法			由关联词条拼接。
+D077	Public · Junction · Classic	公开 · 枢纽 · 经典模式	程序组合	1680、2549、0712	房间权限、地图与玩法			由关联词条拼接。
+D078	QUICK MATCH · TERMINUS · CLASSIC · PLAYER-HOSTED	快速对局 · 终点站 · 经典模式 · 玩家自建	程序组合	2412、2550、0712	快速对局标题			由关联词条拼接。
+D079	Terminus · Classic	终点站 · 经典模式	程序组合	2550、0712	地图与玩法			由关联词条拼接。
+D080	invite only · Terminus · Classic	仅限邀请 · 终点站 · 经典模式	程序组合	1992、2550、0712	房间权限、地图与玩法			由关联词条拼接。
+D081	Friends only · Terminus · Classic	仅限好友 · 终点站 · 经典模式	程序组合	2372、2550、0712	房间权限、地图与玩法			由关联词条拼接。
+D082	anyone can join · Terminus · Classic	所有人均可加入 · 终点站 · 经典模式	程序组合	2612、2550、0712	房间权限、地图与玩法			由关联词条拼接。
+D083	Public · Terminus · Classic	公开 · 终点站 · 经典模式	程序组合	1680、2550、0712	房间权限、地图与玩法			由关联词条拼接。
+D084	QUICK MATCH · PLAZA · CLASSIC · PLAYER-HOSTED	快速对局 · 广场 · 经典模式 · 玩家自建	程序组合	2412、2551、0712	快速对局标题			由关联词条拼接。
+D085	Plaza · Classic	广场 · 经典模式	程序组合	2551、0712	地图与玩法			由关联词条拼接。
+D086	invite only · Plaza · Classic	仅限邀请 · 广场 · 经典模式	程序组合	1992、2551、0712	房间权限、地图与玩法			由关联词条拼接。
+D087	Friends only · Plaza · Classic	仅限好友 · 广场 · 经典模式	程序组合	2372、2551、0712	房间权限、地图与玩法			由关联词条拼接。
+D088	anyone can join · Plaza · Classic	所有人均可加入 · 广场 · 经典模式	程序组合	2612、2551、0712	房间权限、地图与玩法			由关联词条拼接。
+D089	Public · Plaza · Classic	公开 · 广场 · 经典模式	程序组合	1680、2551、0712	房间权限、地图与玩法			由关联词条拼接。
+D090	QUICK MATCH · RANDOM PARK · CLASSIC · PLAYER-HOSTED	快速对局 · 随机公园 · 经典模式 · 玩家自建	程序组合	2412、2552、0712	快速对局标题			由关联词条拼接。
+D091	Random park · Classic	随机公园 · 经典模式	程序组合	2552、0712	地图与玩法			由关联词条拼接。
+D092	invite only · Random park · Classic	仅限邀请 · 随机公园 · 经典模式	程序组合	1992、2552、0712	房间权限、地图与玩法			由关联词条拼接。
+D093	Friends only · Random park · Classic	仅限好友 · 随机公园 · 经典模式	程序组合	2372、2552、0712	房间权限、地图与玩法			由关联词条拼接。
+D094	anyone can join · Random park · Classic	所有人均可加入 · 随机公园 · 经典模式	程序组合	2612、2552、0712	房间权限、地图与玩法			由关联词条拼接。
+D095	Public · Random park · Classic	公开 · 随机公园 · 经典模式	程序组合	1680、2552、0712	房间权限、地图与玩法			由关联词条拼接。
+D096	QUICK MATCH · RANDOM TRAIN STATION · CLASSIC · PLAYER-HOSTED	快速对局 · 随机火车站 · 经典模式 · 玩家自建	程序组合	2412、2553、0712	快速对局标题			由关联词条拼接。
+D097	Random train station · Classic	随机火车站 · 经典模式	程序组合	2553、0712	地图与玩法			由关联词条拼接。
+D098	invite only · Random train station · Classic	仅限邀请 · 随机火车站 · 经典模式	程序组合	1992、2553、0712	房间权限、地图与玩法			由关联词条拼接。
+D099	Friends only · Random train station · Classic	仅限好友 · 随机火车站 · 经典模式	程序组合	2372、2553、0712	房间权限、地图与玩法			由关联词条拼接。
+D100	anyone can join · Random train station · Classic	所有人均可加入 · 随机火车站 · 经典模式	程序组合	2612、2553、0712	房间权限、地图与玩法			由关联词条拼接。
+D101	Public · Random train station · Classic	公开 · 随机火车站 · 经典模式	程序组合	1680、2553、0712	房间权限、地图与玩法			由关联词条拼接。
+D102	MAP · Team Deathmatch	地图 · 团队死斗	程序组合	2249、0713	地图与玩法			由关联词条拼接。
+D103	MAP  ·  Team Deathmatch	地图 · 团队死斗	程序组合	2249、0713	地图与玩法			由关联词条拼接。
+D104	MAP   ·   Team Deathmatch	地图 · 团队死斗	程序组合	2249、0713	地图与玩法			由关联词条拼接。
+D105	Quick Match · Team Deathmatch	快速对局 · 团队死斗	程序组合	2411、0713	快速对局与玩法			由关联词条拼接。
+D106	QUICK MATCH · RANDOM ROOF · TEAM DEATHMATCH · PLAYER-HOSTED	快速对局 · 随机屋顶 · 团队死斗 · 玩家自建	程序组合	2412、0732、0713	快速对局标题			由关联词条拼接。
+D107	Random roof · Team Deathmatch	随机屋顶 · 团队死斗	程序组合	0732、0713	地图与玩法			由关联词条拼接。
+D108	invite only · Random roof · Team Deathmatch	仅限邀请 · 随机屋顶 · 团队死斗	程序组合	1992、0732、0713	房间权限、地图与玩法			由关联词条拼接。
+D109	Friends only · Random roof · Team Deathmatch	仅限好友 · 随机屋顶 · 团队死斗	程序组合	2372、0732、0713	房间权限、地图与玩法			由关联词条拼接。
+D110	anyone can join · Random roof · Team Deathmatch	所有人均可加入 · 随机屋顶 · 团队死斗	程序组合	2612、0732、0713	房间权限、地图与玩法			由关联词条拼接。
+D111	Public · Random roof · Team Deathmatch	公开 · 随机屋顶 · 团队死斗	程序组合	1680、0732、0713	房间权限、地图与玩法			由关联词条拼接。
+D112	QUICK MATCH · THE ROOF · TEAM DEATHMATCH · PLAYER-HOSTED	快速对局 · 屋顶之上 · 团队死斗 · 玩家自建	程序组合	2412、2376、0713	快速对局标题			由关联词条拼接。
+D113	The Roof · Team Deathmatch	屋顶之上 · 团队死斗	程序组合	2376、0713	地图与玩法			由关联词条拼接。
+D114	invite only · The Roof · Team Deathmatch	仅限邀请 · 屋顶之上 · 团队死斗	程序组合	1992、2376、0713	房间权限、地图与玩法			由关联词条拼接。
+D115	Friends only · The Roof · Team Deathmatch	仅限好友 · 屋顶之上 · 团队死斗	程序组合	2372、2376、0713	房间权限、地图与玩法			由关联词条拼接。
+D116	anyone can join · The Roof · Team Deathmatch	所有人均可加入 · 屋顶之上 · 团队死斗	程序组合	2612、2376、0713	房间权限、地图与玩法			由关联词条拼接。
+D117	Public · The Roof · Team Deathmatch	公开 · 屋顶之上 · 团队死斗	程序组合	1680、2376、0713	房间权限、地图与玩法			由关联词条拼接。
+D118	QUICK MATCH · THE SPLIT · TEAM DEATHMATCH · PLAYER-HOSTED	快速对局 · 裂谷双顶 · 团队死斗 · 玩家自建	程序组合	2412、2377、0713	快速对局标题			由关联词条拼接。
+D119	The Split · Team Deathmatch	裂谷双顶 · 团队死斗	程序组合	2377、0713	地图与玩法			由关联词条拼接。
+D120	invite only · The Split · Team Deathmatch	仅限邀请 · 裂谷双顶 · 团队死斗	程序组合	1992、2377、0713	房间权限、地图与玩法			由关联词条拼接。
+D121	Friends only · The Split · Team Deathmatch	仅限好友 · 裂谷双顶 · 团队死斗	程序组合	2372、2377、0713	房间权限、地图与玩法			由关联词条拼接。
+D122	anyone can join · The Split · Team Deathmatch	所有人均可加入 · 裂谷双顶 · 团队死斗	程序组合	2612、2377、0713	房间权限、地图与玩法			由关联词条拼接。
+D123	Public · The Split · Team Deathmatch	公开 · 裂谷双顶 · 团队死斗	程序组合	1680、2377、0713	房间权限、地图与玩法			由关联词条拼接。
+D124	QUICK MATCH · THE PIGEON LADY · TEAM DEATHMATCH · PLAYER-HOSTED	快速对局 · 喂鸽老太 · 团队死斗 · 玩家自建	程序组合	2412、2378、0713	快速对局标题			由关联词条拼接。
+D125	The Pigeon Lady · Team Deathmatch	喂鸽老太 · 团队死斗	程序组合	2378、0713	地图与玩法			由关联词条拼接。
+D126	invite only · The Pigeon Lady · Team Deathmatch	仅限邀请 · 喂鸽老太 · 团队死斗	程序组合	1992、2378、0713	房间权限、地图与玩法			由关联词条拼接。
+D127	Friends only · The Pigeon Lady · Team Deathmatch	仅限好友 · 喂鸽老太 · 团队死斗	程序组合	2372、2378、0713	房间权限、地图与玩法			由关联词条拼接。
+D128	anyone can join · The Pigeon Lady · Team Deathmatch	所有人均可加入 · 喂鸽老太 · 团队死斗	程序组合	2612、2378、0713	房间权限、地图与玩法			由关联词条拼接。
+D129	Public · The Pigeon Lady · Team Deathmatch	公开 · 喂鸽老太 · 团队死斗	程序组合	1680、2378、0713	房间权限、地图与玩法			由关联词条拼接。
+D130	QUICK MATCH · BAZOOKAS N SNIPERS · TEAM DEATHMATCH · PLAYER-HOSTED	快速对局 · 火箭筒与狙击枪 · 团队死斗 · 玩家自建	程序组合	2412、2379、0713	快速对局标题			由关联词条拼接。
+D131	Bazookas n Snipers · Team Deathmatch	火箭筒与狙击枪 · 团队死斗	程序组合	2379、0713	地图与玩法			由关联词条拼接。
+D132	invite only · Bazookas n Snipers · Team Deathmatch	仅限邀请 · 火箭筒与狙击枪 · 团队死斗	程序组合	1992、2379、0713	房间权限、地图与玩法			由关联词条拼接。
+D133	Friends only · Bazookas n Snipers · Team Deathmatch	仅限好友 · 火箭筒与狙击枪 · 团队死斗	程序组合	2372、2379、0713	房间权限、地图与玩法			由关联词条拼接。
+D134	anyone can join · Bazookas n Snipers · Team Deathmatch	所有人均可加入 · 火箭筒与狙击枪 · 团队死斗	程序组合	2612、2379、0713	房间权限、地图与玩法			由关联词条拼接。
+D135	Public · Bazookas n Snipers · Team Deathmatch	公开 · 火箭筒与狙击枪 · 团队死斗	程序组合	1680、2379、0713	房间权限、地图与玩法			由关联词条拼接。
+D136	QUICK MATCH · EIGHTFOLD · TEAM DEATHMATCH · PLAYER-HOSTED	快速对局 · 八方汇聚 · 团队死斗 · 玩家自建	程序组合	2412、2380、0713	快速对局标题			由关联词条拼接。
+D137	Eightfold · Team Deathmatch	八方汇聚 · 团队死斗	程序组合	2380、0713	地图与玩法			由关联词条拼接。
+D138	invite only · Eightfold · Team Deathmatch	仅限邀请 · 八方汇聚 · 团队死斗	程序组合	1992、2380、0713	房间权限、地图与玩法			由关联词条拼接。
+D139	Friends only · Eightfold · Team Deathmatch	仅限好友 · 八方汇聚 · 团队死斗	程序组合	2372、2380、0713	房间权限、地图与玩法			由关联词条拼接。
+D140	anyone can join · Eightfold · Team Deathmatch	所有人均可加入 · 八方汇聚 · 团队死斗	程序组合	2612、2380、0713	房间权限、地图与玩法			由关联词条拼接。
+D141	Public · Eightfold · Team Deathmatch	公开 · 八方汇聚 · 团队死斗	程序组合	1680、2380、0713	房间权限、地图与玩法			由关联词条拼接。
+D142	QUICK MATCH · RANDOM · TEAM DEATHMATCH · PLAYER-HOSTED	快速对局 · 随机 · 团队死斗 · 玩家自建	程序组合	2412、2381、0713	快速对局标题			由关联词条拼接。
+D143	Random · Team Deathmatch	随机 · 团队死斗	程序组合	2381、0713	地图与玩法			由关联词条拼接。
+D144	invite only · Random · Team Deathmatch	仅限邀请 · 随机 · 团队死斗	程序组合	1992、2381、0713	房间权限、地图与玩法			由关联词条拼接。
+D145	Friends only · Random · Team Deathmatch	仅限好友 · 随机 · 团队死斗	程序组合	2372、2381、0713	房间权限、地图与玩法			由关联词条拼接。
+D146	anyone can join · Random · Team Deathmatch	所有人均可加入 · 随机 · 团队死斗	程序组合	2612、2381、0713	房间权限、地图与玩法			由关联词条拼接。
+D147	Public · Random · Team Deathmatch	公开 · 随机 · 团队死斗	程序组合	1680、2381、0713	房间权限、地图与玩法			由关联词条拼接。
+D148	QUICK MATCH · RANDOM ROOF (MEDIUM) · TEAM DEATHMATCH · PLAYER-HOSTED	快速对局 · 随机屋顶（中型） · 团队死斗 · 玩家自建	程序组合	2412、2410、0713	快速对局标题			由关联词条拼接。
+D149	Random roof (medium) · Team Deathmatch	随机屋顶（中型） · 团队死斗	程序组合	2410、0713	地图与玩法			由关联词条拼接。
+D150	invite only · Random roof (medium) · Team Deathmatch	仅限邀请 · 随机屋顶（中型） · 团队死斗	程序组合	1992、2410、0713	房间权限、地图与玩法			由关联词条拼接。
+D151	Friends only · Random roof (medium) · Team Deathmatch	仅限好友 · 随机屋顶（中型） · 团队死斗	程序组合	2372、2410、0713	房间权限、地图与玩法			由关联词条拼接。
+D152	anyone can join · Random roof (medium) · Team Deathmatch	所有人均可加入 · 随机屋顶（中型） · 团队死斗	程序组合	2612、2410、0713	房间权限、地图与玩法			由关联词条拼接。
+D153	Public · Random roof (medium) · Team Deathmatch	公开 · 随机屋顶（中型） · 团队死斗	程序组合	1680、2410、0713	房间权限、地图与玩法			由关联词条拼接。
+D154	QUICK MATCH · DEFAULT MAP · TEAM DEATHMATCH · PLAYER-HOSTED	快速对局 · 默认地图 · 团队死斗 · 玩家自建	程序组合	2412、2547、0713	快速对局标题			由关联词条拼接。
+D155	Default map · Team Deathmatch	默认地图 · 团队死斗	程序组合	2547、0713	地图与玩法			由关联词条拼接。
+D156	invite only · Default map · Team Deathmatch	仅限邀请 · 默认地图 · 团队死斗	程序组合	1992、2547、0713	房间权限、地图与玩法			由关联词条拼接。
+D157	Friends only · Default map · Team Deathmatch	仅限好友 · 默认地图 · 团队死斗	程序组合	2372、2547、0713	房间权限、地图与玩法			由关联词条拼接。
+D158	anyone can join · Default map · Team Deathmatch	所有人均可加入 · 默认地图 · 团队死斗	程序组合	2612、2547、0713	房间权限、地图与玩法			由关联词条拼接。
+D159	Public · Default map · Team Deathmatch	公开 · 默认地图 · 团队死斗	程序组合	1680、2547、0713	房间权限、地图与玩法			由关联词条拼接。
+D160	QUICK MATCH · ALLEY · TEAM DEATHMATCH · PLAYER-HOSTED	快速对局 · 小巷 · 团队死斗 · 玩家自建	程序组合	2412、2548、0713	快速对局标题			由关联词条拼接。
+D161	Alley · Team Deathmatch	小巷 · 团队死斗	程序组合	2548、0713	地图与玩法			由关联词条拼接。
+D162	invite only · Alley · Team Deathmatch	仅限邀请 · 小巷 · 团队死斗	程序组合	1992、2548、0713	房间权限、地图与玩法			由关联词条拼接。
+D163	Friends only · Alley · Team Deathmatch	仅限好友 · 小巷 · 团队死斗	程序组合	2372、2548、0713	房间权限、地图与玩法			由关联词条拼接。
+D164	anyone can join · Alley · Team Deathmatch	所有人均可加入 · 小巷 · 团队死斗	程序组合	2612、2548、0713	房间权限、地图与玩法			由关联词条拼接。
+D165	Public · Alley · Team Deathmatch	公开 · 小巷 · 团队死斗	程序组合	1680、2548、0713	房间权限、地图与玩法			由关联词条拼接。
+D166	QUICK MATCH · JUNCTION · TEAM DEATHMATCH · PLAYER-HOSTED	快速对局 · 枢纽 · 团队死斗 · 玩家自建	程序组合	2412、2549、0713	快速对局标题			由关联词条拼接。
+D167	Junction · Team Deathmatch	枢纽 · 团队死斗	程序组合	2549、0713	地图与玩法			由关联词条拼接。
+D168	invite only · Junction · Team Deathmatch	仅限邀请 · 枢纽 · 团队死斗	程序组合	1992、2549、0713	房间权限、地图与玩法			由关联词条拼接。
+D169	Friends only · Junction · Team Deathmatch	仅限好友 · 枢纽 · 团队死斗	程序组合	2372、2549、0713	房间权限、地图与玩法			由关联词条拼接。
+D170	anyone can join · Junction · Team Deathmatch	所有人均可加入 · 枢纽 · 团队死斗	程序组合	2612、2549、0713	房间权限、地图与玩法			由关联词条拼接。
+D171	Public · Junction · Team Deathmatch	公开 · 枢纽 · 团队死斗	程序组合	1680、2549、0713	房间权限、地图与玩法			由关联词条拼接。
+D172	QUICK MATCH · TERMINUS · TEAM DEATHMATCH · PLAYER-HOSTED	快速对局 · 终点站 · 团队死斗 · 玩家自建	程序组合	2412、2550、0713	快速对局标题			由关联词条拼接。
+D173	Terminus · Team Deathmatch	终点站 · 团队死斗	程序组合	2550、0713	地图与玩法			由关联词条拼接。
+D174	invite only · Terminus · Team Deathmatch	仅限邀请 · 终点站 · 团队死斗	程序组合	1992、2550、0713	房间权限、地图与玩法			由关联词条拼接。
+D175	Friends only · Terminus · Team Deathmatch	仅限好友 · 终点站 · 团队死斗	程序组合	2372、2550、0713	房间权限、地图与玩法			由关联词条拼接。
+D176	anyone can join · Terminus · Team Deathmatch	所有人均可加入 · 终点站 · 团队死斗	程序组合	2612、2550、0713	房间权限、地图与玩法			由关联词条拼接。
+D177	Public · Terminus · Team Deathmatch	公开 · 终点站 · 团队死斗	程序组合	1680、2550、0713	房间权限、地图与玩法			由关联词条拼接。
+D178	QUICK MATCH · PLAZA · TEAM DEATHMATCH · PLAYER-HOSTED	快速对局 · 广场 · 团队死斗 · 玩家自建	程序组合	2412、2551、0713	快速对局标题			由关联词条拼接。
+D179	Plaza · Team Deathmatch	广场 · 团队死斗	程序组合	2551、0713	地图与玩法			由关联词条拼接。
+D180	invite only · Plaza · Team Deathmatch	仅限邀请 · 广场 · 团队死斗	程序组合	1992、2551、0713	房间权限、地图与玩法			由关联词条拼接。
+D181	Friends only · Plaza · Team Deathmatch	仅限好友 · 广场 · 团队死斗	程序组合	2372、2551、0713	房间权限、地图与玩法			由关联词条拼接。
+D182	anyone can join · Plaza · Team Deathmatch	所有人均可加入 · 广场 · 团队死斗	程序组合	2612、2551、0713	房间权限、地图与玩法			由关联词条拼接。
+D183	Public · Plaza · Team Deathmatch	公开 · 广场 · 团队死斗	程序组合	1680、2551、0713	房间权限、地图与玩法			由关联词条拼接。
+D184	QUICK MATCH · RANDOM PARK · TEAM DEATHMATCH · PLAYER-HOSTED	快速对局 · 随机公园 · 团队死斗 · 玩家自建	程序组合	2412、2552、0713	快速对局标题			由关联词条拼接。
+D185	Random park · Team Deathmatch	随机公园 · 团队死斗	程序组合	2552、0713	地图与玩法			由关联词条拼接。
+D186	invite only · Random park · Team Deathmatch	仅限邀请 · 随机公园 · 团队死斗	程序组合	1992、2552、0713	房间权限、地图与玩法			由关联词条拼接。
+D187	Friends only · Random park · Team Deathmatch	仅限好友 · 随机公园 · 团队死斗	程序组合	2372、2552、0713	房间权限、地图与玩法			由关联词条拼接。
+D188	anyone can join · Random park · Team Deathmatch	所有人均可加入 · 随机公园 · 团队死斗	程序组合	2612、2552、0713	房间权限、地图与玩法			由关联词条拼接。
+D189	Public · Random park · Team Deathmatch	公开 · 随机公园 · 团队死斗	程序组合	1680、2552、0713	房间权限、地图与玩法			由关联词条拼接。
+D190	QUICK MATCH · RANDOM TRAIN STATION · TEAM DEATHMATCH · PLAYER-HOSTED	快速对局 · 随机火车站 · 团队死斗 · 玩家自建	程序组合	2412、2553、0713	快速对局标题			由关联词条拼接。
+D191	Random train station · Team Deathmatch	随机火车站 · 团队死斗	程序组合	2553、0713	地图与玩法			由关联词条拼接。
+D192	invite only · Random train station · Team Deathmatch	仅限邀请 · 随机火车站 · 团队死斗	程序组合	1992、2553、0713	房间权限、地图与玩法			由关联词条拼接。
+D193	Friends only · Random train station · Team Deathmatch	仅限好友 · 随机火车站 · 团队死斗	程序组合	2372、2553、0713	房间权限、地图与玩法			由关联词条拼接。
+D194	anyone can join · Random train station · Team Deathmatch	所有人均可加入 · 随机火车站 · 团队死斗	程序组合	2612、2553、0713	房间权限、地图与玩法			由关联词条拼接。
+D195	Public · Random train station · Team Deathmatch	公开 · 随机火车站 · 团队死斗	程序组合	1680、2553、0713	房间权限、地图与玩法			由关联词条拼接。
+D196	MAP · Deathmatch	地图 · 死斗模式	程序组合	2249、0714	地图与玩法			由关联词条拼接。
+D197	MAP  ·  Deathmatch	地图 · 死斗模式	程序组合	2249、0714	地图与玩法			由关联词条拼接。
+D198	MAP   ·   Deathmatch	地图 · 死斗模式	程序组合	2249、0714	地图与玩法			由关联词条拼接。
+D199	Quick Match · Deathmatch	快速对局 · 死斗模式	程序组合	2411、0714	快速对局与玩法			由关联词条拼接。
+D200	QUICK MATCH · RANDOM ROOF · DEATHMATCH · PLAYER-HOSTED	快速对局 · 随机屋顶 · 死斗模式 · 玩家自建	程序组合	2412、0732、0714	快速对局标题			由关联词条拼接。
+D201	Random roof · Deathmatch	随机屋顶 · 死斗模式	程序组合	0732、0714	地图与玩法			由关联词条拼接。
+D202	invite only · Random roof · Deathmatch	仅限邀请 · 随机屋顶 · 死斗模式	程序组合	1992、0732、0714	房间权限、地图与玩法			由关联词条拼接。
+D203	Friends only · Random roof · Deathmatch	仅限好友 · 随机屋顶 · 死斗模式	程序组合	2372、0732、0714	房间权限、地图与玩法			由关联词条拼接。
+D204	anyone can join · Random roof · Deathmatch	所有人均可加入 · 随机屋顶 · 死斗模式	程序组合	2612、0732、0714	房间权限、地图与玩法			由关联词条拼接。
+D205	Public · Random roof · Deathmatch	公开 · 随机屋顶 · 死斗模式	程序组合	1680、0732、0714	房间权限、地图与玩法			由关联词条拼接。
+D206	QUICK MATCH · THE ROOF · DEATHMATCH · PLAYER-HOSTED	快速对局 · 屋顶之上 · 死斗模式 · 玩家自建	程序组合	2412、2376、0714	快速对局标题			由关联词条拼接。
+D207	The Roof · Deathmatch	屋顶之上 · 死斗模式	程序组合	2376、0714	地图与玩法			由关联词条拼接。
+D208	invite only · The Roof · Deathmatch	仅限邀请 · 屋顶之上 · 死斗模式	程序组合	1992、2376、0714	房间权限、地图与玩法			由关联词条拼接。
+D209	Friends only · The Roof · Deathmatch	仅限好友 · 屋顶之上 · 死斗模式	程序组合	2372、2376、0714	房间权限、地图与玩法			由关联词条拼接。
+D210	anyone can join · The Roof · Deathmatch	所有人均可加入 · 屋顶之上 · 死斗模式	程序组合	2612、2376、0714	房间权限、地图与玩法			由关联词条拼接。
+D211	Public · The Roof · Deathmatch	公开 · 屋顶之上 · 死斗模式	程序组合	1680、2376、0714	房间权限、地图与玩法			由关联词条拼接。
+D212	QUICK MATCH · THE SPLIT · DEATHMATCH · PLAYER-HOSTED	快速对局 · 裂谷双顶 · 死斗模式 · 玩家自建	程序组合	2412、2377、0714	快速对局标题			由关联词条拼接。
+D213	The Split · Deathmatch	裂谷双顶 · 死斗模式	程序组合	2377、0714	地图与玩法			由关联词条拼接。
+D214	invite only · The Split · Deathmatch	仅限邀请 · 裂谷双顶 · 死斗模式	程序组合	1992、2377、0714	房间权限、地图与玩法			由关联词条拼接。
+D215	Friends only · The Split · Deathmatch	仅限好友 · 裂谷双顶 · 死斗模式	程序组合	2372、2377、0714	房间权限、地图与玩法			由关联词条拼接。
+D216	anyone can join · The Split · Deathmatch	所有人均可加入 · 裂谷双顶 · 死斗模式	程序组合	2612、2377、0714	房间权限、地图与玩法			由关联词条拼接。
+D217	Public · The Split · Deathmatch	公开 · 裂谷双顶 · 死斗模式	程序组合	1680、2377、0714	房间权限、地图与玩法			由关联词条拼接。
+D218	QUICK MATCH · THE PIGEON LADY · DEATHMATCH · PLAYER-HOSTED	快速对局 · 喂鸽老太 · 死斗模式 · 玩家自建	程序组合	2412、2378、0714	快速对局标题			由关联词条拼接。
+D219	The Pigeon Lady · Deathmatch	喂鸽老太 · 死斗模式	程序组合	2378、0714	地图与玩法			由关联词条拼接。
+D220	invite only · The Pigeon Lady · Deathmatch	仅限邀请 · 喂鸽老太 · 死斗模式	程序组合	1992、2378、0714	房间权限、地图与玩法			由关联词条拼接。
+D221	Friends only · The Pigeon Lady · Deathmatch	仅限好友 · 喂鸽老太 · 死斗模式	程序组合	2372、2378、0714	房间权限、地图与玩法			由关联词条拼接。
+D222	anyone can join · The Pigeon Lady · Deathmatch	所有人均可加入 · 喂鸽老太 · 死斗模式	程序组合	2612、2378、0714	房间权限、地图与玩法			由关联词条拼接。
+D223	Public · The Pigeon Lady · Deathmatch	公开 · 喂鸽老太 · 死斗模式	程序组合	1680、2378、0714	房间权限、地图与玩法			由关联词条拼接。
+D224	QUICK MATCH · BAZOOKAS N SNIPERS · DEATHMATCH · PLAYER-HOSTED	快速对局 · 火箭筒与狙击枪 · 死斗模式 · 玩家自建	程序组合	2412、2379、0714	快速对局标题			由关联词条拼接。
+D225	Bazookas n Snipers · Deathmatch	火箭筒与狙击枪 · 死斗模式	程序组合	2379、0714	地图与玩法			由关联词条拼接。
+D226	invite only · Bazookas n Snipers · Deathmatch	仅限邀请 · 火箭筒与狙击枪 · 死斗模式	程序组合	1992、2379、0714	房间权限、地图与玩法			由关联词条拼接。
+D227	Friends only · Bazookas n Snipers · Deathmatch	仅限好友 · 火箭筒与狙击枪 · 死斗模式	程序组合	2372、2379、0714	房间权限、地图与玩法			由关联词条拼接。
+D228	anyone can join · Bazookas n Snipers · Deathmatch	所有人均可加入 · 火箭筒与狙击枪 · 死斗模式	程序组合	2612、2379、0714	房间权限、地图与玩法			由关联词条拼接。
+D229	Public · Bazookas n Snipers · Deathmatch	公开 · 火箭筒与狙击枪 · 死斗模式	程序组合	1680、2379、0714	房间权限、地图与玩法			由关联词条拼接。
+D230	QUICK MATCH · EIGHTFOLD · DEATHMATCH · PLAYER-HOSTED	快速对局 · 八方汇聚 · 死斗模式 · 玩家自建	程序组合	2412、2380、0714	快速对局标题			由关联词条拼接。
+D231	Eightfold · Deathmatch	八方汇聚 · 死斗模式	程序组合	2380、0714	地图与玩法			由关联词条拼接。
+D232	invite only · Eightfold · Deathmatch	仅限邀请 · 八方汇聚 · 死斗模式	程序组合	1992、2380、0714	房间权限、地图与玩法			由关联词条拼接。
+D233	Friends only · Eightfold · Deathmatch	仅限好友 · 八方汇聚 · 死斗模式	程序组合	2372、2380、0714	房间权限、地图与玩法			由关联词条拼接。
+D234	anyone can join · Eightfold · Deathmatch	所有人均可加入 · 八方汇聚 · 死斗模式	程序组合	2612、2380、0714	房间权限、地图与玩法			由关联词条拼接。
+D235	Public · Eightfold · Deathmatch	公开 · 八方汇聚 · 死斗模式	程序组合	1680、2380、0714	房间权限、地图与玩法			由关联词条拼接。
+D236	QUICK MATCH · RANDOM · DEATHMATCH · PLAYER-HOSTED	快速对局 · 随机 · 死斗模式 · 玩家自建	程序组合	2412、2381、0714	快速对局标题			由关联词条拼接。
+D237	Random · Deathmatch	随机 · 死斗模式	程序组合	2381、0714	地图与玩法			由关联词条拼接。
+D238	invite only · Random · Deathmatch	仅限邀请 · 随机 · 死斗模式	程序组合	1992、2381、0714	房间权限、地图与玩法			由关联词条拼接。
+D239	Friends only · Random · Deathmatch	仅限好友 · 随机 · 死斗模式	程序组合	2372、2381、0714	房间权限、地图与玩法			由关联词条拼接。
+D240	anyone can join · Random · Deathmatch	所有人均可加入 · 随机 · 死斗模式	程序组合	2612、2381、0714	房间权限、地图与玩法			由关联词条拼接。
+D241	Public · Random · Deathmatch	公开 · 随机 · 死斗模式	程序组合	1680、2381、0714	房间权限、地图与玩法			由关联词条拼接。
+D242	QUICK MATCH · RANDOM ROOF (MEDIUM) · DEATHMATCH · PLAYER-HOSTED	快速对局 · 随机屋顶（中型） · 死斗模式 · 玩家自建	程序组合	2412、2410、0714	快速对局标题			由关联词条拼接。
+D243	Random roof (medium) · Deathmatch	随机屋顶（中型） · 死斗模式	程序组合	2410、0714	地图与玩法			由关联词条拼接。
+D244	invite only · Random roof (medium) · Deathmatch	仅限邀请 · 随机屋顶（中型） · 死斗模式	程序组合	1992、2410、0714	房间权限、地图与玩法			由关联词条拼接。
+D245	Friends only · Random roof (medium) · Deathmatch	仅限好友 · 随机屋顶（中型） · 死斗模式	程序组合	2372、2410、0714	房间权限、地图与玩法			由关联词条拼接。
+D246	anyone can join · Random roof (medium) · Deathmatch	所有人均可加入 · 随机屋顶（中型） · 死斗模式	程序组合	2612、2410、0714	房间权限、地图与玩法			由关联词条拼接。
+D247	Public · Random roof (medium) · Deathmatch	公开 · 随机屋顶（中型） · 死斗模式	程序组合	1680、2410、0714	房间权限、地图与玩法			由关联词条拼接。
+D248	QUICK MATCH · DEFAULT MAP · DEATHMATCH · PLAYER-HOSTED	快速对局 · 默认地图 · 死斗模式 · 玩家自建	程序组合	2412、2547、0714	快速对局标题			由关联词条拼接。
+D249	Default map · Deathmatch	默认地图 · 死斗模式	程序组合	2547、0714	地图与玩法			由关联词条拼接。
+D250	invite only · Default map · Deathmatch	仅限邀请 · 默认地图 · 死斗模式	程序组合	1992、2547、0714	房间权限、地图与玩法			由关联词条拼接。
+D251	Friends only · Default map · Deathmatch	仅限好友 · 默认地图 · 死斗模式	程序组合	2372、2547、0714	房间权限、地图与玩法			由关联词条拼接。
+D252	anyone can join · Default map · Deathmatch	所有人均可加入 · 默认地图 · 死斗模式	程序组合	2612、2547、0714	房间权限、地图与玩法			由关联词条拼接。
+D253	Public · Default map · Deathmatch	公开 · 默认地图 · 死斗模式	程序组合	1680、2547、0714	房间权限、地图与玩法			由关联词条拼接。
+D254	QUICK MATCH · ALLEY · DEATHMATCH · PLAYER-HOSTED	快速对局 · 小巷 · 死斗模式 · 玩家自建	程序组合	2412、2548、0714	快速对局标题			由关联词条拼接。
+D255	Alley · Deathmatch	小巷 · 死斗模式	程序组合	2548、0714	地图与玩法			由关联词条拼接。
+D256	invite only · Alley · Deathmatch	仅限邀请 · 小巷 · 死斗模式	程序组合	1992、2548、0714	房间权限、地图与玩法			由关联词条拼接。
+D257	Friends only · Alley · Deathmatch	仅限好友 · 小巷 · 死斗模式	程序组合	2372、2548、0714	房间权限、地图与玩法			由关联词条拼接。
+D258	anyone can join · Alley · Deathmatch	所有人均可加入 · 小巷 · 死斗模式	程序组合	2612、2548、0714	房间权限、地图与玩法			由关联词条拼接。
+D259	Public · Alley · Deathmatch	公开 · 小巷 · 死斗模式	程序组合	1680、2548、0714	房间权限、地图与玩法			由关联词条拼接。
+D260	QUICK MATCH · JUNCTION · DEATHMATCH · PLAYER-HOSTED	快速对局 · 枢纽 · 死斗模式 · 玩家自建	程序组合	2412、2549、0714	快速对局标题			由关联词条拼接。
+D261	Junction · Deathmatch	枢纽 · 死斗模式	程序组合	2549、0714	地图与玩法			由关联词条拼接。
+D262	invite only · Junction · Deathmatch	仅限邀请 · 枢纽 · 死斗模式	程序组合	1992、2549、0714	房间权限、地图与玩法			由关联词条拼接。
+D263	Friends only · Junction · Deathmatch	仅限好友 · 枢纽 · 死斗模式	程序组合	2372、2549、0714	房间权限、地图与玩法			由关联词条拼接。
+D264	anyone can join · Junction · Deathmatch	所有人均可加入 · 枢纽 · 死斗模式	程序组合	2612、2549、0714	房间权限、地图与玩法			由关联词条拼接。
+D265	Public · Junction · Deathmatch	公开 · 枢纽 · 死斗模式	程序组合	1680、2549、0714	房间权限、地图与玩法			由关联词条拼接。
+D266	QUICK MATCH · TERMINUS · DEATHMATCH · PLAYER-HOSTED	快速对局 · 终点站 · 死斗模式 · 玩家自建	程序组合	2412、2550、0714	快速对局标题			由关联词条拼接。
+D267	Terminus · Deathmatch	终点站 · 死斗模式	程序组合	2550、0714	地图与玩法			由关联词条拼接。
+D268	invite only · Terminus · Deathmatch	仅限邀请 · 终点站 · 死斗模式	程序组合	1992、2550、0714	房间权限、地图与玩法			由关联词条拼接。
+D269	Friends only · Terminus · Deathmatch	仅限好友 · 终点站 · 死斗模式	程序组合	2372、2550、0714	房间权限、地图与玩法			由关联词条拼接。
+D270	anyone can join · Terminus · Deathmatch	所有人均可加入 · 终点站 · 死斗模式	程序组合	2612、2550、0714	房间权限、地图与玩法			由关联词条拼接。
+D271	Public · Terminus · Deathmatch	公开 · 终点站 · 死斗模式	程序组合	1680、2550、0714	房间权限、地图与玩法			由关联词条拼接。
+D272	QUICK MATCH · PLAZA · DEATHMATCH · PLAYER-HOSTED	快速对局 · 广场 · 死斗模式 · 玩家自建	程序组合	2412、2551、0714	快速对局标题			由关联词条拼接。
+D273	Plaza · Deathmatch	广场 · 死斗模式	程序组合	2551、0714	地图与玩法			由关联词条拼接。
+D274	invite only · Plaza · Deathmatch	仅限邀请 · 广场 · 死斗模式	程序组合	1992、2551、0714	房间权限、地图与玩法			由关联词条拼接。
+D275	Friends only · Plaza · Deathmatch	仅限好友 · 广场 · 死斗模式	程序组合	2372、2551、0714	房间权限、地图与玩法			由关联词条拼接。
+D276	anyone can join · Plaza · Deathmatch	所有人均可加入 · 广场 · 死斗模式	程序组合	2612、2551、0714	房间权限、地图与玩法			由关联词条拼接。
+D277	Public · Plaza · Deathmatch	公开 · 广场 · 死斗模式	程序组合	1680、2551、0714	房间权限、地图与玩法			由关联词条拼接。
+D278	QUICK MATCH · RANDOM PARK · DEATHMATCH · PLAYER-HOSTED	快速对局 · 随机公园 · 死斗模式 · 玩家自建	程序组合	2412、2552、0714	快速对局标题			由关联词条拼接。
+D279	Random park · Deathmatch	随机公园 · 死斗模式	程序组合	2552、0714	地图与玩法			由关联词条拼接。
+D280	invite only · Random park · Deathmatch	仅限邀请 · 随机公园 · 死斗模式	程序组合	1992、2552、0714	房间权限、地图与玩法			由关联词条拼接。
+D281	Friends only · Random park · Deathmatch	仅限好友 · 随机公园 · 死斗模式	程序组合	2372、2552、0714	房间权限、地图与玩法			由关联词条拼接。
+D282	anyone can join · Random park · Deathmatch	所有人均可加入 · 随机公园 · 死斗模式	程序组合	2612、2552、0714	房间权限、地图与玩法			由关联词条拼接。
+D283	Public · Random park · Deathmatch	公开 · 随机公园 · 死斗模式	程序组合	1680、2552、0714	房间权限、地图与玩法			由关联词条拼接。
+D284	QUICK MATCH · RANDOM TRAIN STATION · DEATHMATCH · PLAYER-HOSTED	快速对局 · 随机火车站 · 死斗模式 · 玩家自建	程序组合	2412、2553、0714	快速对局标题			由关联词条拼接。
+D285	Random train station · Deathmatch	随机火车站 · 死斗模式	程序组合	2553、0714	地图与玩法			由关联词条拼接。
+D286	invite only · Random train station · Deathmatch	仅限邀请 · 随机火车站 · 死斗模式	程序组合	1992、2553、0714	房间权限、地图与玩法			由关联词条拼接。
+D287	Friends only · Random train station · Deathmatch	仅限好友 · 随机火车站 · 死斗模式	程序组合	2372、2553、0714	房间权限、地图与玩法			由关联词条拼接。
+D288	anyone can join · Random train station · Deathmatch	所有人均可加入 · 随机火车站 · 死斗模式	程序组合	2612、2553、0714	房间权限、地图与玩法			由关联词条拼接。
+D289	Public · Random train station · Deathmatch	公开 · 随机火车站 · 死斗模式	程序组合	1680、2553、0714	房间权限、地图与玩法			由关联词条拼接。
+D290	Bot {}	机器人 {}	程序模板	1013	机器人编号			变量依次为数字。
+D291	Agent {}	特工 {}	程序模板	2606	特工编号			变量依次为数字。
+D292	HOST {} ms	房主 {} ms	程序模板	1420	房间延迟			变量依次为数字。
+D293	HOST  {} ms	房主 {} ms	程序模板	1420	房间延迟			变量依次为数字。
+D294	HOST   {} ms	房主 {} ms	程序模板	1420	房间延迟			变量依次为数字。
+D295	HOSTS {} ms	房主 {} ms	程序模板	1419	房间延迟			变量依次为数字。
+D296	HOSTS  {} ms	房主 {} ms	程序模板	1419	房间延迟			变量依次为数字。
+D297	HOSTS   {} ms	房主 {} ms	程序模板	1419	房间延迟			变量依次为数字。
+D298	Room {} ms	房间 {} ms	程序模板	2392	房间延迟			变量依次为数字。
+D299	Room  {} ms	房间 {} ms	程序模板	2392	房间延迟			变量依次为数字。
+D300	Room   {} ms	房间 {} ms	程序模板	2392	房间延迟			变量依次为数字。
+D301	NEXT ROUND {} · {}	下一回合 {}   ·   {}	程序模板	2678	空格变体			变量依次为数字、界面词条或文本。
+D302	NEXT ROUND {}  ·  {}	下一回合 {}   ·   {}	程序模板	2678	回合提示的空格变体			变量依次为数字、界面词条或文本。
+D303	quick match · {} · waiting for players	快速对局 · {} · 等待玩家加入	程序模板	2717	无尾缀的等待提示			变量依次为界面词条或文本。
+D304	QUICK MATCH · {} · Classic · PLAYER-HOSTED	快速对局 · {} · 经典模式 · 玩家自建	程序模板	2412、0712	自定义地图的快速对局标题			变量依次为文本。
+D305	invite only · {} · Classic	仅限邀请 · {} · 经典模式	程序模板	1992、0712	房间权限、自定义地图与玩法			变量依次为文本。
+D306	Friends only · {} · Classic	仅限好友 · {} · 经典模式	程序模板	2372、0712	房间权限、自定义地图与玩法			变量依次为文本。
+D307	anyone can join · {} · Classic	所有人均可加入 · {} · 经典模式	程序模板	2612、0712	房间权限、自定义地图与玩法			变量依次为文本。
+D308	Public · {} · Classic	公开 · {} · 经典模式	程序模板	1680、0712	房间权限、自定义地图与玩法			变量依次为文本。
+D309	QUICK MATCH · {} · Team Deathmatch · PLAYER-HOSTED	快速对局 · {} · 团队死斗 · 玩家自建	程序模板	2412、0713	自定义地图的快速对局标题			变量依次为文本。
+D310	invite only · {} · Team Deathmatch	仅限邀请 · {} · 团队死斗	程序模板	1992、0713	房间权限、自定义地图与玩法			变量依次为文本。
+D311	Friends only · {} · Team Deathmatch	仅限好友 · {} · 团队死斗	程序模板	2372、0713	房间权限、自定义地图与玩法			变量依次为文本。
+D312	anyone can join · {} · Team Deathmatch	所有人均可加入 · {} · 团队死斗	程序模板	2612、0713	房间权限、自定义地图与玩法			变量依次为文本。
+D313	Public · {} · Team Deathmatch	公开 · {} · 团队死斗	程序模板	1680、0713	房间权限、自定义地图与玩法			变量依次为文本。
+D314	QUICK MATCH · {} · Deathmatch · PLAYER-HOSTED	快速对局 · {} · 死斗模式 · 玩家自建	程序模板	2412、0714	自定义地图的快速对局标题			变量依次为文本。
+D315	invite only · {} · Deathmatch	仅限邀请 · {} · 死斗模式	程序模板	1992、0714	房间权限、自定义地图与玩法			变量依次为文本。
+D316	Friends only · {} · Deathmatch	仅限好友 · {} · 死斗模式	程序模板	2372、0714	房间权限、自定义地图与玩法			变量依次为文本。
+D317	anyone can join · {} · Deathmatch	所有人均可加入 · {} · 死斗模式	程序模板	2612、0714	房间权限、自定义地图与玩法			变量依次为文本。
+D318	Public · {} · Deathmatch	公开 · {} · 死斗模式	程序模板	1680、0714	房间权限、自定义地图与玩法			变量依次为文本。
+D319	ROUND {} · FIRST TO {}	第 {} 回合   ·   先赢 {} 局获胜	程序模板	2676	空格变体			变量依次为数字、数字。
+D320	EMPTY · {} TO RELOAD	弹药耗尽  ·  按 {} 装弹	程序模板	2691	空格变体			变量依次为界面词条或文本。
+D321	SPOTTED BY {} · {} m away	被 {} 识破   ·   距离 {} 米	程序模板	2693	空格变体			变量依次为文本、数字。
+D322	SPOTTED BY {} · {} m	被 {} 识破  ·  {} 米	程序模板	2694	空格变体			变量依次为文本、数字。
+D323	Respawn {}s	重生  {} 秒	程序模板	2695	空格变体			变量依次为数字。
+D324	CLIP SAVED {}	片段已保存  {}	程序模板	2777	空格变体			变量依次为文本。
+D325	Desktop · {} MB	桌面  ·  {} MB	程序模板	2778	空格变体			变量依次为数字。
+D326	{} peck up {}	{}  啄食拾取 {}	程序模板	2788	空格变体			变量依次为界面词条或文本、界面词条或文本。
